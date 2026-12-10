@@ -1,0 +1,214 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "our-friends",
+  "order": 3,
+  "unitLabel": "Unit 3",
+  "emoji": "👫",
+  "title": "Our Friends",
+  "fullTitle": "Bé Học Về Bạn Bè (Our Friends)",
+  "subtitle": "Bạn bè của em",
+  "items": [
+    {
+      "id": "friend",
+      "en": "Friend",
+      "audio": "friend",
+      "ipa": "/frend/",
+      "vi": "Bạn bè",
+      "emoji": "🧑‍🤝‍🧑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "She is my friend.",
+      "sentVi": "Bạn ấy là bạn của con."
+    },
+    {
+      "id": "teacher",
+      "en": "Teacher",
+      "audio": "teacher",
+      "ipa": "/ˈtiːtʃər/",
+      "vi": "Thầy / Cô giáo",
+      "emoji": "👩‍🏫",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "That's my teacher.",
+      "sentVi": "Kia là cô giáo của con."
+    },
+    {
+      "id": "classmate",
+      "en": "Classmate",
+      "audio": "classmate",
+      "ipa": "/ˈklæsmeɪt/",
+      "vi": "Bạn cùng lớp",
+      "emoji": "🎒",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Nam is my classmate.",
+      "sentVi": "Nam là bạn cùng lớp với con."
+    },
+    {
+      "id": "boy",
+      "en": "Boy",
+      "audio": "boy",
+      "ipa": "/bɔɪ/",
+      "vi": "Bạn trai / Bé trai",
+      "emoji": "👦",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "He is a nice boy.",
+      "sentVi": "Bạn ấy là một cậu bé ngoan."
+    },
+    {
+      "id": "girl",
+      "en": "Girl",
+      "audio": "girl",
+      "ipa": "/ɡɜːrl/",
+      "vi": "Bạn gái / Bé gái",
+      "emoji": "👧",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "She is a smart girl.",
+      "sentVi": "Bạn ấy là một cô bé thông minh."
+    },
+    {
+      "id": "thisis",
+      "en": "This is...",
+      "audio": "this",
+      "ipa": "/ðɪs ɪz/",
+      "vi": "Đây là... (ở gần)",
+      "emoji": "👇",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "This is Mary.",
+      "sentVi": "Đây là bạn Mary."
+    },
+    {
+      "id": "thatis",
+      "en": "That's...",
+      "audio": "that",
+      "ipa": "/ðæts/",
+      "vi": "Kia là... (ở xa)",
+      "emoji": "👉",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "That's Mr Long.",
+      "sentVi": "Kia là thầy Long."
+    },
+    {
+      "id": "yes",
+      "en": "Yes, it is",
+      "audio": "yes",
+      "ipa": "/jes ɪt ɪz/",
+      "vi": "Đúng rồi",
+      "emoji": "✅",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Yes, it is.",
+      "sentVi": "Đúng rồi ạ."
+    },
+    {
+      "id": "no",
+      "en": "No, it isn't",
+      "audio": "no",
+      "ipa": "/noʊ ɪt ˈɪznt/",
+      "vi": "Không phải",
+      "emoji": "❌",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "No, it isn't. It's Hoa.",
+      "sentVi": "Không phải, đó là bạn Hoa."
+    },
+    {
+      "id": "nice",
+      "en": "Nice to meet you",
+      "audio": "nice",
+      "ipa": "/naɪs tuː miːt juː/",
+      "vi": "Rất vui được gặp bạn",
+      "emoji": "😊",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Nice to meet you!",
+      "sentVi": "Rất vui được gặp bạn!"
+    },
+    {
+      "id": "play",
+      "en": "Play together",
+      "audio": "play",
+      "ipa": "/pleɪ təˈɡeðər/",
+      "vi": "Chơi cùng nhau",
+      "emoji": "🎈",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Let's play together!",
+      "sentVi": "Cùng chơi với nhau nhé!"
+    },
+    {
+      "id": "share",
+      "en": "Share",
+      "audio": "share",
+      "ipa": "/ʃer/",
+      "vi": "Chia sẻ",
+      "emoji": "🫶",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I share toys with friends.",
+      "sentVi": "Con chia sẻ đồ chơi với bạn."
+    }
+  ],
+  "song": {
+    "title": "Hello Hello! & Let's Be Friends!",
+    "videos": [
+      {
+        "id": "fN1Cyr0ZK9M",
+        "label": "👏 Hello Hello! Can You Clap?"
+      },
+      {
+        "id": "BM7Cg905Wo8",
+        "label": "🤝 Let\\"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Hello, hello! Can you clap your hands? Let's be "
+          },
+          {
+            "text": "friends",
+            "part": "friend"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Xin chào! Bạn có thể vỗ tay không? Hãy làm bạn nhé!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "This is",
+            "part": "thisis"
+          },
+          {
+            "text": " my "
+          },
+          {
+            "text": "teacher",
+            "part": "teacher"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "nice to meet you",
+            "part": "nice"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Đây là cô giáo của mình, rất vui được gặp bạn!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Từ Về Bạn Bè"
+}

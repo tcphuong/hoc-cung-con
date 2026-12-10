@@ -1,0 +1,519 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-02-cho-phong-ngu",
+  "order": 2,
+  "unitLabel": "Unit 3–4",
+  "emoji": "🛒",
+  "title": "Ở chợ & Phòng ngủ",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t2",
+      "name": "Lớp 1 • Unit 3–4: Ở chợ & Phòng ngủ (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Apple",
+            "chunks": [
+              "Ap",
+              "ple"
+            ],
+            "ipa": "/ˈæpl/",
+            "vi": "Quả táo",
+            "e": "🍎",
+            "sent": "An apple a day.",
+            "related": [
+              {
+                "w": "Red",
+                "vi": "Đỏ",
+                "e": "🔴"
+              },
+              {
+                "w": "Juice",
+                "vi": "Nước ép",
+                "e": "🧃"
+              },
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              }
+            ]
+          },
+          {
+            "w": "Bag",
+            "chunks": [
+              "B",
+              "ag"
+            ],
+            "ipa": "/bæɡ/",
+            "vi": "Cái túi",
+            "e": "👜",
+            "sent": "Put it in the bag.",
+            "related": [
+              {
+                "w": "Carry",
+                "vi": "Xách",
+                "e": "🚶"
+              },
+              {
+                "w": "Heavy",
+                "vi": "Nặng",
+                "e": "🏋️"
+              },
+              {
+                "w": "Shop",
+                "vi": "Cửa hàng",
+                "e": "🏪"
+              },
+              {
+                "w": "Blue",
+                "vi": "Xanh dương",
+                "e": "🔵"
+              }
+            ]
+          },
+          {
+            "w": "Can",
+            "chunks": [
+              "C",
+              "an"
+            ],
+            "ipa": "/kæn/",
+            "vi": "Lon nước",
+            "e": "🥫",
+            "sent": "A can of juice.",
+            "related": [
+              {
+                "w": "Cold",
+                "vi": "Lạnh",
+                "e": "🧊"
+              },
+              {
+                "w": "Drink",
+                "vi": "Uống",
+                "e": "🥤"
+              },
+              {
+                "w": "Open",
+                "vi": "Mở nắp",
+                "e": "🔓"
+              },
+              {
+                "w": "Soda",
+                "vi": "Nước ngọt",
+                "e": "🫧"
+              }
+            ]
+          },
+          {
+            "w": "Hat",
+            "chunks": [
+              "H",
+              "at"
+            ],
+            "ipa": "/hæt/",
+            "vi": "Cái mũ",
+            "e": "👒",
+            "sent": "Wear a hat.",
+            "related": [
+              {
+                "w": "Head",
+                "vi": "Đầu",
+                "e": "🙂"
+              },
+              {
+                "w": "Sun",
+                "vi": "Nắng",
+                "e": "☀️"
+              },
+              {
+                "w": "Pink",
+                "vi": "Hồng",
+                "e": "🌸"
+              },
+              {
+                "w": "Wear",
+                "vi": "Đội",
+                "e": "🧢"
+              }
+            ]
+          },
+          {
+            "w": "Mango",
+            "chunks": [
+              "Man",
+              "go"
+            ],
+            "ipa": "/ˈmæŋɡoʊ/",
+            "vi": "Quả xoài",
+            "e": "🥭",
+            "sent": "Sweet yellow mango.",
+            "related": [
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Fruit",
+                "vi": "Trái cây",
+                "e": "🍇"
+              },
+              {
+                "w": "Ripe",
+                "vi": "Chín",
+                "e": "✨"
+              },
+              {
+                "w": "Peel",
+                "vi": "Gọt vỏ",
+                "e": "🔪"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Desk",
+            "chunks": [
+              "De",
+              "sk"
+            ],
+            "ipa": "/desk/",
+            "vi": "Bàn học",
+            "e": "🖥️",
+            "sent": "Study at my desk.",
+            "related": [
+              {
+                "w": "Study",
+                "vi": "Học bài",
+                "e": "📚"
+              },
+              {
+                "w": "Chair",
+                "vi": "Ghế",
+                "e": "🪑"
+              },
+              {
+                "w": "Lamp",
+                "vi": "Đèn",
+                "e": "💡"
+              },
+              {
+                "w": "Clean",
+                "vi": "Gọn gàng",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Dog",
+            "chunks": [
+              "D",
+              "og"
+            ],
+            "ipa": "/dɔːɡ/",
+            "vi": "Con chó",
+            "e": "🐶",
+            "sent": "My cute dog.",
+            "related": [
+              {
+                "w": "Bark",
+                "vi": "Sủa",
+                "e": "🔊"
+              },
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Bone",
+                "vi": "Xương",
+                "e": "🦴"
+              },
+              {
+                "w": "Friend",
+                "vi": "Bạn",
+                "e": "🤝"
+              }
+            ]
+          },
+          {
+            "w": "Door",
+            "chunks": [
+              "Do",
+              "or"
+            ],
+            "ipa": "/dɔːr/",
+            "vi": "Cửa ra vào",
+            "e": "🚪",
+            "sent": "Open the door.",
+            "related": [
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "🔓"
+              },
+              {
+                "w": "Close",
+                "vi": "Đóng",
+                "e": "🔒"
+              },
+              {
+                "w": "Knock",
+                "vi": "Gõ cửa",
+                "e": "✊"
+              },
+              {
+                "w": "Key",
+                "vi": "Chìa khóa",
+                "e": "🔑"
+              }
+            ]
+          },
+          {
+            "w": "Duck",
+            "chunks": [
+              "Du",
+              "ck"
+            ],
+            "ipa": "/dʌk/",
+            "vi": "Con vịt",
+            "e": "🦆",
+            "sent": "Yellow little duck.",
+            "related": [
+              {
+                "w": "Quack",
+                "vi": "Cạp cạp",
+                "e": "💬"
+              },
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Lake",
+                "vi": "Hồ",
+                "e": "🏞️"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              }
+            ]
+          },
+          {
+            "w": "Bed",
+            "chunks": [
+              "B",
+              "ed"
+            ],
+            "ipa": "/bed/",
+            "vi": "Cái giường",
+            "e": "🛏️",
+            "sent": "Go to bed.",
+            "related": [
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              },
+              {
+                "w": "Soft",
+                "vi": "Êm",
+                "e": "☁️"
+              },
+              {
+                "w": "Night",
+                "vi": "Ban đêm",
+                "e": "🌙"
+              },
+              {
+                "w": "Dream",
+                "vi": "Mơ",
+                "e": "💭"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Doll",
+            "chunks": [
+              "Do",
+              "ll"
+            ],
+            "ipa": "/dɑːl/",
+            "vi": "Búp bê",
+            "e": "🪆",
+            "sent": "My pretty doll.",
+            "related": [
+              {
+                "w": "Pretty",
+                "vi": "Xinh",
+                "e": "🌸"
+              },
+              {
+                "w": "Dress",
+                "vi": "Váy",
+                "e": "👗"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "🎀"
+              },
+              {
+                "w": "Hair",
+                "vi": "Tóc",
+                "e": "💇‍♀️"
+              }
+            ]
+          },
+          {
+            "w": "Lamp",
+            "chunks": [
+              "La",
+              "mp"
+            ],
+            "ipa": "/læmp/",
+            "vi": "Đèn ngủ",
+            "e": "💡",
+            "sent": "Turn on the lamp.",
+            "related": [
+              {
+                "w": "Light",
+                "vi": "Ánh sáng",
+                "e": "✨"
+              },
+              {
+                "w": "Bright",
+                "vi": "Sáng",
+                "e": "🌟"
+              },
+              {
+                "w": "On",
+                "vi": "Bật",
+                "e": "🔛"
+              },
+              {
+                "w": "Off",
+                "vi": "Tắt",
+                "e": "🔚"
+              }
+            ]
+          },
+          {
+            "w": "Pillow",
+            "chunks": [
+              "Pil",
+              "low"
+            ],
+            "ipa": "/ˈpɪloʊ/",
+            "vi": "Cái gối",
+            "e": "🛋️",
+            "sent": "A soft pillow.",
+            "related": [
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Head",
+                "vi": "Đầu",
+                "e": "🙂"
+              },
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              }
+            ]
+          },
+          {
+            "w": "Clock",
+            "chunks": [
+              "Clo",
+              "ck"
+            ],
+            "ipa": "/klɑːk/",
+            "vi": "Đồng hồ",
+            "e": "⏰",
+            "sent": "Look at the clock.",
+            "related": [
+              {
+                "w": "Time",
+                "vi": "Giờ",
+                "e": "⌛"
+              },
+              {
+                "w": "Tick",
+                "vi": "Tích tắc",
+                "e": "🔊"
+              },
+              {
+                "w": "Wake",
+                "vi": "Thức dậy",
+                "e": "🌅"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              }
+            ]
+          },
+          {
+            "w": "Mirror",
+            "chunks": [
+              "Mir",
+              "ror"
+            ],
+            "ipa": "/ˈmɪrər/",
+            "vi": "Cái gương",
+            "e": "🪞",
+            "sent": "Look in the mirror.",
+            "related": [
+              {
+                "w": "Look",
+                "vi": "Nhìn",
+                "e": "👀"
+              },
+              {
+                "w": "Face",
+                "vi": "Khuôn mặt",
+                "e": "😊"
+              },
+              {
+                "w": "Glass",
+                "vi": "Kính",
+                "e": "✨"
+              },
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😁"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

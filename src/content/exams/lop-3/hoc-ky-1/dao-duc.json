@@ -1,0 +1,1285 @@
+{
+  "grade": "lop-3",
+  "subject": "dao-duc",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Đạo đức Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Bài 1–7 · KNTT",
+  "description": "Chào cờ, yêu Tổ quốc, hàng xóm, ham học hỏi, giữ lời hứa",
+  "emoji": "❤️",
+  "theme": "amber",
+  "order": 7,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Chào cờ, hát Quốc ca & Tự hào Tổ quốc Việt Nam",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 1 & 2 Đạo đức 3 KNTT",
+      "questions": [
+        {
+          "id": "dd1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Quốc kì nước Cộng hòa xã hội chủ nghĩa Việt Nam có đặc điểm như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình chữ nhật, nền màu đỏ tươi, ở giữa có ngôi sao vàng năm cánh."
+            },
+            {
+              "key": "B",
+              "text": "Hình vuông, nền màu xanh, có ngôi sao trắng."
+            },
+            {
+              "key": "C",
+              "text": "Hình chữ nhật, nền màu vàng, có bông hoa sen."
+            },
+            {
+              "key": "D",
+              "text": "Hình tròn, nền màu đỏ."
+            }
+          ],
+          "answer": "A",
+          "explain": "Quốc kì Việt Nam hình chữ nhật, chiều rộng bằng hai phần ba chiều dài, nền đỏ, ở giữa có ngôi sao vàng năm cánh."
+        },
+        {
+          "id": "dd1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bài Quốc ca của nước Việt Nam có tên gốc là gì và do nhạc sĩ nào sáng tác?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Như có Bác trong ngày đại thắng – Nhạc sĩ Phạm Tuyên"
+            },
+            {
+              "key": "B",
+              "text": "Tiến quân ca – Nhạc sĩ Văn Cao"
+            },
+            {
+              "key": "C",
+              "text": "Đội ca – Nhạc sĩ Phong Nhã"
+            },
+            {
+              "key": "D",
+              "text": "Em yêu trường em – Nhạc sĩ Hoàng Vân"
+            }
+          ],
+          "answer": "B",
+          "explain": "Quốc ca Việt Nam là bài 'Tiến quân ca' do nhạc sĩ Văn Cao sáng tác."
+        },
+        {
+          "id": "dd1_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về thái độ, tư thế khi chào cờ và hát Quốc ca:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đứng nghiêm trang, mắt hướng về phía Quốc kì, bỏ mũ nón (trừ mũ đồng phục).",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Vừa hát Quốc ca vừa quay sang nói chuyện và cười đùa với bạn.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Hát Quốc ca rõ lời, trang nghiêm và đúng nhịp.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Chỉnh đốn trang phục gọn gàng trước khi xếp hàng chào cờ.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Chào cờ và hát Quốc ca thể hiện lòng yêu nước và niềm tự hào dân tộc nên cần nghiêm trang, không nói chuyện riêng."
+        },
+        {
+          "id": "dd1_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quốc huy nước Việt Nam có hình ảnh nào nổi bật ở giữa?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngôi sao vàng năm cánh trên nền đỏ, dưới có nửa bánh xe răng và hai bông lúa."
+            },
+            {
+              "key": "B",
+              "text": "Hình chim bồ câu trắng."
+            },
+            {
+              "key": "C",
+              "text": "Hình cây tre và quyển sách."
+            },
+            {
+              "key": "D",
+              "text": "Hình mặt trời và ngọn núi."
+            }
+          ],
+          "answer": "A",
+          "explain": "Quốc huy Việt Nam hình tròn, nền đỏ, ở giữa có ngôi sao vàng 5 cánh, xung quanh có bông lúa, ở dưới có nửa bánh xe răng và dòng chữ Cộng hòa xã hội chủ nghĩa Việt Nam."
+        },
+        {
+          "id": "dd1_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối biểu tượng/di sản của Tổ quốc với tên gọi đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Thủ đô nước Việt Nam"
+            },
+            {
+              "id": "2",
+              "label": "2. Quốc kì"
+            },
+            {
+              "id": "3",
+              "label": "3. Quốc ca"
+            },
+            {
+              "id": "4",
+              "label": "4. Di sản thiên nhiên thế giới nổi tiếng"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Tiến quân ca"
+            },
+            {
+              "id": "b",
+              "label": "b. Vịnh Hạ Long"
+            },
+            {
+              "id": "c",
+              "label": "c. Hà Nội"
+            },
+            {
+              "id": "d",
+              "label": "d. Cờ đỏ sao vàng"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "a",
+            "4": "b"
+          },
+          "explain": "1-c, 2-d, 3-a, 4-b."
+        },
+        {
+          "id": "dd1_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền từ thích hợp để hoàn thành câu:",
+          "wordBank": [
+            "yêu nước",
+            "tự hào",
+            "nghiêm trang",
+            "học tập"
+          ],
+          "parts": [
+            "Chào cờ và hát Quốc ca với thái độ ",
+            {
+              "blankIndex": 0,
+              "answer": "nghiêm trang"
+            },
+            " là thể hiện lòng ",
+            {
+              "blankIndex": 1,
+              "answer": "yêu nước"
+            },
+            ". Em luôn ",
+            {
+              "blankIndex": 2,
+              "answer": "tự hào"
+            },
+            " về Tổ quốc Việt Nam và chăm chỉ ",
+            {
+              "blankIndex": 3,
+              "answer": "học tập"
+            },
+            " để xây dựng đất nước."
+          ],
+          "explain": "Thứ tự: nghiêm trang, yêu nước, tự hào, học tập."
+        },
+        {
+          "id": "dd1_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những việc làm thể hiện lòng yêu Tổ quốc Việt Nam của học sinh lớp 3:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Giữ gìn vệ sinh trường lớp, trồng và chăm sóc cây xanh.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Tôn trọng Quốc kì, Quốc ca, Quốc huy.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Xả rác bừa bãi ở khu di tích lịch sử.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Tìm hiểu lịch sử, danh lam thắng cảnh quê hương.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Gấp giấy máy bay từ bức tranh có vẽ Quốc kì.",
+              "correct": false
+            },
+            {
+              "id": "6",
+              "text": "Chăm ngoan học giỏi, giúp đỡ bạn bè xung quanh.",
+              "correct": true
+            }
+          ],
+          "explain": "Không được làm hỏng hoặc thiếu tôn trọng Quốc kì; hãy bảo vệ môi trường, tìm hiểu văn hóa lịch sử và học tập tốt."
+        },
+        {
+          "id": "dd1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Xử lí tình huống:",
+          "subPrompt": "Trong giờ chào cờ đầu tuần, em thấy bạn đứng bên cạnh mình cứ thò tay vào túi lấy kẹo ăn và cười khúc khích. Em sẽ làm gì?",
+          "sampleAnswer": "• Em sẽ ra hiệu nhẹ nhàng nhắc bạn cất kẹo vào túi, đứng nghiêm trang và hát Quốc ca cùng cả trường.\n• Sau giờ chào cờ, em giải thích nhỏ nhẹ với bạn rằng việc ăn kẹo và cười đùa khi chào cờ là thiếu tôn trọng Quốc kì và chưa nghiêm túc.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Quan tâm hàng xóm láng giềng",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 3 Đạo đức 3 KNTT",
+      "questions": [
+        {
+          "id": "dd2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Câu tục ngữ nào nói về tình cảm gắn bó giữa hàng xóm láng giềng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bán anh em xa, mua láng giềng gần."
+            },
+            {
+              "key": "B",
+              "text": "Có công mài sắt, có ngày nên kim."
+            },
+            {
+              "key": "C",
+              "text": "Uống nước nhớ nguồn."
+            },
+            {
+              "key": "D",
+              "text": "Đi một ngày đàng, học một sàng khôn."
+            }
+          ],
+          "answer": "A",
+          "explain": "'Bán anh em xa, mua láng giềng gần' đề cao sự gần gũi, tương trợ nhau của hàng xóm."
+        },
+        {
+          "id": "dd2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi gặp cô chú, ông bà hàng xóm ở ngõ, em nên làm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quay mặt đi chỗ khác giả vờ không thấy"
+            },
+            {
+              "key": "B",
+              "text": "Chủ động mỉm cười, khoanh tay hoặc gật đầu chào lễ phép"
+            },
+            {
+              "key": "C",
+              "text": "Chạy thật nhanh qua mặt"
+            },
+            {
+              "key": "D",
+              "text": "Nói trống không"
+            }
+          ],
+          "answer": "B",
+          "explain": "Chào hỏi lễ phép với hàng xóm thể hiện sự kính trọng và thân thiện."
+        },
+        {
+          "id": "dd2_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về cách ứng xử với hàng xóm:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Giữ yên lặng vào giờ nghỉ trưa và buổi tối muộn để không làm phiền nhà bên cạnh.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Quét rác từ sân nhà mình sang trước cổng nhà hàng xóm.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Biếu bác hàng xóm ít hoa quả hoặc bánh ngon khi nhà có quà quê.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Sang nhà hàng xóm tự ý hái hoa, ngắt quả khi chưa xin phép.",
+              "answer": "S"
+            }
+          ],
+          "explain": "Cần tôn trọng tài sản, không gian chung và giữ vệ sinh, yên tĩnh với hàng xóm."
+        },
+        {
+          "id": "dd2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bà cụ sống một mình cạnh nhà em bị ốm, em có thể làm gì phù hợp với sức của mình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Báo với bố mẹ để sang thăm hỏi và giúp đỡ bà."
+            },
+            {
+              "key": "B",
+              "text": "Tự ý lấy thuốc của mình đưa cho bà uống."
+            },
+            {
+              "key": "C",
+              "text": "Mở nhạc thật to cho bà nghe."
+            },
+            {
+              "key": "D",
+              "text": "Không quan tâm vì không phải người nhà mình."
+            }
+          ],
+          "answer": "A",
+          "explain": "Báo bố mẹ sang thăm hỏi, nấu cháo hoặc phụ quét sân cho bà là việc làm ấm áp và an toàn."
+        },
+        {
+          "id": "dd2_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối tình huống với cách ứng xử đẹp với hàng xóm:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Nhà hàng xóm có em bé đang ngủ"
+            },
+            {
+              "id": "2",
+              "label": "2. Bác hàng xóm xách túi đồ nặng"
+            },
+            {
+              "id": "3",
+              "label": "3. Quả bóng của em lăn sang sân nhà bác hàng xóm"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Xin phép bác rồi mới vào nhặt bóng"
+            },
+            {
+              "id": "b",
+              "label": "b. Chạy lại giúp bác mở cửa hoặc xách phụ túi nhẹ"
+            },
+            {
+              "id": "c",
+              "label": "c. Nói chuyện nhỏ nhẹ, không la hét ầm ĩ"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "b",
+            "3": "a"
+          },
+          "explain": "1-c, 2-b, 3-a."
+        },
+        {
+          "id": "dd2_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Hoàn thành đoạn văn về tình làng nghĩa xóm:",
+          "wordBank": [
+            "tối lửa tắt đèn",
+            "hàng xóm",
+            "chia sẻ",
+            "vui vẻ"
+          ],
+          "parts": [
+            "Ông bà ta có câu: '",
+            {
+              "blankIndex": 0,
+              "answer": "tối lửa tắt đèn"
+            },
+            " có nhau'. Quan tâm, giúp đỡ ",
+            {
+              "blankIndex": 1,
+              "answer": "hàng xóm"
+            },
+            " láng giềng lúc khó khăn và ",
+            {
+              "blankIndex": 2,
+              "answer": "chia sẻ"
+            },
+            " niềm vui sẽ giúp khu phố, xóm làng luôn ",
+            {
+              "blankIndex": 3,
+              "answer": "vui vẻ"
+            },
+            ", đầm ấm."
+          ],
+          "explain": "Thứ tự: tối lửa tắt đèn, hàng xóm, chia sẻ, vui vẻ."
+        },
+        {
+          "id": "dd2_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những việc làm thể hiện sự quan tâm hàng xóm láng giềng:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Nhặt giúp cô hàng xóm chiếc áo bị gió thổi rơi xuống sân chung.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Chơi đá bóng làm vỡ chậu cây nhà hàng xóm rồi bỏ chạy.",
+              "correct": false
+            },
+            {
+              "id": "3",
+              "text": "Chúc mừng bác hàng xóm khi nhà bác có tin vui.",
+              "correct": true
+            },
+            {
+              "id": "4",
+              "text": "Giữ vệ sinh ngõ xóm sạch sẽ, không thả rông thú cưng phóng uế bừa bãi.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Chia sẻ đồ chơi và chơi hòa thuận với các bạn nhỏ cùng xóm.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Cười chê bạn hàng xóm khi bạn bị ngã xe.",
+              "correct": false
+            }
+          ],
+          "explain": "Quan tâm hàng xóm từ những việc nhỏ hằng ngày như chào hỏi, nhặt đồ giúp, giữ vệ sinh chung và chơi hòa thuận."
+        },
+        {
+          "id": "dd2_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Xử lí tình huống:",
+          "subPrompt": "Khi chơi đá cầu cùng bạn ở ngõ, em lỡ làm cầu bay sang sân nhà bác Tư và làm gãy một cành hoa hồng. Em nên làm gì?",
+          "sampleAnswer": "• Em sẽ sang gõ cửa xin lỗi bác Tư một cách lễ phép và nhận lỗi vì đã bất cẩn làm gãy cành hoa.\n• Xin phép bác cho nhặt lại quả cầu và hứa lần sau sẽ chọn sân rộng để chơi cẩn thận hơn.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Ham học hỏi & Giữ lời hứa",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 4 & 5 Đạo đức 3 KNTT",
+      "questions": [
+        {
+          "id": "dd3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Biểu hiện nào dưới đây thể hiện tính HAM HỌC HỎI?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gặp bài khó là bỏ qua, chờ bạn làm xong để chép."
+            },
+            {
+              "key": "B",
+              "text": "Tích cực đọc sách, mạnh dạn hỏi thầy cô và người lớn những điều chưa rõ."
+            },
+            {
+              "key": "C",
+              "text": "Chỉ học thuộc lòng mà không cần hiểu nghĩa."
+            },
+            {
+              "key": "D",
+              "text": "Giấu dốt vì sợ các bạn cười."
+            }
+          ],
+          "answer": "B",
+          "explain": "Ham học hỏi là chủ động tìm tòi, đọc sách và mạnh dạn hỏi khi chưa hiểu."
+        },
+        {
+          "id": "dd3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Người biết GIỮ LỜI HỨA là người như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hứa cho vui rồi quên ngay."
+            },
+            {
+              "key": "B",
+              "text": "Chỉ hứa với thầy cô, còn với bạn bè thì không cần giữ lời."
+            },
+            {
+              "key": "C",
+              "text": "Thực hiện đúng điều mình đã nói, đã hứa với mọi người."
+            },
+            {
+              "key": "D",
+              "text": "Luôn tìm lí do đổ lỗi khi không làm được."
+            }
+          ],
+          "answer": "C",
+          "explain": "Giữ lời hứa là thực hiện đúng điều mình đã cam kết; nếu gặp trở ngại bất khả kháng phải xin lỗi và giải thích chân thành."
+        },
+        {
+          "id": "dd3_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ham học hỏi giúp em mở rộng hiểu biết và tiến bộ từng ngày.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Chỉ cần học trong sách giáo khoa, không cần học từ thực tế cuộc sống.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Giữ lời hứa giúp em nhận được sự tin tưởng, yêu quý của mọi người.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Trước khi hứa điều gì, cần suy nghĩ xem mình có khả năng làm được không.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Kiến thức có ở cả trong sách vở lẫn đời sống; hãy suy nghĩ kĩ trước khi hứa để thực hiện đúng."
+        },
+        {
+          "id": "dd3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nam hứa với Minh sáng thứ Bảy sẽ sang trả cuốn truyện, nhưng sáng thứ Bảy Nam bị ốm phải đi khám. Nam nên làm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Im lặng không nói gì với Minh."
+            },
+            {
+              "key": "B",
+              "text": "Nhờ bố mẹ nhắn tin hoặc gọi điện xin lỗi Minh và hẹn ngày trả lại."
+            },
+            {
+              "key": "C",
+              "text": "Cứ giấu luôn cuốn truyện."
+            },
+            {
+              "key": "D",
+              "text": "Đợi tuần sau gặp rồi bảo quên."
+            }
+          ],
+          "answer": "B",
+          "explain": "Khi có lí do bất khả kháng không thể giữ lời hứa đúng hẹn, cần báo trước, xin lỗi chân thành và hẹn lại."
+        },
+        {
+          "id": "dd3_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối câu tục ngữ/danh ngôn với ý nghĩa phù hợp:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Học thầy không tày học bạn"
+            },
+            {
+              "id": "2",
+              "label": "2. Nói lời phải giữ lấy lời"
+            },
+            {
+              "id": "3",
+              "label": "3. Đi một ngày đàng, học một sàng khôn"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Khuyên con người sống trung thực, giữ chữ tín"
+            },
+            {
+              "id": "b",
+              "label": "b. Đề cao việc học hỏi lẫn nhau từ bạn bè"
+            },
+            {
+              "id": "c",
+              "label": "c. Khuyên chịu khó đi, quan sát, trải nghiệm để mở mang kiến thức"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "a",
+            "3": "c"
+          },
+          "explain": "1-b, 2-a, 3-c."
+        },
+        {
+          "id": "dd3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền từ thích hợp:",
+          "wordBank": [
+            "tin tưởng",
+            "tìm tòi",
+            "xin lỗi",
+            "lời hứa"
+          ],
+          "parts": [
+            "Người ham học hỏi luôn chăm chỉ ",
+            {
+              "blankIndex": 0,
+              "answer": "tìm tòi"
+            },
+            " kiến thức mới. Khi đã nói ra ",
+            {
+              "blankIndex": 1,
+              "answer": "lời hứa"
+            },
+            ", ta phải cố gắng thực hiện để mọi người ",
+            {
+              "blankIndex": 2,
+              "answer": "tin tưởng"
+            },
+            ". Nếu lỡ không làm được vì lí do chính đáng, cần chủ động ",
+            {
+              "blankIndex": 3,
+              "answer": "xin lỗi"
+            },
+            "."
+          ],
+          "explain": "Thứ tự: tìm tòi, lời hứa, tin tưởng, xin lỗi."
+        },
+        {
+          "id": "dd3_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những cách rèn luyện thói quen HAM HỌC HỎI hiệu quả:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Đọc thêm sách báo thiếu nhi, từ điển, sách khoa học phù hợp lứa tuổi.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Quan sát thiên nhiên, cuộc sống xung quanh và ghi chép điều hay.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Chỉ chơi game cả ngày không đọc sách.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Thảo luận nhóm và học hỏi điểm hay của bạn bè.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Mạnh dạn đặt câu hỏi 'Tại sao?' với bố mẹ, thầy cô.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Chế giễu bạn khi bạn hỏi câu đơn giản.",
+              "correct": false
+            }
+          ],
+          "explain": "Đọc sách, quan sát thực tế, thảo luận nhóm và đặt câu hỏi giúp phát triển tinh thần ham học hỏi."
+        },
+        {
+          "id": "dd3_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Tự liên hệ bản thân:",
+          "subPrompt": "Hãy kể lại một lần em đã giữ lời hứa với bố mẹ, thầy cô hoặc bạn bè và cảm xúc của em khi làm được điều đó.",
+          "sampleAnswer": "Ví dụ: Đầu học kì 1, em hứa với mẹ sẽ tự giác dọn góc học tập gọn gàng sau mỗi buổi tối học bài. Suốt mấy tháng qua, tối nào học xong em cũng xếp sách vở ngay ngắn rồi mới đi ngủ. Mẹ rất vui và khen em đã lớn, biết giữ lời hứa. Em cảm thấy rất tự hào về bản thân.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Tích cực hoàn thành nhiệm vụ & Khám phá bản thân",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 6 & 7 Đạo đức 3 KNTT",
+      "questions": [
+        {
+          "id": "dd4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Hành động nào thể hiện bạn học sinh TÍCH CỰC HOÀN THÀNH NHIỆM VỤ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đợi bố mẹ nhắc nhiều lần mới chịu làm bài tập."
+            },
+            {
+              "key": "B",
+              "text": "Chủ động thực hiện phần việc trực nhật được phân công đến nơi đến chốn."
+            },
+            {
+              "key": "C",
+              "text": "Đùn đẩy việc khó cho bạn khác trong nhóm."
+            },
+            {
+              "key": "D",
+              "text": "Làm qua loa cho xong rồi đi chơi."
+            }
+          ],
+          "answer": "B",
+          "explain": "Tích cực hoàn thành nhiệm vụ là tự giác, cố gắng làm tốt phần việc được giao đúng hạn."
+        },
+        {
+          "id": "dd4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Việc KHÁM PHÁ BẢN THÂN (biết điểm mạnh, điểm hạn chế của mình) có ích lợi gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Để khoe khoang với mọi người."
+            },
+            {
+              "key": "B",
+              "text": "Để phát huy điểm mạnh và tìm cách khắc phục điểm hạn chế."
+            },
+            {
+              "key": "C",
+              "text": "Để tự ti không dám làm gì."
+            },
+            {
+              "key": "D",
+              "text": "Không cần biết bản thân mình thế nào."
+            }
+          ],
+          "answer": "B",
+          "explain": "Hiểu rõ bản thân giúp ta tự tin phát huy sở trường, đồng thời rèn luyện để sửa chữa điểm còn yếu."
+        },
+        {
+          "id": "dd4_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Mỗi người đều có những điểm mạnh và điểm hạn chế riêng.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Nếu thấy mình viết chữ chưa đẹp, em nên luyện viết mỗi ngày để tiến bộ hơn.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Khi nhận nhiệm vụ nhóm mà gặp khó khăn, em nên bỏ cuộc ngay.",
+              "answer": "S"
+            },
+            {
+              "id": "d",
+              "text": "Em có thể khám phá bản thân qua nhận xét chân thành của bố mẹ, thầy cô và bạn bè.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Khi gặp khó khăn, cần kiên trì tìm giải pháp hoặc nhờ hỗ trợ thay vì bỏ cuộc."
+        },
+        {
+          "id": "dd4_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối điểm hạn chế với cách khắc phục phù hợp:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Hay quên đồ dùng học tập"
+            },
+            {
+              "id": "2",
+              "label": "2. Nhút nhát khi phát biểu trước lớp"
+            },
+            {
+              "id": "3",
+              "label": "3. Đọc tiếng Anh còn chưa trôi chảy"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Nghe băng/mẫu và luyện đọc to mỗi ngày"
+            },
+            {
+              "id": "b",
+              "label": "b. Soạn sách vở theo thời khóa biểu từ tối hôm trước"
+            },
+            {
+              "id": "c",
+              "label": "c. Tập nói trước gương và mạnh dạn giơ tay phát biểu ý kiến ngắn"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "c",
+            "3": "a"
+          },
+          "explain": "1-b, 2-c, 3-a."
+        },
+        {
+          "id": "dd4_q5",
+          "num": 5,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các bước để hoàn thành tốt một nhiệm vụ được cô giáo giao (1 → 4):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Kiểm tra lại kết quả xem đã đầy đủ và cẩn thận chưa.",
+              "answer": "3"
+            },
+            {
+              "id": "b",
+              "text": "Lắng nghe kĩ yêu cầu và lập kế hoạch thực hiện.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Báo cáo/nộp kết quả đúng thời hạn.",
+              "answer": "4"
+            },
+            {
+              "id": "d",
+              "text": "Tập trung thực hiện nghiêm túc, kiên trì vượt khó.",
+              "answer": "2"
+            }
+          ],
+          "explain": "Hiểu yêu cầu (1) → Thực hiện tập trung (2) → Kiểm tra lại (3) → Nộp đúng hạn (4)."
+        },
+        {
+          "id": "dd4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền từ thích hợp:",
+          "wordBank": [
+            "điểm mạnh",
+            "tự tin",
+            "khắc phục",
+            "trách nhiệm"
+          ],
+          "parts": [
+            "Khi nhận nhiệm vụ, em làm với tinh thần ",
+            {
+              "blankIndex": 0,
+              "answer": "trách nhiệm"
+            },
+            " cao nhất. Biết rõ ",
+            {
+              "blankIndex": 1,
+              "answer": "điểm mạnh"
+            },
+            " giúp em thêm ",
+            {
+              "blankIndex": 2,
+              "answer": "tự tin"
+            },
+            ", còn nhận ra điểm yếu giúp em cố gắng ",
+            {
+              "blankIndex": 3,
+              "answer": "khắc phục"
+            },
+            "."
+          ],
+          "explain": "Thứ tự: trách nhiệm, điểm mạnh, tự tin, khắc phục."
+        },
+        {
+          "id": "dd4_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những nhiệm vụ phù hợp mà học sinh lớp 3 cần tự giác hoàn thành:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Làm bài tập về nhà và chuẩn bị bài mới trước khi đi ngủ.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Tự gấp chăn màn, xếp quần áo gọn gàng.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Lái xe máy đi chợ giúp mẹ.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Trực nhật lớp học đúng phiên được phân công.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Tưới cây và dọn bàn ăn cùng gia đình.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Làm hộ bài kiểm tra cho bạn cùng bàn.",
+              "correct": false
+            }
+          ],
+          "explain": "Học sinh lớp 3 cần tự giác học tập, làm việc nhà vừa sức và trực nhật lớp, không làm việc trái quy định hoặc gian lận."
+        },
+        {
+          "id": "dd4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Khám phá bản thân em:",
+          "subPrompt": "Hãy nêu 2 điểm mạnh của em và 1 điểm em muốn rèn luyện để tốt hơn trong học kì tới.",
+          "sampleAnswer": "• Điểm mạnh 1: Em rất chăm chỉ và viết chữ sạch đẹp.\n• Điểm mạnh 2: Em hòa đồng, thích giúp đỡ bạn bè và yêu ca hát.\n• Điểm cần rèn luyện: Em cần mạnh dạn giơ tay phát biểu ý kiến hơn trong giờ học và không quên hộp bút khi đi học.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Tổng ôn Đạo đức Lớp 3 Học kì 1",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bao gồm tất cả Bài 1–7",
+      "questions": [
+        {
+          "id": "dd5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Trong các hành vi sau, hành vi nào KHÔNG đúng với chuẩn mực đạo đức đã học?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đứng nghiêm trang khi chào cờ."
+            },
+            {
+              "key": "B",
+              "text": "Giữ lời hứa trả đồ đúng hẹn cho bạn."
+            },
+            {
+              "key": "C",
+              "text": "Nói to, gây ồn ào khi bác hàng xóm đang nghỉ ngơi."
+            },
+            {
+              "key": "D",
+              "text": "Chủ động học hỏi điều hay từ sách và thầy cô."
+            }
+          ],
+          "answer": "C",
+          "explain": "Gây ồn ào làm phiền hàng xóm là hành vi thiếu quan tâm."
+        },
+        {
+          "id": "dd5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi được giao nhiệm vụ làm báo tường cùng nhóm 4 bạn, em nên có thái độ như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lắng nghe ý kiến các bạn và tích cực làm tốt phần việc của mình."
+            },
+            {
+              "key": "B",
+              "text": "Chỉ ngồi chơi vì đã có bạn nhóm trưởng làm hết."
+            },
+            {
+              "key": "C",
+              "text": "Bắt các bạn phải làm hoàn toàn theo ý mình."
+            },
+            {
+              "key": "D",
+              "text": "Làm đến nửa chừng thì nghỉ."
+            }
+          ],
+          "answer": "A",
+          "explain": "Hợp tác, lắng nghe và có trách nhiệm với phần việc chung giúp cả nhóm hoàn thành xuất sắc."
+        },
+        {
+          "id": "dd5_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tự hào về Tổ quốc Việt Nam là biết yêu quê hương, con người và văn hóa truyền thống Việt Nam.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Người có điểm yếu nghĩa là người kém cỏi, không có tài năng gì.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Thất hứa nhiều lần sẽ khiến bạn bè không còn tin tưởng mình nữa.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Biết ơn các anh hùng liệt sĩ cũng là biểu hiện của lòng yêu Tổ quốc.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Ai cũng có điểm mạnh và điểm cần cố gắng; điều quan trọng là nhận ra và rèn luyện mỗi ngày."
+        },
+        {
+          "id": "dd5_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối bài học đạo đức với việc làm cụ thể tương ứng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Yêu Tổ quốc Việt Nam"
+            },
+            {
+              "id": "2",
+              "label": "2. Quan tâm hàng xóm"
+            },
+            {
+              "id": "3",
+              "label": "3. Ham học hỏi"
+            },
+            {
+              "id": "4",
+              "label": "4. Giữ lời hứa"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Đem trả lại sách cho bạn đúng hẹn"
+            },
+            {
+              "id": "b",
+              "label": "b. Đọc sách khoa học và hỏi cô giáo bài khó"
+            },
+            {
+              "id": "c",
+              "label": "c. Chào hỏi bác tổ trưởng và giữ vệ sinh ngõ chung"
+            },
+            {
+              "id": "d",
+              "label": "d. Hát Quốc ca nghiêm trang và bảo vệ cây xanh đất nước"
+            }
+          ],
+          "answer": {
+            "1": "d",
+            "2": "c",
+            "3": "b",
+            "4": "a"
+          },
+          "explain": "1-d, 2-c, 3-b, 4-a."
+        },
+        {
+          "id": "dd5_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nếu phát hiện bạn thân của mình đang lười học và hay trốn trực nhật, em nên làm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khuyên bảo bạn chăm chỉ, nhắc bạn cùng làm trực nhật cho vui."
+            },
+            {
+              "key": "B",
+              "text": "Bao che và làm thay cho bạn mãi mãi."
+            },
+            {
+              "key": "C",
+              "text": "Nghỉ chơi với bạn ngay."
+            },
+            {
+              "key": "D",
+              "text": "Bắt chước trốn trực nhật giống bạn."
+            }
+          ],
+          "answer": "A",
+          "explain": "Khuyên nhủ chân thành và động viên bạn cùng làm việc có trách nhiệm là cách giúp bạn tiến bộ."
+        },
+        {
+          "id": "dd5_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Hoàn thành 5 điều Bác Hồ dạy thiếu niên, nhi đồng (trích đoạn):",
+          "wordBank": [
+            "yêu Tổ quốc",
+            "học tập tốt",
+            "đoàn kết tốt",
+            "khiêm tốn"
+          ],
+          "parts": [
+            "Điều 1: Yêu Tổ quốc, yêu đồng bào (",
+            {
+              "blankIndex": 0,
+              "answer": "yêu Tổ quốc"
+            },
+            ").",
+            "\nĐiều 2: ",
+            {
+              "blankIndex": 1,
+              "answer": "học tập tốt"
+            },
+            ", lao động tốt.",
+            "\nĐiều 3: ",
+            {
+              "blankIndex": 2,
+              "answer": "đoàn kết tốt"
+            },
+            ", kỉ luật tốt.",
+            "\nĐiều 5: ",
+            {
+              "blankIndex": 3,
+              "answer": "khiêm tốn"
+            },
+            ", thật thà, dũng cảm."
+          ],
+          "explain": "5 điều Bác Hồ dạy là kim chỉ nam rèn luyện đạo đức cho thiếu nhi Việt Nam."
+        },
+        {
+          "id": "dd5_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Xử lí tình huống:",
+          "subPrompt": "Buổi chiều, em hẹn với mẹ là sẽ làm xong bài tập Toán trước 5 giờ để đi dạo cùng mẹ. Nhưng đến 4 giờ 30, bạn rủ em sang nhà chơi xếp hình rất vui. Em sẽ quyết định thế nào?",
+          "sampleAnswer": "• Em sẽ từ chối khéo bạn, giải thích là mình đã hứa với mẹ làm xong bài tập trước 5 giờ và hẹn bạn sang cuối tuần chơi cùng.\n• Em quay vào ngồi học nghiêm túc để hoàn thành bài đúng như lời đã hứa với mẹ.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "dd5_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi bày tỏ cảm nghĩ:",
+          "subPrompt": "Vì sao khi nghe hoặc thấy những việc làm tốt, tấm gương hiếu học ở quanh mình, chúng ta nên học tập theo?",
+          "sampleAnswer": "• Vì những tấm gương tốt giúp chúng ta có thêm động lực cố gắng, sửa chữa thói quen chưa tốt.\n• Noi theo gương tốt giúp bản thân ngày càng tiến bộ, trở thành con ngoan, trò giỏi và mang lại niềm vui cho gia đình, thầy cô.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "alphabet",
+  "order": 0,
+  "unitLabel": "Starter",
+  "emoji": "🔤",
+  "title": "The Alphabet (A–Z)",
+  "fullTitle": "Bé Học Bảng Chữ Cái (The Alphabet A–Z)",
+  "subtitle": "Bảng chữ cái",
+  "items": [
+    {
+      "id": "a",
+      "en": "A",
+      "audio": "a",
+      "ipa": "/eɪ/",
+      "vi": "A - Apple",
+      "emoji": "🍎",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A is for Apple.",
+      "sentVi": "Chữ A trong từ Quả táo."
+    },
+    {
+      "id": "b",
+      "en": "B",
+      "audio": "b",
+      "ipa": "/biː/",
+      "vi": "B - Ball",
+      "emoji": "⚽",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "B is for Ball.",
+      "sentVi": "Chữ B trong từ Quả bóng."
+    },
+    {
+      "id": "c",
+      "en": "C",
+      "audio": "c",
+      "ipa": "/siː/",
+      "vi": "C - Cat",
+      "emoji": "🐱",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "C is for Cat.",
+      "sentVi": "Chữ C trong từ Con mèo."
+    },
+    {
+      "id": "d",
+      "en": "D",
+      "audio": "d",
+      "ipa": "/diː/",
+      "vi": "D - Dog",
+      "emoji": "🐶",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "D is for Dog.",
+      "sentVi": "Chữ D trong từ Con chó."
+    },
+    {
+      "id": "e",
+      "en": "E",
+      "audio": "e",
+      "ipa": "/iː/",
+      "vi": "E - Egg",
+      "emoji": "🥚",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "E is for Egg.",
+      "sentVi": "Chữ E trong từ Quả trứng."
+    },
+    {
+      "id": "f",
+      "en": "F",
+      "audio": "f",
+      "ipa": "/ef/",
+      "vi": "F - Fish",
+      "emoji": "🐟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "F is for Fish.",
+      "sentVi": "Chữ F trong từ Con cá."
+    },
+    {
+      "id": "g",
+      "en": "G",
+      "audio": "g",
+      "ipa": "/dʒiː/",
+      "vi": "G - Grape",
+      "emoji": "🍇",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "G is for Grape.",
+      "sentVi": "Chữ G trong từ Quả nho."
+    },
+    {
+      "id": "h",
+      "en": "H",
+      "audio": "h",
+      "ipa": "/eɪtʃ/",
+      "vi": "H - Hat",
+      "emoji": "👒",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "H is for Hat.",
+      "sentVi": "Chữ H trong từ Cái mũ."
+    },
+    {
+      "id": "i",
+      "en": "I",
+      "audio": "i",
+      "ipa": "/aɪ/",
+      "vi": "I - Ice cream",
+      "emoji": "🍦",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I is for Ice cream.",
+      "sentVi": "Chữ I trong từ Cây kem."
+    },
+    {
+      "id": "j",
+      "en": "J",
+      "audio": "j",
+      "ipa": "/dʒeɪ/",
+      "vi": "J - Juice",
+      "emoji": "🧃",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "J is for Juice.",
+      "sentVi": "Chữ J trong từ Nước ép."
+    },
+    {
+      "id": "k",
+      "en": "K",
+      "audio": "k",
+      "ipa": "/keɪ/",
+      "vi": "K - Kite",
+      "emoji": "🪁",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "K is for Kite.",
+      "sentVi": "Chữ K trong từ Cánh diều."
+    },
+    {
+      "id": "l",
+      "en": "L",
+      "audio": "l",
+      "ipa": "/el/",
+      "vi": "L - Lion",
+      "emoji": "🦁",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "L is for Lion.",
+      "sentVi": "Chữ L trong từ Sư tử."
+    },
+    {
+      "id": "m",
+      "en": "M",
+      "audio": "m",
+      "ipa": "/em/",
+      "vi": "M - Monkey",
+      "emoji": "🐒",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "M is for Monkey.",
+      "sentVi": "Chữ M trong từ Con khỉ."
+    },
+    {
+      "id": "n",
+      "en": "N",
+      "audio": "n",
+      "ipa": "/en/",
+      "vi": "N - Nose",
+      "emoji": "👃",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "N is for Nose.",
+      "sentVi": "Chữ N trong từ Cái mũi."
+    },
+    {
+      "id": "o",
+      "en": "O",
+      "audio": "o",
+      "ipa": "/oʊ/",
+      "vi": "O - Orange",
+      "emoji": "🍊",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "O is for Orange.",
+      "sentVi": "Chữ O trong từ Quả cam."
+    },
+    {
+      "id": "p",
+      "en": "P",
+      "audio": "p",
+      "ipa": "/piː/",
+      "vi": "P - Panda",
+      "emoji": "🐼",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "P is for Panda.",
+      "sentVi": "Chữ P trong từ Gấu trúc."
+    },
+    {
+      "id": "q",
+      "en": "Q",
+      "audio": "q",
+      "ipa": "/kjuː/",
+      "vi": "Q - Queen",
+      "emoji": "👑",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Q is for Queen.",
+      "sentVi": "Chữ Q trong từ Nữ hoàng."
+    },
+    {
+      "id": "r",
+      "en": "R",
+      "audio": "r",
+      "ipa": "/ɑːr/",
+      "vi": "R - Rabbit",
+      "emoji": "🐰",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "R is for Rabbit.",
+      "sentVi": "Chữ R trong từ Con thỏ."
+    },
+    {
+      "id": "s",
+      "en": "S",
+      "audio": "s",
+      "ipa": "/es/",
+      "vi": "S - Sun",
+      "emoji": "🌞",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "S is for Sun.",
+      "sentVi": "Chữ S trong từ Mặt trời."
+    },
+    {
+      "id": "t",
+      "en": "T",
+      "audio": "t",
+      "ipa": "/tiː/",
+      "vi": "T - Tiger",
+      "emoji": "🐯",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "T is for Tiger.",
+      "sentVi": "Chữ T trong từ Con hổ."
+    },
+    {
+      "id": "u",
+      "en": "U",
+      "audio": "u",
+      "ipa": "/juː/",
+      "vi": "U - Umbrella",
+      "emoji": "☂️",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "U is for Umbrella.",
+      "sentVi": "Chữ U trong từ Cái ô."
+    },
+    {
+      "id": "v",
+      "en": "V",
+      "audio": "v",
+      "ipa": "/viː/",
+      "vi": "V - Violin",
+      "emoji": "🎻",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "V is for Violin.",
+      "sentVi": "Chữ V trong từ Đàn vi-ô-lông."
+    },
+    {
+      "id": "w",
+      "en": "W",
+      "audio": "w",
+      "ipa": "/ˈdʌbljuː/",
+      "vi": "W - Water",
+      "emoji": "💧",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "W is for Water.",
+      "sentVi": "Chữ W trong từ Nước."
+    },
+    {
+      "id": "x",
+      "en": "X",
+      "audio": "x",
+      "ipa": "/eks/",
+      "vi": "X - Xylophone",
+      "emoji": "🎼",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "X is for Xylophone.",
+      "sentVi": "Chữ X trong từ Đàn gõ."
+    },
+    {
+      "id": "y",
+      "en": "Y",
+      "audio": "y",
+      "ipa": "/waɪ/",
+      "vi": "Y - Yellow",
+      "emoji": "💛",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Y is for Yellow.",
+      "sentVi": "Chữ Y trong từ Màu vàng."
+    },
+    {
+      "id": "z",
+      "en": "Z",
+      "audio": "z",
+      "ipa": "/ziː/",
+      "vi": "Z - Zebra",
+      "emoji": "🦓",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Z is for Zebra.",
+      "sentVi": "Chữ Z trong từ Ngựa vằn."
+    }
+  ],
+  "song": {
+    "title": "The Alphabet Is So Much Fun & The Alphabet Song",
+    "videos": [
+      {
+        "id": "kDdg2M1_EuE",
+        "label": "🔤 The Alphabet Is So Much Fun"
+      },
+      {
+        "id": "vD98OvvDNEs",
+        "label": "🎶 The Alphabet Song"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "A B C D E F G — H I J K L M N O P!"
+          }
+        ],
+        "vi": "A B C D E F G — H I J K L M N O P!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Q R S — T U V — W X — Y and Z!"
+          }
+        ],
+        "vi": "Q R S — T U V — W X — Y và Z!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Chữ Cái"
+}

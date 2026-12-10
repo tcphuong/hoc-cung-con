@@ -1,0 +1,224 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "my-house",
+  "order": 13,
+  "unitLabel": "Unit 13–14",
+  "emoji": "🏠",
+  "title": "My House & Rooms",
+  "fullTitle": "Bé Học Ngôi Nhà (My House & Rooms)",
+  "subtitle": "Ngôi nhà & Phòng",
+  "items": [
+    {
+      "id": "livingroom",
+      "en": "Living Room",
+      "audio": "living",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "vi": "Phòng khách",
+      "emoji": "🛋️",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "We watch TV in the living room.",
+      "sentVi": "Cả nhà xem TV ở phòng khách."
+    },
+    {
+      "id": "bedroom",
+      "en": "Bedroom",
+      "audio": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "vi": "Phòng ngủ",
+      "emoji": "🛏️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "This is my bedroom.",
+      "sentVi": "Đây là phòng ngủ của con."
+    },
+    {
+      "id": "kitchen",
+      "en": "Kitchen",
+      "audio": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "vi": "Nhà bếp",
+      "emoji": "🍳",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Mom cooks in the kitchen.",
+      "sentVi": "Mẹ nấu ăn trong nhà bếp."
+    },
+    {
+      "id": "bathroom",
+      "en": "Bathroom",
+      "audio": "bathroom",
+      "ipa": "/ˈbæθruːm/",
+      "vi": "Phòng tắm",
+      "emoji": "🛁",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Wash your hands in the bathroom.",
+      "sentVi": "Rửa tay trong phòng tắm nhé."
+    },
+    {
+      "id": "diningroom",
+      "en": "Dining Room",
+      "audio": "dining",
+      "ipa": "/ˈdaɪnɪŋ ruːm/",
+      "vi": "Phòng ăn",
+      "emoji": "🍽️",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "We eat in the dining room.",
+      "sentVi": "Chúng ta ăn cơm ở phòng ăn."
+    },
+    {
+      "id": "garden",
+      "en": "Garden",
+      "audio": "garden",
+      "ipa": "/ˈɡɑːrdn/",
+      "vi": "Khu vườn",
+      "emoji": "🌷",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "There are flowers in the garden.",
+      "sentVi": "Có nhiều hoa trong vườn."
+    },
+    {
+      "id": "bed",
+      "en": "Bed",
+      "audio": "bed",
+      "ipa": "/bed/",
+      "vi": "Cái giường",
+      "emoji": "🛌",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "My bed is soft.",
+      "sentVi": "Chiếc giường của con thật êm."
+    },
+    {
+      "id": "desk",
+      "en": "Desk",
+      "audio": "desk",
+      "ipa": "/desk/",
+      "vi": "Bàn học",
+      "emoji": "🖥️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I study at my desk.",
+      "sentVi": "Con học bài ở bàn học."
+    },
+    {
+      "id": "chair",
+      "en": "Chair",
+      "audio": "chair",
+      "ipa": "/tʃer/",
+      "vi": "Cái ghế",
+      "emoji": "🪑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Sit on the chair.",
+      "sentVi": "Ngồi lên ghế nhé."
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "audio": "lamp",
+      "ipa": "/læmp/",
+      "vi": "Đèn ngủ / Đèn bàn",
+      "emoji": "💡",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Turn on the lamp.",
+      "sentVi": "Bật đèn lên nào."
+    },
+    {
+      "id": "window",
+      "en": "Window",
+      "audio": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "vi": "Cửa sổ",
+      "emoji": "🪟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Open the window!",
+      "sentVi": "Mở cửa sổ ra nào!"
+    },
+    {
+      "id": "door",
+      "en": "Door",
+      "audio": "door",
+      "ipa": "/dɔːr/",
+      "vi": "Cửa ra vào",
+      "emoji": "🚪",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Close the door, please.",
+      "sentVi": "Đóng cửa lại nhé."
+    }
+  ],
+  "song": {
+    "title": "Hide & Seek Around The House",
+    "videos": [
+      {
+        "id": "CnevsHDtJXo",
+        "label": "🏡 Hide & Seek Around The House"
+      },
+      {
+        "id": "2sClBxucyf8",
+        "label": "🍳 In The Kitchen"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Are you in the "
+          },
+          {
+            "text": "bedroom",
+            "part": "bedroom"
+          },
+          {
+            "text": "? Are you in the "
+          },
+          {
+            "text": "kitchen",
+            "part": "kitchen"
+          },
+          {
+            "text": "?"
+          }
+        ],
+        "vi": "Bạn có ở trong phòng ngủ không? Bạn có ở trong nhà bếp không?"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look in the "
+          },
+          {
+            "text": "living room",
+            "part": "livingroom"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "bathroom",
+            "part": "bathroom"
+          },
+          {
+            "text": ", and the "
+          },
+          {
+            "text": "garden",
+            "part": "garden"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Hãy nhìn vào phòng khách, phòng tắm và khu vườn nhé!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Phòng & Đồ Vật"
+}

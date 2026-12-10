@@ -1,0 +1,519 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-08-bong-da-o-nha",
+  "order": 8,
+  "unitLabel": "Unit 15–16",
+  "emoji": "⚽",
+  "title": "Bóng đá & Ở nhà",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t8",
+      "name": "Lớp 1 • Unit 15–16: Bóng đá & Ở nhà (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Football",
+            "chunks": [
+              "Foot",
+              "ball"
+            ],
+            "ipa": "/ˈfʊtbɔːl/",
+            "vi": "Bóng đá",
+            "e": "⚽",
+            "sent": "I play football.",
+            "related": [
+              {
+                "w": "Kick",
+                "vi": "Đá",
+                "e": "🦵"
+              },
+              {
+                "w": "Goal",
+                "vi": "Bàn thắng",
+                "e": "🥅"
+              },
+              {
+                "w": "Field",
+                "vi": "Sân",
+                "e": "🌿"
+              },
+              {
+                "w": "Team",
+                "vi": "Đội",
+                "e": "🧑‍🤝‍🧑"
+              }
+            ]
+          },
+          {
+            "w": "Father",
+            "chunks": [
+              "Fa",
+              "ther"
+            ],
+            "ipa": "/ˈfɑːðər/",
+            "vi": "Bố / Ba",
+            "e": "👨",
+            "sent": "Point to father.",
+            "related": [
+              {
+                "w": "Dad",
+                "vi": "Ba",
+                "e": "🧔"
+              },
+              {
+                "w": "Strong",
+                "vi": "Khỏe",
+                "e": "💪"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "⚽"
+              },
+              {
+                "w": "Love",
+                "vi": "Yêu",
+                "e": "❤️"
+              }
+            ]
+          },
+          {
+            "w": "Face",
+            "chunks": [
+              "Fa",
+              "ce"
+            ],
+            "ipa": "/feɪs/",
+            "vi": "Khuôn mặt",
+            "e": "😊",
+            "sent": "A smiling face.",
+            "related": [
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😁"
+              },
+              {
+                "w": "Eye",
+                "vi": "Mắt",
+                "e": "👀"
+              },
+              {
+                "w": "Nose",
+                "vi": "Mũi",
+                "e": "👃"
+              },
+              {
+                "w": "Wash",
+                "vi": "Rửa",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Foot",
+            "chunks": [
+              "Fo",
+              "ot"
+            ],
+            "ipa": "/fʊt/",
+            "vi": "Bàn chân",
+            "e": "🦶",
+            "sent": "Kick with your foot.",
+            "related": [
+              {
+                "w": "Shoe",
+                "vi": "Giày",
+                "e": "👟"
+              },
+              {
+                "w": "Sock",
+                "vi": "Tất",
+                "e": "🧦"
+              },
+              {
+                "w": "Kick",
+                "vi": "Đá",
+                "e": "🦵"
+              },
+              {
+                "w": "Toe",
+                "vi": "Ngón chân",
+                "e": "👣"
+              }
+            ]
+          },
+          {
+            "w": "Goal",
+            "chunks": [
+              "Go",
+              "al"
+            ],
+            "ipa": "/ɡoʊl/",
+            "vi": "Khung thành",
+            "e": "🥅",
+            "sent": "Score a goal!",
+            "related": [
+              {
+                "w": "Score",
+                "vi": "Ghi bàn",
+                "e": "🎉"
+              },
+              {
+                "w": "Net",
+                "vi": "Lưới",
+                "e": "🕸️"
+              },
+              {
+                "w": "Ball",
+                "vi": "Bóng",
+                "e": "⚽"
+              },
+              {
+                "w": "Win",
+                "vi": "Thắng",
+                "e": "🏆"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Window",
+            "chunks": [
+              "Win",
+              "dow"
+            ],
+            "ipa": "/ˈwɪndoʊ/",
+            "vi": "Cửa sổ",
+            "e": "🪟",
+            "sent": "How many windows?",
+            "related": [
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "🔓"
+              },
+              {
+                "w": "Glass",
+                "vi": "Kính",
+                "e": "✨"
+              },
+              {
+                "w": "Wind",
+                "vi": "Gió",
+                "e": "🌬️"
+              },
+              {
+                "w": "Sun",
+                "vi": "Nắng",
+                "e": "☀️"
+              }
+            ]
+          },
+          {
+            "w": "Water",
+            "chunks": [
+              "Wa",
+              "ter"
+            ],
+            "ipa": "/ˈwɔːtər/",
+            "vi": "Nước",
+            "e": "💧",
+            "sent": "Drink some water.",
+            "related": [
+              {
+                "w": "Drink",
+                "vi": "Uống",
+                "e": "🥤"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Cold",
+                "vi": "Mát",
+                "e": "🧊"
+              },
+              {
+                "w": "Wash",
+                "vi": "Rửa",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Washing",
+            "chunks": [
+              "Wash",
+              "ing"
+            ],
+            "ipa": "/ˈwɑːʃɪŋ/",
+            "vi": "Rửa / Giặt",
+            "e": "🧼",
+            "sent": "Washing my hands.",
+            "related": [
+              {
+                "w": "Soap",
+                "vi": "Xà phòng",
+                "e": "🫧"
+              },
+              {
+                "w": "Hand",
+                "vi": "Tay",
+                "e": "✋"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              }
+            ]
+          },
+          {
+            "w": "Wall",
+            "chunks": [
+              "Wa",
+              "ll"
+            ],
+            "ipa": "/wɔːl/",
+            "vi": "Bức tường",
+            "e": "🧱",
+            "sent": "Picture on the wall.",
+            "related": [
+              {
+                "w": "Picture",
+                "vi": "Tranh",
+                "e": "🖼️"
+              },
+              {
+                "w": "Clock",
+                "vi": "Đồng hồ",
+                "e": "⏰"
+              },
+              {
+                "w": "Room",
+                "vi": "Phòng",
+                "e": "🏠"
+              },
+              {
+                "w": "High",
+                "vi": "Cao",
+                "e": "⬆️"
+              }
+            ]
+          },
+          {
+            "w": "Home",
+            "chunks": [
+              "Ho",
+              "me"
+            ],
+            "ipa": "/hoʊm/",
+            "vi": "Ngôi nhà",
+            "e": "🏠",
+            "sent": "Sweet home!",
+            "related": [
+              {
+                "w": "Family",
+                "vi": "Gia đình",
+                "e": "🏡"
+              },
+              {
+                "w": "Warm",
+                "vi": "Ấm áp",
+                "e": "❤️"
+              },
+              {
+                "w": "Room",
+                "vi": "Phòng",
+                "e": "🛋️"
+              },
+              {
+                "w": "Love",
+                "vi": "Yêu",
+                "e": "💖"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Sofa",
+            "chunks": [
+              "So",
+              "fa"
+            ],
+            "ipa": "/ˈsoʊfə/",
+            "vi": "Ghế sô-pha",
+            "e": "🛋️",
+            "sent": "Sit on the sofa.",
+            "related": [
+              {
+                "w": "Sit",
+                "vi": "Ngồi",
+                "e": "🧘"
+              },
+              {
+                "w": "Soft",
+                "vi": "Êm",
+                "e": "☁️"
+              },
+              {
+                "w": "TV",
+                "vi": "Ti vi",
+                "e": "📺"
+              },
+              {
+                "w": "Living",
+                "vi": "Phòng khách",
+                "e": "🏡"
+              }
+            ]
+          },
+          {
+            "w": "Broom",
+            "chunks": [
+              "Bro",
+              "om"
+            ],
+            "ipa": "/bruːm/",
+            "vi": "Cái chổi",
+            "e": "🧹",
+            "sent": "Sweep with a broom.",
+            "related": [
+              {
+                "w": "Sweep",
+                "vi": "Quét",
+                "e": "🧹"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Floor",
+                "vi": "Sàn",
+                "e": "🏠"
+              },
+              {
+                "w": "Help",
+                "vi": "Giúp mẹ",
+                "e": "🤝"
+              }
+            ]
+          },
+          {
+            "w": "Towel",
+            "chunks": [
+              "Tow",
+              "el"
+            ],
+            "ipa": "/ˈtaʊəl/",
+            "vi": "Khăn tắm",
+            "e": "🛁",
+            "sent": "A soft towel.",
+            "related": [
+              {
+                "w": "Dry",
+                "vi": "Lau khô",
+                "e": "✨"
+              },
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "Bath",
+                "vi": "Tắm",
+                "e": "🚿"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Key",
+            "chunks": [
+              "K",
+              "ey"
+            ],
+            "ipa": "/kiː/",
+            "vi": "Chìa khóa",
+            "e": "🔑",
+            "sent": "House key.",
+            "related": [
+              {
+                "w": "Lock",
+                "vi": "Khóa",
+                "e": "🔒"
+              },
+              {
+                "w": "Door",
+                "vi": "Cửa",
+                "e": "🚪"
+              },
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "🔓"
+              },
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              }
+            ]
+          },
+          {
+            "w": "Trophy",
+            "chunks": [
+              "Tro",
+              "phy"
+            ],
+            "ipa": "/ˈtroʊfi/",
+            "vi": "Cúp vô địch",
+            "e": "🏆",
+            "sent": "Win the trophy!",
+            "related": [
+              {
+                "w": "Win",
+                "vi": "Thắng",
+                "e": "🎉"
+              },
+              {
+                "w": "Gold",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Team",
+                "vi": "Đội",
+                "e": "🧑‍🤝‍🧑"
+              },
+              {
+                "w": "Happy",
+                "vi": "Vui",
+                "e": "😄"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

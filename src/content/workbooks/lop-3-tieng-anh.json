@@ -1,0 +1,2369 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "kind": "g3",
+  "title": "Sách Bài Tập Tiếng Anh Lớp 3",
+  "subtitle": "12 Chủ đề • Điền chữ cái • Sắp xếp câu • Đọc & Chọn đáp án",
+  "units": [
+    {
+      "id": "U1-2",
+      "name": "Unit 1–2: Hello & Names",
+      "vi": "Chào hỏi & Tên tuổi",
+      "puzzles": [
+        {
+          "e": "👋",
+          "vi": "Xin chào",
+          "miss": "H_LLO",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Hello"
+        },
+        {
+          "e": "🌅",
+          "vi": "Buổi sáng",
+          "miss": "M_RNING",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Morning"
+        },
+        {
+          "e": "🖐️",
+          "vi": "Tạm biệt",
+          "miss": "GOOD_YE",
+          "ans": "B",
+          "opts": [
+            "B",
+            "D",
+            "P",
+            "T"
+          ],
+          "full": "Goodbye"
+        },
+        {
+          "e": "🏷️",
+          "vi": "Tên",
+          "miss": "N_ME",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Name"
+        },
+        {
+          "e": "🎂",
+          "vi": "Tuổi / Già",
+          "miss": "_LD",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Old"
+        },
+        {
+          "e": "😊",
+          "vi": "Khỏe / Tốt",
+          "miss": "F_NE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Fine"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Tên của bạn là gì?",
+          "words": [
+            "What's",
+            "your",
+            "name?"
+          ]
+        },
+        {
+          "vi": "Tên mình là Linh.",
+          "words": [
+            "My",
+            "name's",
+            "Linh."
+          ]
+        },
+        {
+          "vi": "Bạn có khỏe không?",
+          "words": [
+            "How",
+            "are",
+            "you?"
+          ]
+        },
+        {
+          "vi": "Mình khỏe, cảm ơn bạn.",
+          "words": [
+            "I'm",
+            "fine,",
+            "thank",
+            "you."
+          ]
+        },
+        {
+          "vi": "Bạn bao nhiêu tuổi?",
+          "words": [
+            "How",
+            "old",
+            "are",
+            "you?"
+          ]
+        },
+        {
+          "vi": "Mình tám tuổi.",
+          "words": [
+            "I'm",
+            "eight",
+            "years",
+            "old."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "A: What's your name? — B: ___ name's Linh.",
+          "opts": [
+            "My",
+            "Your",
+            "She"
+          ],
+          "ans": "My"
+        },
+        {
+          "q": "A: How ___ are you? — B: I'm eight years old.",
+          "opts": [
+            "old",
+            "fine",
+            "name"
+          ],
+          "ans": "old"
+        },
+        {
+          "q": "A: How are you? — B: Fine, ___ you.",
+          "opts": [
+            "thank",
+            "hello",
+            "bye"
+          ],
+          "ans": "thank"
+        },
+        {
+          "q": "Hello, I ___ Mai.",
+          "opts": [
+            "am",
+            "is",
+            "are"
+          ],
+          "ans": "am"
+        },
+        {
+          "q": "___ morning, teacher!",
+          "opts": [
+            "Good",
+            "Fine",
+            "Nice"
+          ],
+          "ans": "Good"
+        },
+        {
+          "q": "Goodbye, Ben! — ___, Lucy!",
+          "opts": [
+            "Bye",
+            "Hi",
+            "How"
+          ],
+          "ans": "Bye"
+        }
+      ]
+    },
+    {
+      "id": "U4",
+      "name": "Unit 4: Our Bodies",
+      "vi": "Cơ thể của chúng ta",
+      "puzzles": [
+        {
+          "e": "👃",
+          "vi": "Cái mũi",
+          "miss": "N_SE",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Nose"
+        },
+        {
+          "e": "👀",
+          "vi": "Đôi mắt",
+          "miss": "_YES",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Eyes"
+        },
+        {
+          "e": "👂",
+          "vi": "Đôi tai",
+          "miss": "E_RS",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Ears"
+        },
+        {
+          "e": "👄",
+          "vi": "Cái miệng",
+          "miss": "M_UTH",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Mouth"
+        },
+        {
+          "e": "✋",
+          "vi": "Bàn tay",
+          "miss": "H_ND",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Hand"
+        },
+        {
+          "e": "🙂",
+          "vi": "Cái đầu",
+          "miss": "H_AD",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Head"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Hãy chạm vào mũi của con!",
+          "words": [
+            "Touch",
+            "your",
+            "nose!"
+          ]
+        },
+        {
+          "vi": "Mở miệng ra nào!",
+          "words": [
+            "Open",
+            "your",
+            "mouth!"
+          ]
+        },
+        {
+          "vi": "Chạm vào tóc của con!",
+          "words": [
+            "Touch",
+            "your",
+            "hair!"
+          ]
+        },
+        {
+          "vi": "Đây là cái đầu của mình.",
+          "words": [
+            "This",
+            "is",
+            "my",
+            "head."
+          ]
+        },
+        {
+          "vi": "Đây là đôi mắt của mình.",
+          "words": [
+            "These",
+            "are",
+            "my",
+            "eyes."
+          ]
+        },
+        {
+          "vi": "Vỗ tay nào!",
+          "words": [
+            "Clap",
+            "your",
+            "hands!"
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "Listen with your ___.",
+          "opts": [
+            "ears",
+            "nose",
+            "hair"
+          ],
+          "ans": "ears"
+        },
+        {
+          "q": "Clap your ___.",
+          "opts": [
+            "hands",
+            "eyes",
+            "mouth"
+          ],
+          "ans": "hands"
+        },
+        {
+          "q": "Close your ___.",
+          "opts": [
+            "eyes",
+            "ears",
+            "hair"
+          ],
+          "ans": "eyes"
+        },
+        {
+          "q": "What's ___? — It's a nose.",
+          "opts": [
+            "this",
+            "these",
+            "they"
+          ],
+          "ans": "this"
+        },
+        {
+          "q": "Touch ___ head!",
+          "opts": [
+            "your",
+            "you",
+            "I"
+          ],
+          "ans": "your"
+        },
+        {
+          "q": "Open your ___!",
+          "opts": [
+            "mouth",
+            "hair",
+            "ear"
+          ],
+          "ans": "mouth"
+        }
+      ]
+    },
+    {
+      "id": "U5",
+      "name": "Unit 5: My Hobbies",
+      "vi": "Sở thích của em",
+      "puzzles": [
+        {
+          "e": "🏊‍♀️",
+          "vi": "Bơi lội",
+          "miss": "SW_MMING",
+          "ans": "I",
+          "opts": [
+            "I",
+            "E",
+            "A",
+            "U"
+          ],
+          "full": "Swimming"
+        },
+        {
+          "e": "📖",
+          "vi": "Đọc sách",
+          "miss": "R_ADING",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Reading"
+        },
+        {
+          "e": "✏️",
+          "vi": "Vẽ tranh",
+          "miss": "DR_WING",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Drawing"
+        },
+        {
+          "e": "🎤",
+          "vi": "Ca hát",
+          "miss": "S_NGING",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Singing"
+        },
+        {
+          "e": "💃",
+          "vi": "Nhảy múa",
+          "miss": "D_NCING",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Dancing"
+        },
+        {
+          "e": "👩‍🍳",
+          "vi": "Nấu ăn",
+          "miss": "C_OKING",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Cooking"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Sở thích của bạn là gì?",
+          "words": [
+            "What's",
+            "your",
+            "hobby?"
+          ]
+        },
+        {
+          "vi": "Mình thích vẽ tranh.",
+          "words": [
+            "I",
+            "like",
+            "drawing."
+          ]
+        },
+        {
+          "vi": "Mình thích ca hát và nhảy múa.",
+          "words": [
+            "I",
+            "like",
+            "singing",
+            "and",
+            "dancing."
+          ]
+        },
+        {
+          "vi": "Mình thích đọc sách.",
+          "words": [
+            "I",
+            "like",
+            "reading",
+            "books."
+          ]
+        },
+        {
+          "vi": "Mình thích bơi lội.",
+          "words": [
+            "It's",
+            "swimming."
+          ]
+        },
+        {
+          "vi": "Mình thích nấu ăn cùng mẹ.",
+          "words": [
+            "I",
+            "like",
+            "cooking."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "What's your hobby? — I like ___ books.",
+          "opts": [
+            "reading",
+            "cooking",
+            "swimming"
+          ],
+          "ans": "reading"
+        },
+        {
+          "q": "I like ___ a bike.",
+          "opts": [
+            "riding",
+            "singing",
+            "painting"
+          ],
+          "ans": "riding"
+        },
+        {
+          "q": "What's ___ hobby? — It's dancing.",
+          "opts": [
+            "your",
+            "you",
+            "me"
+          ],
+          "ans": "your"
+        },
+        {
+          "q": "I like ___ songs.",
+          "opts": [
+            "singing",
+            "cooking",
+            "running"
+          ],
+          "ans": "singing"
+        },
+        {
+          "q": "I like ___ pictures.",
+          "opts": [
+            "painting",
+            "swimming",
+            "running"
+          ],
+          "ans": "painting"
+        },
+        {
+          "q": "___ your hobby? — It's running.",
+          "opts": [
+            "What's",
+            "Who's",
+            "Where's"
+          ],
+          "ans": "What's"
+        }
+      ]
+    },
+    {
+      "id": "U6-7",
+      "name": "Unit 6–7: Our School",
+      "vi": "Trường học & Lớp học",
+      "puzzles": [
+        {
+          "e": "📚",
+          "vi": "Thư viện",
+          "miss": "LIBR_RY",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Library"
+        },
+        {
+          "e": "🏫",
+          "vi": "Trường học",
+          "miss": "SCH_OL",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "School"
+        },
+        {
+          "e": "🛝",
+          "vi": "Sân chơi",
+          "miss": "PLAYGR_UND",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Playground"
+        },
+        {
+          "e": "💻",
+          "vi": "Phòng máy",
+          "miss": "C_MPUTER",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Computer"
+        },
+        {
+          "e": "🎵",
+          "vi": "Âm nhạc",
+          "miss": "M_SIC",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Music"
+        },
+        {
+          "e": "🎨",
+          "vi": "Mỹ thuật",
+          "miss": "_RT",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Art"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Hãy đi đến thư viện nào.",
+          "words": [
+            "Let's",
+            "go",
+            "to",
+            "the",
+            "library."
+          ]
+        },
+        {
+          "vi": "Mời cả lớp đứng lên!",
+          "words": [
+            "Stand",
+            "up,",
+            "please!"
+          ]
+        },
+        {
+          "vi": "Mời các con ngồi xuống!",
+          "words": [
+            "Sit",
+            "down,",
+            "please!"
+          ]
+        },
+        {
+          "vi": "Em vào lớp được không ạ?",
+          "words": [
+            "May",
+            "I",
+            "come",
+            "in?"
+          ]
+        },
+        {
+          "vi": "Đây có phải trường của bạn không?",
+          "words": [
+            "Is",
+            "this",
+            "our",
+            "school?"
+          ]
+        },
+        {
+          "vi": "Hãy mở sách ra nào!",
+          "words": [
+            "Open",
+            "your",
+            "book!"
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "We play in the ___.",
+          "opts": [
+            "playground",
+            "library",
+            "art room"
+          ],
+          "ans": "playground"
+        },
+        {
+          "q": "___ your book, please!",
+          "opts": [
+            "Open",
+            "Stand",
+            "Sit"
+          ],
+          "ans": "Open"
+        },
+        {
+          "q": "Is this our classroom? — Yes, it ___.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        },
+        {
+          "q": "Let's go to the art ___.",
+          "opts": [
+            "room",
+            "desk",
+            "pen"
+          ],
+          "ans": "room"
+        },
+        {
+          "q": "May I go out? — Yes, you ___.",
+          "opts": [
+            "can",
+            "do",
+            "are"
+          ],
+          "ans": "can"
+        },
+        {
+          "q": "___ quiet, please!",
+          "opts": [
+            "Be",
+            "Go",
+            "Come"
+          ],
+          "ans": "Be"
+        }
+      ]
+    },
+    {
+      "id": "U8",
+      "name": "Unit 8: School Things",
+      "vi": "Đồ dùng học tập",
+      "puzzles": [
+        {
+          "e": "✏️",
+          "vi": "Bút chì",
+          "miss": "P_NCIL",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Pencil"
+        },
+        {
+          "e": "📕",
+          "vi": "Quyển sách",
+          "miss": "B_OK",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Book"
+        },
+        {
+          "e": "📏",
+          "vi": "Thước kẻ",
+          "miss": "R_LER",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Ruler"
+        },
+        {
+          "e": "🧼",
+          "vi": "Cục tẩy",
+          "miss": "ER_SER",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Eraser"
+        },
+        {
+          "e": "🎒",
+          "vi": "Ba lô",
+          "miss": "BACKP_CK",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Backpack"
+        },
+        {
+          "e": "🖍️",
+          "vi": "Bút sáp",
+          "miss": "CR_YON",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Crayon"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Bạn có cục tẩy không?",
+          "words": [
+            "Do",
+            "you",
+            "have",
+            "an",
+            "eraser?"
+          ]
+        },
+        {
+          "vi": "Có, mình có.",
+          "words": [
+            "Yes,",
+            "I",
+            "do."
+          ]
+        },
+        {
+          "vi": "Không, mình không có.",
+          "words": [
+            "No,",
+            "I",
+            "don't."
+          ]
+        },
+        {
+          "vi": "Mình có một chiếc thước kẻ.",
+          "words": [
+            "I",
+            "have",
+            "a",
+            "ruler."
+          ]
+        },
+        {
+          "vi": "Đây là hộp bút của mình.",
+          "words": [
+            "This",
+            "is",
+            "my",
+            "pencil",
+            "case."
+          ]
+        },
+        {
+          "vi": "Mình có hai quyển vở.",
+          "words": [
+            "I",
+            "have",
+            "two",
+            "notebooks."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "I have a book ___ a notebook.",
+          "opts": [
+            "and",
+            "is",
+            "are"
+          ],
+          "ans": "and"
+        },
+        {
+          "q": "Do you have a pen? — No, I ___.",
+          "opts": [
+            "don't",
+            "do",
+            "have"
+          ],
+          "ans": "don't"
+        },
+        {
+          "q": "I have ___ eraser.",
+          "opts": [
+            "an",
+            "a",
+            "two"
+          ],
+          "ans": "an"
+        },
+        {
+          "q": "Do you ___ a ruler? — Yes, I do.",
+          "opts": [
+            "have",
+            "has",
+            "is"
+          ],
+          "ans": "have"
+        },
+        {
+          "q": "Put your pens in the pencil ___.",
+          "opts": [
+            "case",
+            "bag",
+            "book"
+          ],
+          "ans": "case"
+        },
+        {
+          "q": "This is my ___ bag.",
+          "opts": [
+            "school",
+            "pencil",
+            "ruler"
+          ],
+          "ans": "school"
+        }
+      ]
+    },
+    {
+      "id": "U9",
+      "name": "Unit 9: Colours",
+      "vi": "Màu sắc",
+      "puzzles": [
+        {
+          "e": "🟢",
+          "vi": "Xanh lá",
+          "miss": "GR_EN",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Green"
+        },
+        {
+          "e": "🔵",
+          "vi": "Xanh dương",
+          "miss": "BL_E",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Blue"
+        },
+        {
+          "e": "🟡",
+          "vi": "Màu vàng",
+          "miss": "YELL_W",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Yellow"
+        },
+        {
+          "e": "🟠",
+          "vi": "Màu cam",
+          "miss": "OR_NGE",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Orange"
+        },
+        {
+          "e": "🟤",
+          "vi": "Màu nâu",
+          "miss": "BR_WN",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Brown"
+        },
+        {
+          "e": "⚪",
+          "vi": "Màu trắng",
+          "miss": "WH_TE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "White"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Nó màu gì thế?",
+          "words": [
+            "What",
+            "colour",
+            "is",
+            "it?"
+          ]
+        },
+        {
+          "vi": "Nó có màu xanh dương.",
+          "words": [
+            "It",
+            "is",
+            "blue."
+          ]
+        },
+        {
+          "vi": "Chúng có màu vàng.",
+          "words": [
+            "They",
+            "are",
+            "yellow."
+          ]
+        },
+        {
+          "vi": "Những cái bút màu gì?",
+          "words": [
+            "What",
+            "colour",
+            "are",
+            "they?"
+          ]
+        },
+        {
+          "vi": "Quả táo màu đỏ.",
+          "words": [
+            "The",
+            "apple",
+            "is",
+            "red."
+          ]
+        },
+        {
+          "vi": "Mình thích màu hồng.",
+          "words": [
+            "I",
+            "like",
+            "pink."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "What colour is the sun? — It's ___.",
+          "opts": [
+            "yellow",
+            "blue",
+            "black"
+          ],
+          "ans": "yellow"
+        },
+        {
+          "q": "What colour are they? — ___ red.",
+          "opts": [
+            "They're",
+            "It's",
+            "I'm"
+          ],
+          "ans": "They're"
+        },
+        {
+          "q": "The leaf is ___.",
+          "opts": [
+            "green",
+            "purple",
+            "pink"
+          ],
+          "ans": "green"
+        },
+        {
+          "q": "The sky is ___.",
+          "opts": [
+            "blue",
+            "brown",
+            "black"
+          ],
+          "ans": "blue"
+        },
+        {
+          "q": "What colour ___ your pen? — It's black.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        },
+        {
+          "q": "They ___ orange.",
+          "opts": [
+            "are",
+            "is",
+            "am"
+          ],
+          "ans": "are"
+        }
+      ]
+    },
+    {
+      "id": "U10",
+      "name": "Unit 10: Break Time",
+      "vi": "Giờ ra chơi",
+      "puzzles": [
+        {
+          "e": "⚽",
+          "vi": "Bóng đá",
+          "miss": "F_OTBALL",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Football"
+        },
+        {
+          "e": "🏸",
+          "vi": "Cầu lông",
+          "miss": "BADM_NTON",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Badminton"
+        },
+        {
+          "e": "🏀",
+          "vi": "Bóng rổ",
+          "miss": "B_SKETBALL",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Basketball"
+        },
+        {
+          "e": "♟️",
+          "vi": "Cờ vua",
+          "miss": "CH_SS",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Chess"
+        },
+        {
+          "e": "🏓",
+          "vi": "Bóng bàn",
+          "miss": "T_NNIS",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Tennis"
+        },
+        {
+          "e": "💬",
+          "vi": "Trò chuyện",
+          "miss": "CH_T",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Chat"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Bạn làm gì vào giờ ra chơi?",
+          "words": [
+            "What",
+            "do",
+            "you",
+            "do",
+            "at",
+            "break",
+            "time?"
+          ]
+        },
+        {
+          "vi": "Mình chơi cầu lông.",
+          "words": [
+            "I",
+            "play",
+            "badminton."
+          ]
+        },
+        {
+          "vi": "Mình chơi cờ vua.",
+          "words": [
+            "I",
+            "play",
+            "chess."
+          ]
+        },
+        {
+          "vi": "Mình chơi bóng đá giờ ra chơi.",
+          "words": [
+            "I",
+            "play",
+            "football",
+            "at",
+            "break",
+            "time."
+          ]
+        },
+        {
+          "vi": "Mình giải trò chơi ô chữ.",
+          "words": [
+            "I",
+            "do",
+            "word",
+            "puzzles."
+          ]
+        },
+        {
+          "vi": "Chúng mình trò chuyện với bạn.",
+          "words": [
+            "We",
+            "chat",
+            "with",
+            "friends."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "I ___ basketball at break time.",
+          "opts": [
+            "play",
+            "do",
+            "chat"
+          ],
+          "ans": "play"
+        },
+        {
+          "q": "I ___ word puzzles.",
+          "opts": [
+            "do",
+            "play",
+            "go"
+          ],
+          "ans": "do"
+        },
+        {
+          "q": "What do you do ___ break time?",
+          "opts": [
+            "at",
+            "in",
+            "on"
+          ],
+          "ans": "at"
+        },
+        {
+          "q": "I play ___ tennis.",
+          "opts": [
+            "table",
+            "chair",
+            "desk"
+          ],
+          "ans": "table"
+        },
+        {
+          "q": "We ___ with our friends.",
+          "opts": [
+            "chat",
+            "do",
+            "make"
+          ],
+          "ans": "chat"
+        },
+        {
+          "q": "Let's ___ football!",
+          "opts": [
+            "play",
+            "do",
+            "chat"
+          ],
+          "ans": "play"
+        }
+      ]
+    },
+    {
+      "id": "U11",
+      "name": "Unit 11: My Family",
+      "vi": "Gia đình",
+      "puzzles": [
+        {
+          "e": "👨",
+          "vi": "Bố / Ba",
+          "miss": "F_THER",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "O",
+            "U"
+          ],
+          "full": "Father"
+        },
+        {
+          "e": "👩",
+          "vi": "Mẹ / Má",
+          "miss": "M_THER",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Mother"
+        },
+        {
+          "e": "👦",
+          "vi": "Anh/Em trai",
+          "miss": "BR_THER",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Brother"
+        },
+        {
+          "e": "👧",
+          "vi": "Chị/Em gái",
+          "miss": "S_STER",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Sister"
+        },
+        {
+          "e": "👶",
+          "vi": "Em bé",
+          "miss": "B_BY",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Baby"
+        },
+        {
+          "e": "🏡",
+          "vi": "Gia đình",
+          "miss": "F_MILY",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Family"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Kia là ai vậy?",
+          "words": [
+            "Who",
+            "is",
+            "that?"
+          ]
+        },
+        {
+          "vi": "Đó là mẹ của mình.",
+          "words": [
+            "That",
+            "is",
+            "my",
+            "mother."
+          ]
+        },
+        {
+          "vi": "Anh trai mình mười tuổi.",
+          "words": [
+            "My",
+            "brother",
+            "is",
+            "ten."
+          ]
+        },
+        {
+          "vi": "Đây là bố của mình.",
+          "words": [
+            "This",
+            "is",
+            "my",
+            "father."
+          ]
+        },
+        {
+          "vi": "Chị gái mình chín tuổi.",
+          "words": [
+            "My",
+            "sister",
+            "is",
+            "nine."
+          ]
+        },
+        {
+          "vi": "Chúng mình là một gia đình vui vẻ.",
+          "words": [
+            "We",
+            "are",
+            "a",
+            "happy",
+            "family."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "This is my ___. She is kind.",
+          "opts": [
+            "mother",
+            "father",
+            "brother"
+          ],
+          "ans": "mother"
+        },
+        {
+          "q": "How old is your ___? — He is nine.",
+          "opts": [
+            "brother",
+            "sister",
+            "mother"
+          ],
+          "ans": "brother"
+        },
+        {
+          "q": "___ is that? — That's my father.",
+          "opts": [
+            "Who",
+            "What",
+            "Where"
+          ],
+          "ans": "Who"
+        },
+        {
+          "q": "I love my ___.",
+          "opts": [
+            "parents",
+            "pencil",
+            "desk"
+          ],
+          "ans": "parents"
+        },
+        {
+          "q": "My grandfather ___ very kind.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        },
+        {
+          "q": "The ___ is sleeping.",
+          "opts": [
+            "baby",
+            "grandfather",
+            "uncle"
+          ],
+          "ans": "baby"
+        }
+      ]
+    },
+    {
+      "id": "U12",
+      "name": "Unit 12: Jobs",
+      "vi": "Nghề nghiệp",
+      "puzzles": [
+        {
+          "e": "👨‍⚕️",
+          "vi": "Bác sĩ",
+          "miss": "D_CTOR",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Doctor"
+        },
+        {
+          "e": "👩‍🏫",
+          "vi": "Giáo viên",
+          "miss": "T_ACHER",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Teacher"
+        },
+        {
+          "e": "👩‍⚕️",
+          "vi": "Y tá",
+          "miss": "N_RSE",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Nurse"
+        },
+        {
+          "e": "👨‍🌾",
+          "vi": "Nông dân",
+          "miss": "F_RMER",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Farmer"
+        },
+        {
+          "e": "🚕",
+          "vi": "Tài xế",
+          "miss": "DR_VER",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Driver"
+        },
+        {
+          "e": "👨‍🍳",
+          "vi": "Đầu bếp",
+          "miss": "C_OK",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Cook"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Nghề nghiệp của cô ấy là gì?",
+          "words": [
+            "What",
+            "is",
+            "her",
+            "job?"
+          ]
+        },
+        {
+          "vi": "Cô ấy là giáo viên.",
+          "words": [
+            "She",
+            "is",
+            "a",
+            "teacher."
+          ]
+        },
+        {
+          "vi": "Bố mình là bác sĩ.",
+          "words": [
+            "My",
+            "father",
+            "is",
+            "a",
+            "doctor."
+          ]
+        },
+        {
+          "vi": "Chú ấy là tài xế.",
+          "words": [
+            "He",
+            "is",
+            "a",
+            "driver."
+          ]
+        },
+        {
+          "vi": "Bác ấy có phải nông dân không?",
+          "words": [
+            "Is",
+            "he",
+            "a",
+            "farmer?"
+          ]
+        },
+        {
+          "vi": "Không, chú ấy là công nhân.",
+          "words": [
+            "No,",
+            "he",
+            "is",
+            "a",
+            "worker."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "A ___ teaches students.",
+          "opts": [
+            "teacher",
+            "farmer",
+            "cook"
+          ],
+          "ans": "teacher"
+        },
+        {
+          "q": "A ___ grows rice.",
+          "opts": [
+            "farmer",
+            "pilot",
+            "singer"
+          ],
+          "ans": "farmer"
+        },
+        {
+          "q": "A ___ flies a plane.",
+          "opts": [
+            "pilot",
+            "nurse",
+            "driver"
+          ],
+          "ans": "pilot"
+        },
+        {
+          "q": "My mother is a ___. She works at a hospital.",
+          "opts": [
+            "nurse",
+            "driver",
+            "cook"
+          ],
+          "ans": "nurse"
+        },
+        {
+          "q": "What's ___ job? — He's a cook.",
+          "opts": [
+            "his",
+            "she",
+            "her"
+          ],
+          "ans": "his"
+        },
+        {
+          "q": "Is she a singer? — Yes, she ___.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        }
+      ]
+    },
+    {
+      "id": "U13-14",
+      "name": "Unit 13–14: My House",
+      "vi": "Ngôi nhà & Phòng ngủ",
+      "puzzles": [
+        {
+          "e": "🍳",
+          "vi": "Nhà bếp",
+          "miss": "K_TCHEN",
+          "ans": "I",
+          "opts": [
+            "I",
+            "E",
+            "A",
+            "O"
+          ],
+          "full": "Kitchen"
+        },
+        {
+          "e": "🛏️",
+          "vi": "Cái giường",
+          "miss": "B_D",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Bed"
+        },
+        {
+          "e": "🛁",
+          "vi": "Phòng tắm",
+          "miss": "B_THROOM",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Bathroom"
+        },
+        {
+          "e": "🌷",
+          "vi": "Khu vườn",
+          "miss": "G_RDEN",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Garden"
+        },
+        {
+          "e": "💡",
+          "vi": "Cái đèn",
+          "miss": "L_MP",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Lamp"
+        },
+        {
+          "e": "🪟",
+          "vi": "Cửa sổ",
+          "miss": "W_NDOW",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Window"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Phòng khách ở đâu?",
+          "words": [
+            "Where",
+            "is",
+            "the",
+            "living",
+            "room?"
+          ]
+        },
+        {
+          "vi": "Nó ở đây nè.",
+          "words": [
+            "It",
+            "is",
+            "here."
+          ]
+        },
+        {
+          "vi": "Có một chiếc giường trong phòng ngủ.",
+          "words": [
+            "There",
+            "is",
+            "a",
+            "bed",
+            "in",
+            "the",
+            "bedroom."
+          ]
+        },
+        {
+          "vi": "Có hai cái ghế trong phòng.",
+          "words": [
+            "There",
+            "are",
+            "two",
+            "chairs."
+          ]
+        },
+        {
+          "vi": "Cửa sổ rất to.",
+          "words": [
+            "The",
+            "window",
+            "is",
+            "big."
+          ]
+        },
+        {
+          "vi": "Cái đèn ở trên bàn.",
+          "words": [
+            "The",
+            "lamp",
+            "is",
+            "on",
+            "the",
+            "desk."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "Mom cooks in the ___.",
+          "opts": [
+            "kitchen",
+            "bedroom",
+            "bathroom"
+          ],
+          "ans": "kitchen"
+        },
+        {
+          "q": "There ___ two chairs in the room.",
+          "opts": [
+            "are",
+            "is",
+            "am"
+          ],
+          "ans": "are"
+        },
+        {
+          "q": "We sleep in the ___.",
+          "opts": [
+            "bedroom",
+            "kitchen",
+            "garden"
+          ],
+          "ans": "bedroom"
+        },
+        {
+          "q": "Where ___ the bathroom? — It's there.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        },
+        {
+          "q": "There ___ a big bed.",
+          "opts": [
+            "is",
+            "are",
+            "am"
+          ],
+          "ans": "is"
+        },
+        {
+          "q": "There are flowers in the ___.",
+          "opts": [
+            "garden",
+            "bed",
+            "desk"
+          ],
+          "ans": "garden"
+        }
+      ]
+    },
+    {
+      "id": "U15-16",
+      "name": "Unit 15–16: Food & Pets",
+      "vi": "Đồ ăn & Thú cưng",
+      "puzzles": [
+        {
+          "e": "🐶",
+          "vi": "Con chó",
+          "miss": "D_G",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "U",
+            "I"
+          ],
+          "full": "Dog"
+        },
+        {
+          "e": "🐱",
+          "vi": "Con mèo",
+          "miss": "C_T",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Cat"
+        },
+        {
+          "e": "🐟",
+          "vi": "Cá",
+          "miss": "F_SH",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Fish"
+        },
+        {
+          "e": "🥛",
+          "vi": "Sữa",
+          "miss": "M_LK",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Milk"
+        },
+        {
+          "e": "🍞",
+          "vi": "Bánh mì",
+          "miss": "BR_AD",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Bread"
+        },
+        {
+          "e": "🐰",
+          "vi": "Con thỏ",
+          "miss": "R_BBIT",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Rabbit"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Bạn có thích ăn cá không?",
+          "words": [
+            "Would",
+            "you",
+            "like",
+            "some",
+            "fish?"
+          ]
+        },
+        {
+          "vi": "Mình có một chú mèo.",
+          "words": [
+            "I",
+            "have",
+            "a",
+            "cat."
+          ]
+        },
+        {
+          "vi": "Bạn có thú cưng nào không?",
+          "words": [
+            "Do",
+            "you",
+            "have",
+            "any",
+            "pets?"
+          ]
+        },
+        {
+          "vi": "Mình thích uống sữa.",
+          "words": [
+            "I",
+            "like",
+            "milk."
+          ]
+        },
+        {
+          "vi": "Cho mình xin ít cơm nhé.",
+          "words": [
+            "Some",
+            "rice,",
+            "please."
+          ]
+        },
+        {
+          "vi": "Mình có hai chú thỏ.",
+          "words": [
+            "I",
+            "have",
+            "two",
+            "rabbits."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "Would you like some milk? — Yes, ___.",
+          "opts": [
+            "please",
+            "thank",
+            "no"
+          ],
+          "ans": "please"
+        },
+        {
+          "q": "I have two ___.",
+          "opts": [
+            "rabbits",
+            "rabbit",
+            "a rabbit"
+          ],
+          "ans": "rabbits"
+        },
+        {
+          "q": "Do you have ___ pets?",
+          "opts": [
+            "any",
+            "a",
+            "an"
+          ],
+          "ans": "any"
+        },
+        {
+          "q": "Would you like some bread? — No, ___.",
+          "opts": [
+            "thanks",
+            "please",
+            "yes"
+          ],
+          "ans": "thanks"
+        },
+        {
+          "q": "The ___ says meow.",
+          "opts": [
+            "cat",
+            "dog",
+            "bird"
+          ],
+          "ans": "cat"
+        },
+        {
+          "q": "The bird can ___.",
+          "opts": [
+            "fly",
+            "swim",
+            "bark"
+          ],
+          "ans": "fly"
+        }
+      ]
+    },
+    {
+      "id": "U17-20",
+      "name": "Unit 17–20: Toys & Zoo",
+      "vi": "Đồ chơi & Sở thú",
+      "puzzles": [
+        {
+          "e": "🐘",
+          "vi": "Con voi",
+          "miss": "EL_PHANT",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "full": "Elephant"
+        },
+        {
+          "e": "🤖",
+          "vi": "Rô-bốt",
+          "miss": "R_BOT",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Robot"
+        },
+        {
+          "e": "🦁",
+          "vi": "Sư tử",
+          "miss": "L_ON",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Lion"
+        },
+        {
+          "e": "🐒",
+          "vi": "Con khỉ",
+          "miss": "M_NKEY",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ],
+          "full": "Monkey"
+        },
+        {
+          "e": "🪁",
+          "vi": "Cánh diều",
+          "miss": "K_TE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ],
+          "full": "Kite"
+        },
+        {
+          "e": "🚂",
+          "vi": "Tàu hỏa",
+          "miss": "TR_IN",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "full": "Train"
+        }
+      ],
+      "sentences": [
+        {
+          "vi": "Mình có một chú rô-bốt.",
+          "words": [
+            "I",
+            "have",
+            "a",
+            "robot."
+          ]
+        },
+        {
+          "vi": "Bạn thấy gì ở sở thú?",
+          "words": [
+            "What",
+            "can",
+            "you",
+            "see?"
+          ]
+        },
+        {
+          "vi": "Mình thấy một chú hổ.",
+          "words": [
+            "I",
+            "can",
+            "see",
+            "a",
+            "tiger."
+          ]
+        },
+        {
+          "vi": "Chú khỉ đang leo cây.",
+          "words": [
+            "The",
+            "monkey",
+            "is",
+            "climbing."
+          ]
+        },
+        {
+          "vi": "Chú voi thật to lớn.",
+          "words": [
+            "The",
+            "elephant",
+            "is",
+            "big."
+          ]
+        },
+        {
+          "vi": "Bạn ấy đang thả diều.",
+          "words": [
+            "He",
+            "is",
+            "flying",
+            "a",
+            "kite."
+          ]
+        }
+      ],
+      "read": [
+        {
+          "q": "The ___ is swinging on the tree.",
+          "opts": [
+            "monkey",
+            "elephant",
+            "fish"
+          ],
+          "ans": "monkey"
+        },
+        {
+          "q": "I have a teddy ___.",
+          "opts": [
+            "bear",
+            "kite",
+            "ball"
+          ],
+          "ans": "bear"
+        },
+        {
+          "q": "What can you ___? — I can see a lion.",
+          "opts": [
+            "see",
+            "do",
+            "have"
+          ],
+          "ans": "see"
+        },
+        {
+          "q": "The giraffe has a long ___.",
+          "opts": [
+            "neck",
+            "ear",
+            "nose"
+          ],
+          "ans": "neck"
+        },
+        {
+          "q": "She is ___ a kite.",
+          "opts": [
+            "flying",
+            "riding",
+            "playing"
+          ],
+          "ans": "flying"
+        },
+        {
+          "q": "The peacock is ___.",
+          "opts": [
+            "dancing",
+            "swimming",
+            "cooking"
+          ],
+          "ans": "dancing"
+        }
+      ]
+    }
+  ]
+}

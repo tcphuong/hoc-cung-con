@@ -1,0 +1,519 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-05-cua-hang-so-thu",
+  "order": 5,
+  "unitLabel": "Unit 9–10",
+  "emoji": "🦁",
+  "title": "Cửa hàng & Sở thú",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t5",
+      "name": "Lớp 1 • Unit 9–10: Cửa hàng & Sở thú (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Clock",
+            "chunks": [
+              "Clo",
+              "ck"
+            ],
+            "ipa": "/klɑːk/",
+            "vi": "Đồng hồ",
+            "e": "⏰",
+            "sent": "Look at the clock.",
+            "related": [
+              {
+                "w": "Time",
+                "vi": "Giờ",
+                "e": "⌛"
+              },
+              {
+                "w": "Tick",
+                "vi": "Tích tắc",
+                "e": "🔊"
+              },
+              {
+                "w": "Wake",
+                "vi": "Thức dậy",
+                "e": "🌅"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              }
+            ]
+          },
+          {
+            "w": "Lock",
+            "chunks": [
+              "Lo",
+              "ck"
+            ],
+            "ipa": "/lɑːk/",
+            "vi": "Ổ khóa",
+            "e": "🔒",
+            "sent": "Lock the door.",
+            "related": [
+              {
+                "w": "Key",
+                "vi": "Chìa khóa",
+                "e": "🔑"
+              },
+              {
+                "w": "Safe",
+                "vi": "An toàn",
+                "e": "🛡️"
+              },
+              {
+                "w": "Door",
+                "vi": "Cửa",
+                "e": "🚪"
+              },
+              {
+                "w": "Close",
+                "vi": "Đóng",
+                "e": "🔒"
+              }
+            ]
+          },
+          {
+            "w": "Mop",
+            "chunks": [
+              "M",
+              "op"
+            ],
+            "ipa": "/mɑːp/",
+            "vi": "Cây lau nhà",
+            "e": "🧹",
+            "sent": "Clean with a mop.",
+            "related": [
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Floor",
+                "vi": "Sàn nhà",
+                "e": "🏠"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Wash",
+                "vi": "Lau",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Pot",
+            "chunks": [
+              "P",
+              "ot"
+            ],
+            "ipa": "/pɑːt/",
+            "vi": "Cái nồi",
+            "e": "🍲",
+            "sent": "A big cooking pot.",
+            "related": [
+              {
+                "w": "Cook",
+                "vi": "Nấu",
+                "e": "🍳"
+              },
+              {
+                "w": "Soup",
+                "vi": "Canh",
+                "e": "🍲"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Kitchen",
+                "vi": "Bếp",
+                "e": "🏡"
+              }
+            ]
+          },
+          {
+            "w": "Box",
+            "chunks": [
+              "B",
+              "ox"
+            ],
+            "ipa": "/bɑːks/",
+            "vi": "Cái hộp",
+            "e": "📦",
+            "sent": "A brown box.",
+            "related": [
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "📂"
+              },
+              {
+                "w": "Toy",
+                "vi": "Đồ chơi",
+                "e": "🧸"
+              },
+              {
+                "w": "Square",
+                "vi": "Vuông",
+                "e": "🟥"
+              },
+              {
+                "w": "Gift",
+                "vi": "Quà",
+                "e": "🎁"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Monkey",
+            "chunks": [
+              "Mon",
+              "key"
+            ],
+            "ipa": "/ˈmʌŋki/",
+            "vi": "Con khỉ",
+            "e": "🐒",
+            "sent": "That's a monkey.",
+            "related": [
+              {
+                "w": "Climb",
+                "vi": "Leo",
+                "e": "🧗"
+              },
+              {
+                "w": "Banana",
+                "vi": "Chuối",
+                "e": "🍌"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              },
+              {
+                "w": "Tail",
+                "vi": "Đuôi",
+                "e": "〰️"
+              }
+            ]
+          },
+          {
+            "w": "Mouse",
+            "chunks": [
+              "Mou",
+              "se"
+            ],
+            "ipa": "/maʊs/",
+            "vi": "Con chuột",
+            "e": "🐭",
+            "sent": "A tiny mouse.",
+            "related": [
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              },
+              {
+                "w": "Cheese",
+                "vi": "Phô mai",
+                "e": "🧀"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Grey",
+                "vi": "Xám",
+                "e": "🩶"
+              }
+            ]
+          },
+          {
+            "w": "Mango",
+            "chunks": [
+              "Man",
+              "go"
+            ],
+            "ipa": "/ˈmæŋɡoʊ/",
+            "vi": "Quả xoài",
+            "e": "🥭",
+            "sent": "Sweet yellow mango.",
+            "related": [
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Fruit",
+                "vi": "Trái cây",
+                "e": "🍇"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          },
+          {
+            "w": "Mother",
+            "chunks": [
+              "Mo",
+              "ther"
+            ],
+            "ipa": "/ˈmʌðər/",
+            "vi": "Mẹ",
+            "e": "👩",
+            "sent": "I go with mother.",
+            "related": [
+              {
+                "w": "Love",
+                "vi": "Yêu",
+                "e": "❤️"
+              },
+              {
+                "w": "Kind",
+                "vi": "Hiền",
+                "e": "🌸"
+              },
+              {
+                "w": "Home",
+                "vi": "Nhà",
+                "e": "🏠"
+              },
+              {
+                "w": "Hug",
+                "vi": "Ôm",
+                "e": "🤗"
+              }
+            ]
+          },
+          {
+            "w": "Lion",
+            "chunks": [
+              "Li",
+              "on"
+            ],
+            "ipa": "/ˈlaɪən/",
+            "vi": "Sư tử",
+            "e": "🦁",
+            "sent": "The lion roars.",
+            "related": [
+              {
+                "w": "Roar",
+                "vi": "Gầm",
+                "e": "🔊"
+              },
+              {
+                "w": "King",
+                "vi": "Vua",
+                "e": "👑"
+              },
+              {
+                "w": "Strong",
+                "vi": "Khỏe",
+                "e": "💪"
+              },
+              {
+                "w": "Zoo",
+                "vi": "Sở thú",
+                "e": "🎪"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Tiger",
+            "chunks": [
+              "Ti",
+              "ger"
+            ],
+            "ipa": "/ˈtaɪɡər/",
+            "vi": "Con hổ",
+            "e": "🐯",
+            "sent": "The tiger is fast.",
+            "related": [
+              {
+                "w": "Stripes",
+                "vi": "Vằn",
+                "e": "🦓"
+              },
+              {
+                "w": "Orange",
+                "vi": "Cam",
+                "e": "🟠"
+              },
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐘"
+              }
+            ]
+          },
+          {
+            "w": "Bear",
+            "chunks": [
+              "Be",
+              "ar"
+            ],
+            "ipa": "/ber/",
+            "vi": "Con gấu",
+            "e": "🐻",
+            "sent": "A brown bear.",
+            "related": [
+              {
+                "w": "Honey",
+                "vi": "Mật ong",
+                "e": "🍯"
+              },
+              {
+                "w": "Brown",
+                "vi": "Nâu",
+                "e": "🟤"
+              },
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              },
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐾"
+              }
+            ]
+          },
+          {
+            "w": "Panda",
+            "chunks": [
+              "Pan",
+              "da"
+            ],
+            "ipa": "/ˈpændə/",
+            "vi": "Gấu trúc",
+            "e": "🐼",
+            "sent": "Cute panda!",
+            "related": [
+              {
+                "w": "Bamboo",
+                "vi": "Tre",
+                "e": "🎍"
+              },
+              {
+                "w": "Black",
+                "vi": "Đen",
+                "e": "⬛"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          },
+          {
+            "w": "Fox",
+            "chunks": [
+              "F",
+              "ox"
+            ],
+            "ipa": "/fɑːks/",
+            "vi": "Con cáo",
+            "e": "🦊",
+            "sent": "A clever fox.",
+            "related": [
+              {
+                "w": "Orange",
+                "vi": "Cam",
+                "e": "🟠"
+              },
+              {
+                "w": "Tail",
+                "vi": "Đuôi",
+                "e": "〰️"
+              },
+              {
+                "w": "Forest",
+                "vi": "Rừng",
+                "e": "🌲"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              }
+            ]
+          },
+          {
+            "w": "Socks",
+            "chunks": [
+              "So",
+              "cks"
+            ],
+            "ipa": "/sɑːks/",
+            "vi": "Đôi tất",
+            "e": "🧦",
+            "sent": "A pair of socks.",
+            "related": [
+              {
+                "w": "Shoes",
+                "vi": "Giày",
+                "e": "👟"
+              },
+              {
+                "w": "Foot",
+                "vi": "Bàn chân",
+                "e": "🦶"
+              },
+              {
+                "w": "Warm",
+                "vi": "Ấm",
+                "e": "♨️"
+              },
+              {
+                "w": "Pair",
+                "vi": "Đôi",
+                "e": "✌️"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

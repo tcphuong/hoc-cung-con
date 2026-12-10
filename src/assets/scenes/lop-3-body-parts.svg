@@ -1,0 +1,234 @@
+<svg id="body-svg" viewBox="0 0 420 580" class="w-full h-auto overflow-visible" role="img" aria-label="Hình minh họa các bộ phận cơ thể người">
+            <defs>
+              <linearGradient id="bgAura" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#fce7f3" stop-opacity="0.5" />
+              </linearGradient>
+              <linearGradient id="dressGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fb7185" />
+                <stop offset="100%" stop-color="#f43f5e" />
+              </linearGradient>
+              <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#0ea5e9" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft backdrop oval & ground shadow -->
+            <ellipse cx="210" cy="290" rx="175" ry="255" fill="url(#bgAura)" />
+            <ellipse cx="210" cy="542" rx="95" ry="14" fill="#cbd5e1" opacity="0.55" />
+
+            <!-- HAIR (back & pigtails) -->
+            <g class="body-part" data-part="hair" tabindex="0" aria-label="Hair - Tóc">
+              <circle cx="136" cy="108" r="24" fill="#5c3a21" />
+              <circle cx="284" cy="108" r="24" fill="#5c3a21" />
+              <circle cx="152" cy="94" r="7" fill="#fb7185" />
+              <circle cx="268" cy="94" r="7" fill="#fb7185" />
+              <path d="M148 92 C148 45, 272 45, 272 92 C272 72, 148 72, 148 92 Z" fill="#5c3a21" />
+            </g>
+
+            <!-- NECK -->
+            <g class="body-part" data-part="neck" tabindex="0" aria-label="Neck - Cổ">
+              <rect x="193" y="160" width="34" height="32" rx="12" fill="#fbd3b6" stroke="#e2a882" stroke-width="1.5" />
+            </g>
+
+            <!-- EARS -->
+            <g class="body-part" data-part="ears" tabindex="0" aria-label="Ears - Tai">
+              <ellipse cx="146" cy="116" rx="11" ry="16" fill="#fbd3b6" stroke="#e2a882" stroke-width="1.5" />
+              <path d="M143 111 Q148 116 143 121" fill="none" stroke="#d99268" stroke-width="2" stroke-linecap="round" />
+              <ellipse cx="274" cy="116" rx="11" ry="16" fill="#fbd3b6" stroke="#e2a882" stroke-width="1.5" />
+              <path d="M277 111 Q272 116 277 121" fill="none" stroke="#d99268" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <!-- HEAD (Face base) -->
+            <g class="body-part" data-part="head" tabindex="0" aria-label="Head - Đầu">
+              <ellipse cx="210" cy="114" rx="60" ry="58" fill="#fde0c8" stroke="#e2a882" stroke-width="2" />
+              <!-- Rosy cheeks -->
+              <ellipse cx="173" cy="128" rx="10" ry="6" fill="#fda4af" opacity="0.55" />
+              <ellipse cx="247" cy="128" rx="10" ry="6" fill="#fda4af" opacity="0.55" />
+            </g>
+
+            <!-- HAIR BANGS (top of head, clickable for hair too) -->
+            <g class="body-part" data-part="hair" tabindex="0" aria-label="Hair - Tóc">
+              <path d="M150 100 C154 56, 266 56, 270 100 C252 78, 228 76, 210 86 C192 76, 168 78, 150 100 Z" fill="#5c3a21" />
+            </g>
+
+            <!-- EYES -->
+            <g class="body-part" data-part="eyes" tabindex="0" aria-label="Eyes - Mắt">
+              <!-- Eyebrows -->
+              <path d="M174 96 Q186 90 197 95" fill="none" stroke="#4a2e1b" stroke-width="3" stroke-linecap="round" />
+              <path d="M223 95 Q234 90 246 96" fill="none" stroke="#4a2e1b" stroke-width="3" stroke-linecap="round" />
+              <!-- Left eye -->
+              <ellipse cx="186" cy="110" rx="10" ry="11" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+              <circle cx="186" cy="111" r="6" fill="#1e293b" />
+              <circle cx="188" cy="108" r="2.2" fill="#ffffff" />
+              <!-- Right eye -->
+              <ellipse cx="234" cy="110" rx="10" ry="11" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+              <circle cx="234" cy="111" r="6" fill="#1e293b" />
+              <circle cx="236" cy="108" r="2.2" fill="#ffffff" />
+            </g>
+
+            <!-- NOSE -->
+            <g class="body-part" data-part="nose" tabindex="0" aria-label="Nose - Mũi">
+              <circle cx="210" cy="124" r="9" fill="transparent" />
+              <path d="M207 121 Q210 129 214 123" fill="none" stroke="#d97757" stroke-width="2.8" stroke-linecap="round" />
+            </g>
+
+            <!-- MOUTH -->
+            <g class="body-part" data-part="mouth" tabindex="0" aria-label="Mouth - Miệng">
+              <rect x="190" y="133" width="40" height="22" rx="10" fill="transparent" />
+              <path d="M193 139 Q210 155 227 139 Z" fill="#e11d48" stroke="#be123c" stroke-width="1.5" />
+              <path d="M198 140 Q210 143 222 140" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+
+            <!-- ARMS (upper & lower) -->
+            <g class="body-part" data-part="arms" tabindex="0" aria-label="Arms - Cánh tay">
+              <!-- Left arm -->
+              <path d="M148 196 C125 225, 112 262, 104 298" fill="none" stroke="#fde0c8" stroke-width="24" stroke-linecap="round" />
+              <path d="M148 196 C125 225, 112 262, 104 298" fill="none" stroke="#e2a882" stroke-width="24" stroke-linecap="round" opacity="0.18" />
+              <!-- Right arm -->
+              <path d="M272 196 C295 225, 308 262, 316 298" fill="none" stroke="#fde0c8" stroke-width="24" stroke-linecap="round" />
+              <path d="M272 196 C295 225, 308 262, 316 298" fill="none" stroke="#e2a882" stroke-width="24" stroke-linecap="round" opacity="0.18" />
+            </g>
+
+            <!-- ELBOWS -->
+            <g class="body-part" data-part="elbows" tabindex="0" aria-label="Elbows - Khuỷu tay">
+              <circle cx="122" cy="248" r="14" fill="#fbd3b6" stroke="#e2a882" stroke-width="1.5" opacity="0.85" />
+              <circle cx="298" cy="248" r="14" fill="#fbd3b6" stroke="#e2a882" stroke-width="1.5" opacity="0.85" />
+            </g>
+
+            <!-- HANDS -->
+            <g class="body-part" data-part="hands" tabindex="0" aria-label="Hands - Bàn tay">
+              <circle cx="100" cy="306" r="15" fill="#fde0c8" stroke="#e2a882" stroke-width="1.8" />
+              <circle cx="320" cy="306" r="15" fill="#fde0c8" stroke="#e2a882" stroke-width="1.8" />
+            </g>
+
+            <!-- FINGERS -->
+            <g class="body-part" data-part="fingers" tabindex="0" aria-label="Fingers - Ngón tay">
+              <!-- Left fingers -->
+              <line x1="88" y1="312" x2="80" y2="324" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="94" y1="318" x2="90" y2="331" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="101" y1="319" x2="100" y2="332" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="108" y1="316" x2="110" y2="328" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <!-- Right fingers -->
+              <line x1="332" y1="312" x2="340" y2="324" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="326" y1="318" x2="330" y2="331" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="319" y1="319" x2="320" y2="332" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="312" y1="316" x2="310" y2="328" stroke="#fde0c8" stroke-width="5.5" stroke-linecap="round" />
+            </g>
+
+            <!-- TORSO: SHOULDERS, CHEST, STOMACH -->
+            <!-- Base shirt -->
+            <path d="M150 186 Q210 176 270 186 L282 222 L254 226 L250 318 Q210 326 170 318 L166 226 L138 222 Z" fill="url(#shirtGrad)" stroke="#0284c7" stroke-width="2" />
+
+            <!-- SHOULDERS -->
+            <g class="body-part" data-part="shoulders" tabindex="0" aria-label="Shoulders - Vai">
+              <ellipse cx="154" cy="196" rx="22" ry="15" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
+              <ellipse cx="266" cy="196" rx="22" ry="15" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
+              <path d="M144 192 Q154 186 164 192" fill="none" stroke="#e0f2fe" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M256 192 Q266 186 276 192" fill="none" stroke="#e0f2fe" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+
+            <!-- CHEST -->
+            <g class="body-part" data-part="chest" tabindex="0" aria-label="Chest - Ngực">
+              <rect x="172" y="200" width="76" height="46" rx="16" fill="#0ea5e9" opacity="0.35" />
+              <!-- Cute star badge on chest -->
+              <path d="M210 212 L214 221 L224 222 L216 228 L218 238 L210 233 L202 238 L204 228 L196 222 L206 221 Z" fill="#fde047" stroke="#eab308" stroke-width="1.5" />
+            </g>
+
+            <!-- STOMACH / TUMMY -->
+            <g class="body-part" data-part="stomach" tabindex="0" aria-label="Stomach - Bụng">
+              <rect x="170" y="252" width="80" height="58" rx="18" fill="#38bdf8" opacity="0.4" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="4 3" />
+              <circle cx="210" cy="282" r="4" fill="#e0f2fe" />
+            </g>
+
+            <!-- Skirt / Shorts -->
+            <path d="M166 314 L254 314 L268 364 Q210 374 152 364 Z" fill="url(#dressGrad)" stroke="#e11d48" stroke-width="2" />
+
+            <!-- LEGS -->
+            <g class="body-part" data-part="legs" tabindex="0" aria-label="Legs - Chân">
+              <rect x="170" y="362" width="30" height="132" rx="14" fill="#fde0c8" stroke="#e2a882" stroke-width="1.8" />
+              <rect x="220" y="362" width="30" height="132" rx="14" fill="#fde0c8" stroke="#e2a882" stroke-width="1.8" />
+            </g>
+
+            <!-- KNEES -->
+            <g class="body-part" data-part="knees" tabindex="0" aria-label="Knees - Đầu gối">
+              <ellipse cx="185" cy="432" rx="16" ry="13" fill="#fbd3b6" stroke="#d99268" stroke-width="2" />
+              <path d="M178 432 Q185 437 192 432" fill="none" stroke="#d99268" stroke-width="2" stroke-linecap="round" />
+              <ellipse cx="235" cy="432" rx="16" ry="13" fill="#fbd3b6" stroke="#d99268" stroke-width="2" />
+              <path d="M228 432 Q235 437 242 432" fill="none" stroke="#d99268" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <!-- FEET -->
+            <g class="body-part" data-part="feet" tabindex="0" aria-label="Feet - Bàn chân">
+              <ellipse cx="178" cy="512" rx="24" ry="14" fill="#fde0c8" stroke="#e2a882" stroke-width="2" />
+              <ellipse cx="242" cy="512" rx="24" ry="14" fill="#fde0c8" stroke="#e2a882" stroke-width="2" />
+            </g>
+
+            <!-- TOES -->
+            <g class="body-part" data-part="toes" tabindex="0" aria-label="Toes - Ngón chân">
+              <!-- Left toes -->
+              <circle cx="155" cy="514" r="4.5" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+              <circle cx="163" cy="520" r="4" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+              <circle cx="172" cy="522" r="3.8" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+              <!-- Right toes -->
+              <circle cx="265" cy="514" r="4.5" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+              <circle cx="257" cy="520" r="4" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+              <circle cx="248" cy="522" r="3.8" fill="#fbd3b6" stroke="#d99268" stroke-width="1.2" />
+            </g>
+
+            <!-- Subtle label callouts on left & right -->
+            <g class="text-[11px] font-bold fill-slate-500" style="font-family: 'Nunito', sans-serif;">
+              <text x="18" y="84">Hair (Tóc)</text>
+              <line x1="82" y1="81" x2="146" y2="86" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="122">Ears (Tai)</text>
+              <line x1="80" y1="119" x2="134" y2="116" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="198">Shoulders (Vai)</text>
+              <line x1="104" y1="195" x2="132" y2="195" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="252">Elbows (Khuỷu tay)</text>
+              <line x1="118" y1="248" x2="108" y2="248" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="308">Hands (Bàn tay)</text>
+              <line x1="106" y1="305" x2="85" y2="305" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="436">Knees (Đầu gối)</text>
+              <line x1="108" y1="432" x2="168" y2="432" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="18" y="514">Feet (Bàn chân)</text>
+              <line x1="106" y1="511" x2="150" y2="511" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <!-- Right side callouts -->
+              <text x="308" y="72">Head (Đầu)</text>
+              <line x1="258" y1="74" x2="302" y2="70" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="110">Eyes (Mắt)</text>
+              <line x1="246" y1="108" x2="302" y2="107" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="136">Nose (Mũi)</text>
+              <line x1="220" y1="125" x2="302" y2="133" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="162">Mouth (Miệng)</text>
+              <line x1="228" y1="145" x2="302" y2="158" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="188">Neck (Cổ)</text>
+              <line x1="228" y1="176" x2="302" y2="184" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="226">Chest (Ngực)</text>
+              <line x1="248" y1="222" x2="302" y2="222" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="284">Stomach (Bụng)</text>
+              <line x1="252" y1="280" x2="302" y2="280" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="346">Fingers (Ngón tay)</text>
+              <line x1="336" y1="326" x2="336" y2="334" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="400">Legs (Chân)</text>
+              <line x1="252" y1="396" x2="302" y2="396" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+
+              <text x="308" y="534">Toes (Ngón chân)</text>
+              <line x1="266" y1="518" x2="302" y2="530" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 2" />
+            </g>
+          </svg>

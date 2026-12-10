@@ -1,0 +1,224 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "my-family",
+  "order": 11,
+  "unitLabel": "Unit 11",
+  "emoji": "👨‍👩‍👧‍👦",
+  "title": "My Family",
+  "fullTitle": "Bé Học Gia Đình (My Family)",
+  "subtitle": "Gia đình",
+  "items": [
+    {
+      "id": "father",
+      "en": "Father",
+      "audio": "father",
+      "ipa": "/ˈfɑːðər/",
+      "vi": "Bố / Ba",
+      "emoji": "👨",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "This is my father.",
+      "sentVi": "Đây là bố của con."
+    },
+    {
+      "id": "mother",
+      "en": "Mother",
+      "audio": "mother",
+      "ipa": "/ˈmʌðər/",
+      "vi": "Mẹ / Má",
+      "emoji": "👩",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I love my mother.",
+      "sentVi": "Con yêu mẹ của con."
+    },
+    {
+      "id": "brother",
+      "en": "Brother",
+      "audio": "brother",
+      "ipa": "/ˈbrʌðər/",
+      "vi": "Anh / Em trai",
+      "emoji": "👦",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "My brother is ten.",
+      "sentVi": "Anh trai con mười tuổi."
+    },
+    {
+      "id": "sister",
+      "en": "Sister",
+      "audio": "sister",
+      "ipa": "/ˈsɪstər/",
+      "vi": "Chị / Em gái",
+      "emoji": "👧",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "She is my sister.",
+      "sentVi": "Bạn ấy là chị gái con."
+    },
+    {
+      "id": "grandfather",
+      "en": "Grandfather",
+      "audio": "grandfather",
+      "ipa": "/ˈɡrænfɑːðər/",
+      "vi": "Ông (nội/ngoại)",
+      "emoji": "👴",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "My grandfather is kind.",
+      "sentVi": "Ông của con rất hiền."
+    },
+    {
+      "id": "grandmother",
+      "en": "Grandmother",
+      "audio": "grandmother",
+      "ipa": "/ˈɡrænmʌðər/",
+      "vi": "Bà (nội/ngoại)",
+      "emoji": "👵",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "My grandmother cooks well.",
+      "sentVi": "Bà của con nấu ăn rất ngon."
+    },
+    {
+      "id": "baby",
+      "en": "Baby",
+      "audio": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "vi": "Em bé",
+      "emoji": "👶",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The baby is sleeping.",
+      "sentVi": "Em bé đang ngủ."
+    },
+    {
+      "id": "aunt",
+      "en": "Aunt",
+      "audio": "aunt",
+      "ipa": "/ænt/",
+      "vi": "Cô / Dì / Bác gái",
+      "emoji": "👩‍🦱",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "My aunt visits us.",
+      "sentVi": "Cô của con đến thăm nhà."
+    },
+    {
+      "id": "uncle",
+      "en": "Uncle",
+      "audio": "uncle",
+      "ipa": "/ˈʌŋkl/",
+      "vi": "Chú / Cậu / Bác trai",
+      "emoji": "👨‍🦱",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "My uncle is tall.",
+      "sentVi": "Chú của con rất cao."
+    },
+    {
+      "id": "cousin",
+      "en": "Cousin",
+      "audio": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "vi": "Anh/chị/em họ",
+      "emoji": "🧒",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I play with my cousin.",
+      "sentVi": "Con chơi cùng anh em họ."
+    },
+    {
+      "id": "parents",
+      "en": "Parents",
+      "audio": "parents",
+      "ipa": "/ˈperənts/",
+      "vi": "Bố mẹ",
+      "emoji": "💑",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "I love my parents.",
+      "sentVi": "Con yêu bố mẹ."
+    },
+    {
+      "id": "family",
+      "en": "Family",
+      "audio": "family",
+      "ipa": "/ˈfæməli/",
+      "vi": "Gia đình",
+      "emoji": "🏡",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "We are a happy family.",
+      "sentVi": "Chúng ta là một gia đình hạnh phúc."
+    }
+  ],
+  "song": {
+    "title": "Finger Family Song",
+    "videos": [
+      {
+        "id": "kCka94jeGTk",
+        "label": "👨‍👩‍👧 Finger Family (CoComelon)"
+      },
+      {
+        "id": "G6k7dChBaJ8",
+        "label": "🎶 Finger Family (Kids Academy)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Daddy finger ("
+          },
+          {
+            "text": "father",
+            "part": "father"
+          },
+          {
+            "text": "), Mommy finger ("
+          },
+          {
+            "text": "mother",
+            "part": "mother"
+          },
+          {
+            "text": "), where are you?"
+          }
+        ],
+        "vi": "Ngón tay bố, ngón tay mẹ, bố mẹ đâu rồi?"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Brother finger ("
+          },
+          {
+            "text": "brother",
+            "part": "brother"
+          },
+          {
+            "text": "), Sister finger ("
+          },
+          {
+            "text": "sister",
+            "part": "sister"
+          },
+          {
+            "text": "), Baby finger ("
+          },
+          {
+            "text": "baby",
+            "part": "baby"
+          },
+          {
+            "text": "), here I am!"
+          }
+        ],
+        "vi": "Ngón tay anh, ngón tay chị, ngón tay em bé, con đây rồi!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Thành Viên Gia Đình"
+}

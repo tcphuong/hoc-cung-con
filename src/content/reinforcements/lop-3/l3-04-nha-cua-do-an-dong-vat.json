@@ -1,0 +1,1016 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "itemSlug": "l3-04-nha-cua-do-an-dong-vat",
+  "order": 4,
+  "unitLabel": "Chủ đề 4",
+  "emoji": "🦁",
+  "title": "Nhà cửa, Đồ ăn & Động vật",
+  "subtitle": "30 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g3_m4",
+      "name": "🦁 Chủ đề 4: Nhà cửa, Đồ ăn & Động vật (30 từ)",
+      "days": [
+        [
+          {
+            "w": "Kitchen",
+            "chunks": [
+              "Kit",
+              "chen"
+            ],
+            "ipa": "/ˈkɪtʃɪn/",
+            "vi": "Nhà bếp",
+            "e": "🍳",
+            "sent": "Mom cooks in the kitchen.",
+            "related": [
+              {
+                "w": "Cook",
+                "vi": "Nấu",
+                "e": "👩‍🍳"
+              },
+              {
+                "w": "Pot",
+                "vi": "Nồi",
+                "e": "🍲"
+              },
+              {
+                "w": "Spoon",
+                "vi": "Thìa",
+                "e": "🥄"
+              },
+              {
+                "w": "Food",
+                "vi": "Đồ ăn",
+                "e": "🍱"
+              }
+            ]
+          },
+          {
+            "w": "Bedroom",
+            "chunks": [
+              "Bed",
+              "room"
+            ],
+            "ipa": "/ˈbedruːm/",
+            "vi": "Phòng ngủ",
+            "e": "🛏️",
+            "sent": "This is my bedroom.",
+            "related": [
+              {
+                "w": "Bed",
+                "vi": "Giường",
+                "e": "🛌"
+              },
+              {
+                "w": "Pillow",
+                "vi": "Gối",
+                "e": "🛋️"
+              },
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              },
+              {
+                "w": "Lamp",
+                "vi": "Đèn",
+                "e": "💡"
+              }
+            ]
+          },
+          {
+            "w": "Bathroom",
+            "chunks": [
+              "Bath",
+              "room"
+            ],
+            "ipa": "/ˈbæθruːm/",
+            "vi": "Phòng tắm",
+            "e": "🛁",
+            "sent": "Wash in the bathroom.",
+            "related": [
+              {
+                "w": "Wash",
+                "vi": "Rửa",
+                "e": "🧼"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Towel",
+                "vi": "Khăn",
+                "e": "🧻"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Living",
+            "chunks": [
+              "Liv",
+              "ing"
+            ],
+            "ipa": "/ˈlɪvɪŋ/",
+            "vi": "Phòng khách",
+            "e": "🛋️",
+            "sent": "Watch TV in the living room.",
+            "related": [
+              {
+                "w": "Sofa",
+                "vi": "Ghế",
+                "e": "🛋️"
+              },
+              {
+                "w": "TV",
+                "vi": "Ti vi",
+                "e": "📺"
+              },
+              {
+                "w": "Family",
+                "vi": "Gia đình",
+                "e": "🏡"
+              },
+              {
+                "w": "Table",
+                "vi": "Bàn",
+                "e": "🪑"
+              }
+            ]
+          },
+          {
+            "w": "Window",
+            "chunks": [
+              "Win",
+              "dow"
+            ],
+            "ipa": "/ˈwɪndoʊ/",
+            "vi": "Cửa sổ",
+            "e": "🪟",
+            "sent": "Open the window.",
+            "related": [
+              {
+                "w": "Glass",
+                "vi": "Kính",
+                "e": "✨"
+              },
+              {
+                "w": "Wind",
+                "vi": "Gió",
+                "e": "🌬️"
+              },
+              {
+                "w": "Sun",
+                "vi": "Nắng",
+                "e": "☀️"
+              },
+              {
+                "w": "Look",
+                "vi": "Nhìn",
+                "e": "👀"
+              }
+            ]
+          },
+          {
+            "w": "Rice",
+            "chunks": [
+              "Ri",
+              "ce"
+            ],
+            "ipa": "/raɪs/",
+            "vi": "Cơm",
+            "e": "🍚",
+            "sent": "I eat rice.",
+            "related": [
+              {
+                "w": "Bowl",
+                "vi": "Bát",
+                "e": "🥣"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              },
+              {
+                "w": "Dinner",
+                "vi": "Bữa tối",
+                "e": "🍽️"
+              }
+            ]
+          },
+          {
+            "w": "Bread",
+            "chunks": [
+              "Br",
+              "ead"
+            ],
+            "ipa": "/bred/",
+            "vi": "Bánh mì",
+            "e": "🍞",
+            "sent": "Bread for breakfast.",
+            "related": [
+              {
+                "w": "Butter",
+                "vi": "Bơ",
+                "e": "🧈"
+              },
+              {
+                "w": "Jam",
+                "vi": "Mứt",
+                "e": "🍓"
+              },
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "Morning",
+                "vi": "Sáng",
+                "e": "🌅"
+              }
+            ]
+          },
+          {
+            "w": "Chicken",
+            "chunks": [
+              "Chi",
+              "cken"
+            ],
+            "ipa": "/ˈtʃɪkɪn/",
+            "vi": "Thịt gà",
+            "e": "🍗",
+            "sent": "I love chicken.",
+            "related": [
+              {
+                "w": "Cook",
+                "vi": "Nấu",
+                "e": "🍳"
+              },
+              {
+                "w": "Yummy",
+                "vi": "Ngon",
+                "e": "😋"
+              },
+              {
+                "w": "Lunch",
+                "vi": "Trưa",
+                "e": "🍱"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              }
+            ]
+          },
+          {
+            "w": "Milk",
+            "chunks": [
+              "Mi",
+              "lk"
+            ],
+            "ipa": "/mɪlk/",
+            "vi": "Sữa",
+            "e": "🥛",
+            "sent": "Drink your milk!",
+            "related": [
+              {
+                "w": "Cup",
+                "vi": "Cốc",
+                "e": "☕"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Tall",
+                "vi": "Cao lớn",
+                "e": "📏"
+              },
+              {
+                "w": "Cold",
+                "vi": "Mát",
+                "e": "🧊"
+              }
+            ]
+          },
+          {
+            "w": "Juice",
+            "chunks": [
+              "Jui",
+              "ce"
+            ],
+            "ipa": "/dʒuːs/",
+            "vi": "Nước ép",
+            "e": "🧃",
+            "sent": "Orange juice is sweet.",
+            "related": [
+              {
+                "w": "Orange",
+                "vi": "Cam",
+                "e": "🍊"
+              },
+              {
+                "w": "Apple",
+                "vi": "Táo",
+                "e": "🍎"
+              },
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Drink",
+                "vi": "Uống",
+                "e": "🥤"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Dog",
+            "chunks": [
+              "D",
+              "og"
+            ],
+            "ipa": "/dɔːɡ/",
+            "vi": "Con chó",
+            "e": "🐶",
+            "sent": "A cute dog.",
+            "related": [
+              {
+                "w": "Puppy",
+                "vi": "Chó con",
+                "e": "🐕"
+              },
+              {
+                "w": "Bark",
+                "vi": "Sủa",
+                "e": "🔊"
+              },
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Loyal",
+                "vi": "Trung thành",
+                "e": "❤️"
+              }
+            ]
+          },
+          {
+            "w": "Cat",
+            "chunks": [
+              "C",
+              "at"
+            ],
+            "ipa": "/kæt/",
+            "vi": "Con mèo",
+            "e": "🐱",
+            "sent": "The cat says meow.",
+            "related": [
+              {
+                "w": "Kitten",
+                "vi": "Mèo con",
+                "e": "🐈"
+              },
+              {
+                "w": "Meow",
+                "vi": "Meo",
+                "e": "💬"
+              },
+              {
+                "w": "Fish",
+                "vi": "Cá",
+                "e": "🐟"
+              },
+              {
+                "w": "Soft",
+                "vi": "Êm",
+                "e": "☁️"
+              }
+            ]
+          },
+          {
+            "w": "Bird",
+            "chunks": [
+              "Bi",
+              "rd"
+            ],
+            "ipa": "/bɜːrd/",
+            "vi": "Con chim",
+            "e": "🐦",
+            "sent": "The bird can fly.",
+            "related": [
+              {
+                "w": "Fly",
+                "vi": "Bay",
+                "e": "🕊️"
+              },
+              {
+                "w": "Sing",
+                "vi": "Hót",
+                "e": "🎶"
+              },
+              {
+                "w": "Wing",
+                "vi": "Cánh",
+                "e": "🪽"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              }
+            ]
+          },
+          {
+            "w": "Rabbit",
+            "chunks": [
+              "Rab",
+              "bit"
+            ],
+            "ipa": "/ˈræbɪt/",
+            "vi": "Con thỏ",
+            "e": "🐰",
+            "sent": "Rabbits like carrots.",
+            "related": [
+              {
+                "w": "Carrot",
+                "vi": "Cà rốt",
+                "e": "🥕"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🦘"
+              },
+              {
+                "w": "Long ears",
+                "vi": "Tai dài",
+                "e": "👂"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              }
+            ]
+          },
+          {
+            "w": "Goldfish",
+            "chunks": [
+              "Gold",
+              "fish"
+            ],
+            "ipa": "/ˈɡoʊldfɪʃ/",
+            "vi": "Cá vàng",
+            "e": "🐠",
+            "sent": "The goldfish swims.",
+            "related": [
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Bể cá",
+                "e": "🫙"
+              },
+              {
+                "w": "Gold",
+                "vi": "Vàng",
+                "e": "💛"
+              }
+            ]
+          },
+          {
+            "w": "Turtle",
+            "chunks": [
+              "Tur",
+              "tle"
+            ],
+            "ipa": "/ˈtɜːrtl/",
+            "vi": "Con rùa",
+            "e": "🐢",
+            "sent": "The turtle is slow.",
+            "related": [
+              {
+                "w": "Slow",
+                "vi": "Chậm",
+                "e": "⏳"
+              },
+              {
+                "w": "Shell",
+                "vi": "Mai rùa",
+                "e": "🛡️"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh",
+                "e": "🟢"
+              },
+              {
+                "w": "Lake",
+                "vi": "Hồ",
+                "e": "🏞️"
+              }
+            ]
+          },
+          {
+            "w": "Hamster",
+            "chunks": [
+              "Ham",
+              "ster"
+            ],
+            "ipa": "/ˈhæmstər/",
+            "vi": "Chuột Hamster",
+            "e": "🐹",
+            "sent": "My hamster is tiny.",
+            "related": [
+              {
+                "w": "Tiny",
+                "vi": "Bé xíu",
+                "e": "🤏"
+              },
+              {
+                "w": "Wheel",
+                "vi": "Vòng chạy",
+                "e": "🎡"
+              },
+              {
+                "w": "Cute",
+                "vi": "Xinh",
+                "e": "💖"
+              },
+              {
+                "w": "Nut",
+                "vi": "Hạt",
+                "e": "🥜"
+              }
+            ]
+          },
+          {
+            "w": "Parrot",
+            "chunks": [
+              "Par",
+              "rot"
+            ],
+            "ipa": "/ˈpærət/",
+            "vi": "Con vẹt",
+            "e": "🦜",
+            "sent": "The parrot can talk!",
+            "related": [
+              {
+                "w": "Talk",
+                "vi": "Nói",
+                "e": "🗣️"
+              },
+              {
+                "w": "Color",
+                "vi": "Sặc sỡ",
+                "e": "🌈"
+              },
+              {
+                "w": "Fly",
+                "vi": "Bay",
+                "e": "🪽"
+              },
+              {
+                "w": "Smart",
+                "vi": "Thông minh",
+                "e": "🧠"
+              }
+            ]
+          },
+          {
+            "w": "Duck",
+            "chunks": [
+              "Du",
+              "ck"
+            ],
+            "ipa": "/dʌk/",
+            "vi": "Con vịt",
+            "e": "🦆",
+            "sent": "The duck says quack.",
+            "related": [
+              {
+                "w": "Quack",
+                "vi": "Cạp cạp",
+                "e": "💬"
+              },
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Pond",
+                "vi": "Ao",
+                "e": "🪷"
+              }
+            ]
+          },
+          {
+            "w": "Noodles",
+            "chunks": [
+              "Noo",
+              "dles"
+            ],
+            "ipa": "/ˈnuːdlz/",
+            "vi": "Mì / Phở",
+            "e": "🍜",
+            "sent": "I like noodles.",
+            "related": [
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Tô",
+                "e": "🥣"
+              },
+              {
+                "w": "Soup",
+                "vi": "Nước dùng",
+                "e": "🍲"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Lion",
+            "chunks": [
+              "Li",
+              "on"
+            ],
+            "ipa": "/ˈlaɪən/",
+            "vi": "Sư tử",
+            "e": "🦁",
+            "sent": "The lion roars.",
+            "related": [
+              {
+                "w": "Roar",
+                "vi": "Gầm",
+                "e": "🔊"
+              },
+              {
+                "w": "King",
+                "vi": "Vua",
+                "e": "👑"
+              },
+              {
+                "w": "Strong",
+                "vi": "Khỏe",
+                "e": "💪"
+              },
+              {
+                "w": "Zoo",
+                "vi": "Sở thú",
+                "e": "🎪"
+              }
+            ]
+          },
+          {
+            "w": "Tiger",
+            "chunks": [
+              "Ti",
+              "ger"
+            ],
+            "ipa": "/ˈtaɪɡər/",
+            "vi": "Con hổ",
+            "e": "🐯",
+            "sent": "The tiger has stripes.",
+            "related": [
+              {
+                "w": "Stripes",
+                "vi": "Vằn",
+                "e": "🦓"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "⚡"
+              },
+              {
+                "w": "Orange",
+                "vi": "Cam",
+                "e": "🟠"
+              },
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐘"
+              }
+            ]
+          },
+          {
+            "w": "Elephant",
+            "chunks": [
+              "El",
+              "e",
+              "phant"
+            ],
+            "ipa": "/ˈelɪfənt/",
+            "vi": "Con voi",
+            "e": "🐘",
+            "sent": "The elephant is huge.",
+            "related": [
+              {
+                "w": "Big",
+                "vi": "To lớn",
+                "e": "🏔️"
+              },
+              {
+                "w": "Trunk",
+                "vi": "Vòi",
+                "e": "👃"
+              },
+              {
+                "w": "Grey",
+                "vi": "Xám",
+                "e": "🩶"
+              },
+              {
+                "w": "Stomp",
+                "vi": "Dậm chân",
+                "e": "🦶"
+              }
+            ]
+          },
+          {
+            "w": "Monkey",
+            "chunks": [
+              "Mon",
+              "key"
+            ],
+            "ipa": "/ˈmʌŋki/",
+            "vi": "Con khỉ",
+            "e": "🐒",
+            "sent": "The monkey climbs.",
+            "related": [
+              {
+                "w": "Climb",
+                "vi": "Leo",
+                "e": "🧗"
+              },
+              {
+                "w": "Banana",
+                "vi": "Chuối",
+                "e": "🍌"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              },
+              {
+                "w": "Funny",
+                "vi": "Vui",
+                "e": "😜"
+              }
+            ]
+          },
+          {
+            "w": "Giraffe",
+            "chunks": [
+              "Gi",
+              "raffe"
+            ],
+            "ipa": "/dʒəˈræf/",
+            "vi": "Hươu cao cổ",
+            "e": "🦒",
+            "sent": "A long neck.",
+            "related": [
+              {
+                "w": "Tall",
+                "vi": "Cao",
+                "e": "📏"
+              },
+              {
+                "w": "Neck",
+                "vi": "Cổ",
+                "e": "🧣"
+              },
+              {
+                "w": "Leaf",
+                "vi": "Lá",
+                "e": "🍃"
+              },
+              {
+                "w": "Spots",
+                "vi": "Đốm",
+                "e": "🟤"
+              }
+            ]
+          },
+          {
+            "w": "Zebra",
+            "chunks": [
+              "Ze",
+              "bra"
+            ],
+            "ipa": "/ˈziːbrə/",
+            "vi": "Ngựa vằn",
+            "e": "🦓",
+            "sent": "Black and white zebra.",
+            "related": [
+              {
+                "w": "Black",
+                "vi": "Đen",
+                "e": "⬛"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Horse",
+                "vi": "Ngựa",
+                "e": "🐴"
+              }
+            ]
+          },
+          {
+            "w": "Bear",
+            "chunks": [
+              "Be",
+              "ar"
+            ],
+            "ipa": "/ber/",
+            "vi": "Con gấu",
+            "e": "🐻",
+            "sent": "The bear loves honey.",
+            "related": [
+              {
+                "w": "Honey",
+                "vi": "Mật ong",
+                "e": "🍯"
+              },
+              {
+                "w": "Brown",
+                "vi": "Nâu",
+                "e": "🟤"
+              },
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐾"
+              },
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              }
+            ]
+          },
+          {
+            "w": "Kangaroo",
+            "chunks": [
+              "Kan",
+              "ga",
+              "roo"
+            ],
+            "ipa": "/ˌkæŋɡəˈruː/",
+            "vi": "Chuột túi",
+            "e": "🦘",
+            "sent": "The kangaroo jumps.",
+            "related": [
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "⬆️"
+              },
+              {
+                "w": "Pocket",
+                "vi": "Túi",
+                "e": "👝"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Tail",
+                "vi": "Đuôi",
+                "e": "〰️"
+              }
+            ]
+          },
+          {
+            "w": "Penguin",
+            "chunks": [
+              "Pen",
+              "guin"
+            ],
+            "ipa": "/ˈpeŋɡwɪn/",
+            "vi": "Chim cánh cụt",
+            "e": "🐧",
+            "sent": "The penguin waddles.",
+            "related": [
+              {
+                "w": "Ice",
+                "vi": "Băng",
+                "e": "🧊"
+              },
+              {
+                "w": "Cold",
+                "vi": "Lạnh",
+                "e": "❄️"
+              },
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Cute",
+                "vi": "Xinh",
+                "e": "💖"
+              }
+            ]
+          },
+          {
+            "w": "Panda",
+            "chunks": [
+              "Pan",
+              "da"
+            ],
+            "ipa": "/ˈpændə/",
+            "vi": "Gấu trúc",
+            "e": "🐼",
+            "sent": "The panda eats bamboo.",
+            "related": [
+              {
+                "w": "Bamboo",
+                "vi": "Tre trúc",
+                "e": "🎍"
+              },
+              {
+                "w": "Black",
+                "vi": "Đen",
+                "e": "⬛"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

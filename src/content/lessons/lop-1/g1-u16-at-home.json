@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u16-at-home",
+  "order": 16,
+  "unitLabel": "Unit 16",
+  "emoji": "🏠",
+  "title": "At Home",
+  "fullTitle": "Lớp 1 • Unit 16: At Home",
+  "subtitle": "Ở nhà",
+  "items": [
+    {
+      "id": "window",
+      "en": "Window",
+      "audio": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "vi": "Cửa sổ",
+      "emoji": "🪟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "How many windows?",
+      "sentVi": "Có bao nhiêu cửa sổ?"
+    },
+    {
+      "id": "water",
+      "en": "Water",
+      "audio": "water",
+      "ipa": "/ˈwɔːtər/",
+      "vi": "Nước",
+      "emoji": "💧",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Drink some water.",
+      "sentVi": "Uống một chút nước nhé."
+    },
+    {
+      "id": "washing",
+      "en": "Washing",
+      "audio": "wash",
+      "ipa": "/ˈwɑːʃɪŋ/",
+      "vi": "Rửa / Giặt",
+      "emoji": "🧼",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Washing my hands!",
+      "sentVi": "Con đang rửa tay!"
+    },
+    {
+      "id": "wall",
+      "en": "Wall",
+      "audio": "wall",
+      "ipa": "/wɔːl/",
+      "vi": "Bức tường",
+      "emoji": "🧱",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "A picture on the wall.",
+      "sentVi": "Bức tranh treo trên tường."
+    },
+    {
+      "id": "home",
+      "en": "Home",
+      "audio": "home",
+      "ipa": "/hoʊm/",
+      "vi": "Ngôi nhà",
+      "emoji": "🏠",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Sweet home!",
+      "sentVi": "Ngôi nhà thân yêu!"
+    },
+    {
+      "id": "sofa",
+      "en": "Sofa",
+      "audio": "sofa",
+      "ipa": "/ˈsoʊfə/",
+      "vi": "Ghế sô-pha",
+      "emoji": "🛋️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Sit on the sofa.",
+      "sentVi": "Ngồi trên ghế sô-pha."
+    },
+    {
+      "id": "tv",
+      "en": "Television",
+      "audio": "television",
+      "ipa": "/ˈtelɪvɪʒn/",
+      "vi": "Ti vi",
+      "emoji": "📺",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Watch TV together.",
+      "sentVi": "Cùng xem TV nhé."
+    },
+    {
+      "id": "broom",
+      "en": "Broom",
+      "audio": "broom",
+      "ipa": "/bruːm/",
+      "vi": "Cái chổi",
+      "emoji": "🧹",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Sweep with a broom.",
+      "sentVi": "Quét nhà bằng chổi."
+    },
+    {
+      "id": "towel",
+      "en": "Towel",
+      "audio": "towel",
+      "ipa": "/ˈtaʊəl/",
+      "vi": "Khăn tắm",
+      "emoji": "🛁",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A soft towel.",
+      "sentVi": "Chiếc khăn mềm mại."
+    },
+    {
+      "id": "key",
+      "en": "Key",
+      "audio": "key",
+      "ipa": "/kiː/",
+      "vi": "Chìa khóa",
+      "emoji": "🔑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "House key.",
+      "sentVi": "Chìa khóa nhà."
+    },
+    {
+      "id": "plant",
+      "en": "Houseplant",
+      "audio": "plant",
+      "ipa": "/ˈhaʊsplænt/",
+      "vi": "Cây cảnh",
+      "emoji": "🪴",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Water the plant.",
+      "sentVi": "Tưới cây cảnh nhé."
+    },
+    {
+      "id": "phone",
+      "en": "Phone",
+      "audio": "phone",
+      "ipa": "/foʊn/",
+      "vi": "Điện thoại",
+      "emoji": "📱",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Answer the phone.",
+      "sentVi": "Nghe điện thoại nhé."
+    }
+  ],
+  "song": {
+    "title": "Hide & Seek Around The House",
+    "videos": [
+      {
+        "id": "CnevsHDtJXo",
+        "label": "🏡 Around The House"
+      },
+      {
+        "id": "2sClBxucyf8",
+        "label": "🍳 In The Kitchen"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "window",
+            "part": "window"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "wall",
+            "part": "wall"
+          },
+          {
+            "text": ", and the "
+          },
+          {
+            "text": "sofa",
+            "part": "sofa"
+          },
+          {
+            "text": " at "
+          },
+          {
+            "text": "home",
+            "part": "home"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn cửa sổ, bức tường và ghế sô-pha ở nhà kìa!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I am "
+          },
+          {
+            "text": "washing",
+            "part": "washing"
+          },
+          {
+            "text": " my hands with clean "
+          },
+          {
+            "text": "water",
+            "part": "water"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình đang rửa tay bằng nước sạch!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Vật Ở Nhà"
+}

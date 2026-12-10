@@ -1,0 +1,266 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "numbers",
+  "order": 0.5,
+  "unitLabel": "Starter",
+  "emoji": "🔢",
+  "title": "Numbers (1–12)",
+  "fullTitle": "Bé Học Số Đếm (Numbers 1–12)",
+  "subtitle": "Số đếm 1–12",
+  "items": [
+    {
+      "id": "one",
+      "en": "One",
+      "audio": "one",
+      "ipa": "/wʌn/",
+      "vi": "Số một (1)",
+      "emoji": "1️⃣",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I have one nose.",
+      "sentVi": "Con có một cái mũi."
+    },
+    {
+      "id": "two",
+      "en": "Two",
+      "audio": "two",
+      "ipa": "/tuː/",
+      "vi": "Số hai (2)",
+      "emoji": "2️⃣",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I have two eyes.",
+      "sentVi": "Con có hai mắt."
+    },
+    {
+      "id": "three",
+      "en": "Three",
+      "audio": "three",
+      "ipa": "/θriː/",
+      "vi": "Số ba (3)",
+      "emoji": "3️⃣",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I see three birds.",
+      "sentVi": "Con thấy ba chú chim."
+    },
+    {
+      "id": "four",
+      "en": "Four",
+      "audio": "four",
+      "ipa": "/fɔːr/",
+      "vi": "Số bốn (4)",
+      "emoji": "4️⃣",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A dog has four legs.",
+      "sentVi": "Chú chó có bốn chân."
+    },
+    {
+      "id": "five",
+      "en": "Five",
+      "audio": "five",
+      "ipa": "/faɪv/",
+      "vi": "Số năm (5)",
+      "emoji": "5️⃣",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "I have five fingers.",
+      "sentVi": "Con có năm ngón tay."
+    },
+    {
+      "id": "six",
+      "en": "Six",
+      "audio": "six",
+      "ipa": "/sɪks/",
+      "vi": "Số sáu (6)",
+      "emoji": "6️⃣",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I am six years old.",
+      "sentVi": "Con sáu tuổi."
+    },
+    {
+      "id": "seven",
+      "en": "Seven",
+      "audio": "seven",
+      "ipa": "/ˈsevn/",
+      "vi": "Số bảy (7)",
+      "emoji": "7️⃣",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "There are seven days.",
+      "sentVi": "Có bảy ngày trong tuần."
+    },
+    {
+      "id": "eight",
+      "en": "Eight",
+      "audio": "eight",
+      "ipa": "/eɪt/",
+      "vi": "Số tám (8)",
+      "emoji": "8️⃣",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I am eight years old.",
+      "sentVi": "Con tám tuổi."
+    },
+    {
+      "id": "nine",
+      "en": "Nine",
+      "audio": "nine",
+      "ipa": "/naɪn/",
+      "vi": "Số chín (9)",
+      "emoji": "9️⃣",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Count to nine!",
+      "sentVi": "Đếm tới chín nào!"
+    },
+    {
+      "id": "ten",
+      "en": "Ten",
+      "audio": "ten",
+      "ipa": "/ten/",
+      "vi": "Số mười (10)",
+      "emoji": "🔟",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I have ten toes.",
+      "sentVi": "Con có mười ngón chân."
+    },
+    {
+      "id": "eleven",
+      "en": "Eleven",
+      "audio": "eleven",
+      "ipa": "/ɪˈlevn/",
+      "vi": "Số mười một (11)",
+      "emoji": "🌟",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Eleven stars in the sky.",
+      "sentVi": "Mười một ngôi sao trên trời."
+    },
+    {
+      "id": "twelve",
+      "en": "Twelve",
+      "audio": "twelve",
+      "ipa": "/twelv/",
+      "vi": "Số mười hai (12)",
+      "emoji": "⏰",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Twelve o'clock!",
+      "sentVi": "Mười hai giờ rồi!"
+    }
+  ],
+  "song": {
+    "title": "How Many Fingers? & Count And Move",
+    "videos": [
+      {
+        "id": "xNw1SSz18Gg",
+        "label": "🖐️ How Many Fingers?"
+      },
+      {
+        "id": "Aq4UAss33qA",
+        "label": "🏃 Count And Move"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "How many fingers on "
+          },
+          {
+            "text": "one",
+            "part": "one"
+          },
+          {
+            "text": " hand? "
+          },
+          {
+            "text": "One",
+            "part": "one"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "two",
+            "part": "two"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "three",
+            "part": "three"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "four",
+            "part": "four"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "five",
+            "part": "five"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Có bao nhiêu ngón tay trên một bàn tay? Một, hai, ba, bốn, năm!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "How many fingers on two hands? "
+          },
+          {
+            "text": "Six",
+            "part": "six"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "seven",
+            "part": "seven"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "eight",
+            "part": "eight"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "nine",
+            "part": "nine"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "ten",
+            "part": "ten"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Có bao nhiêu ngón tay trên hai bàn tay? Sáu, bảy, tám, chín, mười!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Số Đếm"
+}

@@ -1,0 +1,224 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "at-the-zoo",
+  "order": 20,
+  "unitLabel": "Unit 20",
+  "emoji": "🦁",
+  "title": "At the Zoo",
+  "fullTitle": "Bé Học Động Vật Ở Sở Thú (At the Zoo)",
+  "subtitle": "Động vật ở sở thú",
+  "items": [
+    {
+      "id": "lion",
+      "en": "Lion",
+      "audio": "lion",
+      "ipa": "/ˈlaɪən/",
+      "vi": "Sư tử",
+      "emoji": "🦁",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The lion roars loudly.",
+      "sentVi": "Chú sư tử gầm thật to."
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "audio": "tiger",
+      "ipa": "/ˈtaɪɡər/",
+      "vi": "Con hổ",
+      "emoji": "🐯",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "The tiger has stripes.",
+      "sentVi": "Chú hổ có những vằn sọc."
+    },
+    {
+      "id": "elephant",
+      "en": "Elephant",
+      "audio": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "vi": "Con voi",
+      "emoji": "🐘",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The elephant is huge!",
+      "sentVi": "Chú voi thật to lớn!"
+    },
+    {
+      "id": "monkey",
+      "en": "Monkey",
+      "audio": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "vi": "Con khỉ",
+      "emoji": "🐒",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The monkey climbs trees.",
+      "sentVi": "Chú khỉ leo cây rất giỏi."
+    },
+    {
+      "id": "giraffe",
+      "en": "Giraffe",
+      "audio": "giraffe",
+      "ipa": "/dʒəˈræf/",
+      "vi": "Hươu cao cổ",
+      "emoji": "🦒",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "The giraffe has a long neck.",
+      "sentVi": "Hươu cao cổ có chiếc cổ dài."
+    },
+    {
+      "id": "zebra",
+      "en": "Zebra",
+      "audio": "zebra",
+      "ipa": "/ˈziːbrə/",
+      "vi": "Ngựa vằn",
+      "emoji": "🦓",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "A black and white zebra.",
+      "sentVi": "Chú ngựa vằn đen trắng."
+    },
+    {
+      "id": "bear",
+      "en": "Bear",
+      "audio": "bear",
+      "ipa": "/ber/",
+      "vi": "Con gấu",
+      "emoji": "🐻",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "The bear loves honey.",
+      "sentVi": "Chú gấu thích ăn mật ong."
+    },
+    {
+      "id": "kangaroo",
+      "en": "Kangaroo",
+      "audio": "kangaroo",
+      "ipa": "/ˌkæŋɡəˈruː/",
+      "vi": "Chuột túi Kangaroo",
+      "emoji": "🦘",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The kangaroo jumps high.",
+      "sentVi": "Kangaroo nhảy thật cao."
+    },
+    {
+      "id": "peacock",
+      "en": "Peacock",
+      "audio": "peacock",
+      "ipa": "/ˈpiːkɑːk/",
+      "vi": "Con công",
+      "emoji": "🦚",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The peacock is colorful.",
+      "sentVi": "Chú công thật rực rỡ."
+    },
+    {
+      "id": "crocodile",
+      "en": "Crocodile",
+      "audio": "crocodile",
+      "ipa": "/ˈkrɑːkədaɪl/",
+      "vi": "Cá sấu",
+      "emoji": "🐊",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The crocodile has big teeth.",
+      "sentVi": "Cá sấu có hàm răng lớn."
+    },
+    {
+      "id": "penguin",
+      "en": "Penguin",
+      "audio": "penguin",
+      "ipa": "/ˈpeŋɡwɪn/",
+      "vi": "Chim cánh cụt",
+      "emoji": "🐧",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The penguin waddles!",
+      "sentVi": "Chim cánh cụt đi lạch bạch!"
+    },
+    {
+      "id": "panda",
+      "en": "Panda",
+      "audio": "panda",
+      "ipa": "/ˈpændə/",
+      "vi": "Gấu trúc",
+      "emoji": "🐼",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "The panda eats bamboo.",
+      "sentVi": "Gấu trúc ăn lá trúc."
+    }
+  ],
+  "song": {
+    "title": "Let's Go To The Zoo",
+    "videos": [
+      {
+        "id": "OwRmivbNgQk",
+        "label": "🐘 Let\\"
+      },
+      {
+        "id": "bYkN5Qk_C8U",
+        "label": "🦁 Animal Songs Collection"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Stomp like "
+          },
+          {
+            "text": "elephants",
+            "part": "elephant"
+          },
+          {
+            "text": "! Jump like "
+          },
+          {
+            "text": "kangaroos",
+            "part": "kangaroo"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Dậm chân như những chú voi! Nhảy cao như những chú chuột túi!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Swing like "
+          },
+          {
+            "text": "monkeys",
+            "part": "monkey"
+          },
+          {
+            "text": ", waddle like "
+          },
+          {
+            "text": "penguins",
+            "part": "penguin"
+          },
+          {
+            "text": ", and roar like "
+          },
+          {
+            "text": "lions",
+            "part": "lion"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Đu cây như khỉ, đi lạch bạch như chim cánh cụt, và gầm như sư tử!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Động Vật"
+}

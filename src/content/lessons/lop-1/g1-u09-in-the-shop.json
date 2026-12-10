@@ -1,0 +1,245 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u09-in-the-shop",
+  "order": 9,
+  "unitLabel": "Unit 9",
+  "emoji": "🏪",
+  "title": "In the Shop",
+  "fullTitle": "Lớp 1 • Unit 9: In the Shop",
+  "subtitle": "Trong cửa hàng",
+  "items": [
+    {
+      "id": "clock",
+      "en": "Clock",
+      "audio": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "Đồng hồ",
+      "emoji": "⏰",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "How many clocks?",
+      "sentVi": "Có bao nhiêu cái đồng hồ?"
+    },
+    {
+      "id": "lock",
+      "en": "Lock",
+      "audio": "lock",
+      "ipa": "/lɑːk/",
+      "vi": "Ổ khóa",
+      "emoji": "🔒",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "A strong lock.",
+      "sentVi": "Một cái ổ khóa chắc chắn."
+    },
+    {
+      "id": "mop",
+      "en": "Mop",
+      "audio": "mop",
+      "ipa": "/mɑːp/",
+      "vi": "Cây lau nhà",
+      "emoji": "🧹",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Clean with a mop.",
+      "sentVi": "Lau nhà bằng cây lau."
+    },
+    {
+      "id": "pot",
+      "en": "Pot",
+      "audio": "pot",
+      "ipa": "/pɑːt/",
+      "vi": "Cái nồi / Chậu",
+      "emoji": "🍲",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "A cooking pot.",
+      "sentVi": "Một cái nồi nấu ăn."
+    },
+    {
+      "id": "box",
+      "en": "Box",
+      "audio": "box",
+      "ipa": "/bɑːks/",
+      "vi": "Cái hộp",
+      "emoji": "📦",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "A big brown box.",
+      "sentVi": "Một chiếc hộp nâu to."
+    },
+    {
+      "id": "fox",
+      "en": "Fox",
+      "audio": "fox",
+      "ipa": "/fɑːks/",
+      "vi": "Cáo đồ chơi",
+      "emoji": "🦊",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "A cute toy fox.",
+      "sentVi": "Chú cáo đồ chơi dễ thương."
+    },
+    {
+      "id": "sock",
+      "en": "Socks",
+      "audio": "socks",
+      "ipa": "/sɑːks/",
+      "vi": "Đôi tất / Vớ",
+      "emoji": "🧦",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "A pair of socks.",
+      "sentVi": "Một đôi tất."
+    },
+    {
+      "id": "doll",
+      "en": "Doll",
+      "audio": "doll",
+      "ipa": "/dɑːl/",
+      "vi": "Búp bê",
+      "emoji": "🪆",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Buy a doll.",
+      "sentVi": "Mua một cô búp bê."
+    },
+    {
+      "id": "top",
+      "en": "Top",
+      "audio": "top",
+      "ipa": "/tɑːp/",
+      "vi": "Con quay",
+      "emoji": "🪀",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Spin the top!",
+      "sentVi": "Xoay con quay nào!"
+    },
+    {
+      "id": "shop",
+      "en": "Shop",
+      "audio": "shop",
+      "ipa": "/ʃɑːp/",
+      "vi": "Cửa hàng",
+      "emoji": "🏪",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Welcome to the shop!",
+      "sentVi": "Chào mừng đến cửa hàng!"
+    },
+    {
+      "id": "coin",
+      "en": "Money",
+      "audio": "money",
+      "ipa": "/ˈmʌni/",
+      "vi": "Tiền",
+      "emoji": "🪙",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Pay at the shop.",
+      "sentVi": "Trả tiền ở cửa hàng."
+    },
+    {
+      "id": "bag",
+      "en": "Shopping Bag",
+      "audio": "bag",
+      "ipa": "/bæɡ/",
+      "vi": "Túi mua sắm",
+      "emoji": "🛍️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Put it in the bag.",
+      "sentVi": "Bỏ vào túi mua sắm nhé."
+    }
+  ],
+  "song": {
+    "title": "How Much Is That Doggie In The Window?",
+    "videos": [
+      {
+        "id": "GG_3QnWU884",
+        "label": "🐶 In The Window"
+      },
+      {
+        "id": "CnevsHDtJXo",
+        "label": "🏡 Around The House"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Look in the "
+          },
+          {
+            "text": "shop",
+            "part": "shop"
+          },
+          {
+            "text": ": "
+          },
+          {
+            "text": "clocks",
+            "part": "clock"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "locks",
+            "part": "lock"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "mops",
+            "part": "mop"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "pots",
+            "part": "pot"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn trong cửa hàng kìa: đồng hồ, ổ khóa, cây lau và cái nồi!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Put the "
+          },
+          {
+            "text": "socks",
+            "part": "sock"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "doll",
+            "part": "doll"
+          },
+          {
+            "text": " inside the "
+          },
+          {
+            "text": "box",
+            "part": "box"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Đặt đôi tất và búp bê vào trong hộp nhé!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Trong Cửa Hàng"
+}

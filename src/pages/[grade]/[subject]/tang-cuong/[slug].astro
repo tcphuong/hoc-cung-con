@@ -1,0 +1,68 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../../../layouts/AppLayout.astro';
+import Vocab4in1Player from '../../../../components/Vocab4in1Player';
+import { getGrade, getSubject } from '../../../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const items = await getCollection('reinforcements');
+  return items.map((entry) => ({
+    params: {
+      grade: entry.data.grade,
+      subject: entry.data.subject,
+      slug: entry.data.itemSlug,
+    },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const item = entry.data;
+const gradeInfo = getGrade(item.grade)!;
+const subjectInfo = getSubject(item.subject);
+
+const siblings = (
+  await getCollection(
+    'reinforcements',
+    (x) => x.data.grade === item.grade && x.data.subject === item.subject
+  )
+).sort((a, b) => a.data.order - b.data.order);
+
+const idx = siblings.findIndex((s) => s.data.itemSlug === item.itemSlug);
+const prev = idx > 0 ? siblings[idx - 1].data : null;
+const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1].data : null;
+---
+
+<AppLayout
+  title={`Tăng cường: ${item.title}`}
+  breadcrumbs={[
+    { label: gradeInfo.label, href: `/${item.grade}/` },
+    { label: subjectInfo.name, href: `/${item.grade}/${item.subject}/` },
+    { label: `Tăng cường · ${item.unitLabel || item.title}` },
+  ]}
+>
+  <Vocab4in1Player client:load data={item as any} />
+
+  {(prev || next) && (
+    <nav class="mt-6 flex flex-wrap items-center justify-between gap-3" aria-label="Chuyển chuyên đề">
+      {prev ? (
+        <a
+          href={`/${item.grade}/${item.subject}/tang-cuong/${prev.itemSlug}/`}
+          class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 hover:border-violet-400 text-xs sm:text-sm font-bold text-slate-700 shadow-2xs transition"
+        >
+          ← {prev.unitLabel} {prev.title}
+        </a>
+      ) : (
+        <span />
+      )}
+      {next && (
+        <a
+          href={`/${item.grade}/${item.subject}/tang-cuong/${next.itemSlug}/`}
+          class="px-4 py-2.5 rounded-2xl bg-violet-600 hover:bg-violet-700 text-xs sm:text-sm font-bold text-white shadow-sm transition"
+        >
+          {next.unitLabel} {next.title} →
+        </a>
+      )}
+    </nav>
+  )}
+</AppLayout>

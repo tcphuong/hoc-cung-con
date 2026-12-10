@@ -1,0 +1,1018 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "itemSlug": "l3-01-chao-hoi-co-the-gia-dinh",
+  "order": 1,
+  "unitLabel": "Chủ đề 1",
+  "emoji": "👋",
+  "title": "Chào hỏi, Cơ thể & Gia đình",
+  "subtitle": "30 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g3_m1",
+      "name": "👋 Chủ đề 1: Chào hỏi, Cơ thể & Gia đình (30 từ)",
+      "days": [
+        [
+          {
+            "w": "Hello",
+            "chunks": [
+              "Hel",
+              "lo"
+            ],
+            "ipa": "/həˈloʊ/",
+            "vi": "Xin chào",
+            "e": "👋",
+            "sent": "Hello, I am Mai.",
+            "related": [
+              {
+                "w": "Hi",
+                "vi": "Chào",
+                "e": "😊"
+              },
+              {
+                "w": "Greet",
+                "vi": "Chào hỏi",
+                "e": "🤝"
+              },
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😁"
+              },
+              {
+                "w": "Friend",
+                "vi": "Bạn",
+                "e": "🧑‍🤝‍🧑"
+              }
+            ]
+          },
+          {
+            "w": "Morning",
+            "chunks": [
+              "Mor",
+              "ning"
+            ],
+            "ipa": "/ˈmɔːrnɪŋ/",
+            "vi": "Buổi sáng",
+            "e": "🌅",
+            "sent": "Good morning, teacher!",
+            "related": [
+              {
+                "w": "Sun",
+                "vi": "Mặt trời",
+                "e": "☀️"
+              },
+              {
+                "w": "Wake",
+                "vi": "Thức dậy",
+                "e": "⏰"
+              },
+              {
+                "w": "Breakfast",
+                "vi": "Ăn sáng",
+                "e": "🍞"
+              },
+              {
+                "w": "Early",
+                "vi": "Sớm",
+                "e": "🐦"
+              }
+            ]
+          },
+          {
+            "w": "Afternoon",
+            "chunks": [
+              "Af",
+              "ter",
+              "noon"
+            ],
+            "ipa": "/ˌæftərˈnuːn/",
+            "vi": "Buổi chiều",
+            "e": "☀️",
+            "sent": "Good afternoon!",
+            "related": [
+              {
+                "w": "Sunny",
+                "vi": "Nắng",
+                "e": "🌤️"
+              },
+              {
+                "w": "School",
+                "vi": "Trường",
+                "e": "🏫"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "⚽"
+              },
+              {
+                "w": "Warm",
+                "vi": "Ấm",
+                "e": "♨️"
+              }
+            ]
+          },
+          {
+            "w": "Goodbye",
+            "chunks": [
+              "Good",
+              "bye"
+            ],
+            "ipa": "/ˌɡʊdˈbaɪ/",
+            "vi": "Tạm biệt",
+            "e": "🖐️",
+            "sent": "Goodbye, see you!",
+            "related": [
+              {
+                "w": "Wave",
+                "vi": "Vẫy tay",
+                "e": "👋"
+              },
+              {
+                "w": "Home",
+                "vi": "Về nhà",
+                "e": "🏠"
+              },
+              {
+                "w": "Soon",
+                "vi": "Sớm gặp",
+                "e": "⏳"
+              },
+              {
+                "w": "Bye",
+                "vi": "Tạm biệt",
+                "e": "✋"
+              }
+            ]
+          },
+          {
+            "w": "Friend",
+            "chunks": [
+              "Fri",
+              "end"
+            ],
+            "ipa": "/frend/",
+            "vi": "Bạn bè",
+            "e": "🧑‍🤝‍🧑",
+            "sent": "She is my friend.",
+            "related": [
+              {
+                "w": "Play",
+                "vi": "Chơi cùng",
+                "e": "🎈"
+              },
+              {
+                "w": "Share",
+                "vi": "Chia sẻ",
+                "e": "🫶"
+              },
+              {
+                "w": "Kind",
+                "vi": "Tốt bụng",
+                "e": "💖"
+              },
+              {
+                "w": "Class",
+                "vi": "Lớp",
+                "e": "🏫"
+              }
+            ]
+          },
+          {
+            "w": "Teacher",
+            "chunks": [
+              "Tea",
+              "cher"
+            ],
+            "ipa": "/ˈtiːtʃər/",
+            "vi": "Giáo viên",
+            "e": "👩‍🏫",
+            "sent": "My teacher is kind.",
+            "related": [
+              {
+                "w": "Teach",
+                "vi": "Dạy học",
+                "e": "📚"
+              },
+              {
+                "w": "Board",
+                "vi": "Bảng",
+                "e": "🟩"
+              },
+              {
+                "w": "School",
+                "vi": "Trường",
+                "e": "🏫"
+              },
+              {
+                "w": "Help",
+                "vi": "Giúp đỡ",
+                "e": "🤝"
+              }
+            ]
+          },
+          {
+            "w": "Name",
+            "chunks": [
+              "Na",
+              "me"
+            ],
+            "ipa": "/neɪm/",
+            "vi": "Tên gọi",
+            "e": "🏷️",
+            "sent": "What's your name?",
+            "related": [
+              {
+                "w": "Call",
+                "vi": "Gọi",
+                "e": "🗣️"
+              },
+              {
+                "w": "Write",
+                "vi": "Viết",
+                "e": "✍️"
+              },
+              {
+                "w": "Card",
+                "vi": "Thẻ tên",
+                "e": "📛"
+              },
+              {
+                "w": "Me",
+                "vi": "Tôi",
+                "e": "🙋"
+              }
+            ]
+          },
+          {
+            "w": "Eight",
+            "chunks": [
+              "Ei",
+              "ght"
+            ],
+            "ipa": "/eɪt/",
+            "vi": "Số tám (8)",
+            "e": "8️⃣",
+            "sent": "I'm eight years old.",
+            "related": [
+              {
+                "w": "Number",
+                "vi": "Số",
+                "e": "🔢"
+              },
+              {
+                "w": "Age",
+                "vi": "Tuổi",
+                "e": "🎂"
+              },
+              {
+                "w": "Count",
+                "vi": "Đếm",
+                "e": "🧮"
+              },
+              {
+                "w": "Nine",
+                "vi": "Số chín",
+                "e": "9️⃣"
+              }
+            ]
+          },
+          {
+            "w": "Classmate",
+            "chunks": [
+              "Class",
+              "mate"
+            ],
+            "ipa": "/ˈklæsmeɪt/",
+            "vi": "Bạn cùng lớp",
+            "e": "🎒",
+            "sent": "Nam is my classmate.",
+            "related": [
+              {
+                "w": "Desk",
+                "vi": "Bàn",
+                "e": "🖥️"
+              },
+              {
+                "w": "Study",
+                "vi": "Học",
+                "e": "📖"
+              },
+              {
+                "w": "Together",
+                "vi": "Cùng nhau",
+                "e": "🤝"
+              },
+              {
+                "w": "Boy",
+                "vi": "Bé trai",
+                "e": "👦"
+              }
+            ]
+          },
+          {
+            "w": "Share",
+            "chunks": [
+              "Sha",
+              "re"
+            ],
+            "ipa": "/ʃer/",
+            "vi": "Chia sẻ",
+            "e": "🫶",
+            "sent": "Share toys with friends.",
+            "related": [
+              {
+                "w": "Give",
+                "vi": "Cho",
+                "e": "🎁"
+              },
+              {
+                "w": "Kind",
+                "vi": "Tốt",
+                "e": "💖"
+              },
+              {
+                "w": "Toy",
+                "vi": "Đồ chơi",
+                "e": "🧸"
+              },
+              {
+                "w": "Happy",
+                "vi": "Vui",
+                "e": "😊"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Head",
+            "chunks": [
+              "He",
+              "ad"
+            ],
+            "ipa": "/hed/",
+            "vi": "Cái đầu",
+            "e": "🙂",
+            "sent": "Touch your head.",
+            "related": [
+              {
+                "w": "Hair",
+                "vi": "Tóc",
+                "e": "💇‍♀️"
+              },
+              {
+                "w": "Face",
+                "vi": "Mặt",
+                "e": "😊"
+              },
+              {
+                "w": "Hat",
+                "vi": "Mũ",
+                "e": "👒"
+              },
+              {
+                "w": "Nod",
+                "vi": "Gật đầu",
+                "e": "⬇️"
+              }
+            ]
+          },
+          {
+            "w": "Hair",
+            "chunks": [
+              "Ha",
+              "ir"
+            ],
+            "ipa": "/her/",
+            "vi": "Mái tóc",
+            "e": "💇‍♀️",
+            "sent": "Brush your hair.",
+            "related": [
+              {
+                "w": "Comb",
+                "vi": "Lược",
+                "e": "🪮"
+              },
+              {
+                "w": "Black",
+                "vi": "Đen",
+                "e": "⬛"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "📏"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Eyes",
+            "chunks": [
+              "Ey",
+              "es"
+            ],
+            "ipa": "/aɪz/",
+            "vi": "Đôi mắt",
+            "e": "👀",
+            "sent": "Close your eyes.",
+            "related": [
+              {
+                "w": "See",
+                "vi": "Nhìn",
+                "e": "👁️"
+              },
+              {
+                "w": "Blink",
+                "vi": "Chớp mắt",
+                "e": "😉"
+              },
+              {
+                "w": "Read",
+                "vi": "Đọc",
+                "e": "📖"
+              },
+              {
+                "w": "Blue",
+                "vi": "Xanh",
+                "e": "🔵"
+              }
+            ]
+          },
+          {
+            "w": "Ears",
+            "chunks": [
+              "Ea",
+              "rs"
+            ],
+            "ipa": "/ɪrz/",
+            "vi": "Đôi tai",
+            "e": "👂",
+            "sent": "Listen with your ears.",
+            "related": [
+              {
+                "w": "Hear",
+                "vi": "Nghe",
+                "e": "🔊"
+              },
+              {
+                "w": "Music",
+                "vi": "Nhạc",
+                "e": "🎵"
+              },
+              {
+                "w": "Two",
+                "vi": "Hai",
+                "e": "2️⃣"
+              },
+              {
+                "w": "Touch",
+                "vi": "Chạm",
+                "e": "👆"
+              }
+            ]
+          },
+          {
+            "w": "Nose",
+            "chunks": [
+              "No",
+              "se"
+            ],
+            "ipa": "/noʊz/",
+            "vi": "Cái mũi",
+            "e": "👃",
+            "sent": "Point to your nose.",
+            "related": [
+              {
+                "w": "Smell",
+                "vi": "Ngửi",
+                "e": "🌸"
+              },
+              {
+                "w": "Face",
+                "vi": "Mặt",
+                "e": "😊"
+              },
+              {
+                "w": "Breathe",
+                "vi": "Thở",
+                "e": "🌬️"
+              },
+              {
+                "w": "One",
+                "vi": "Một",
+                "e": "1️⃣"
+              }
+            ]
+          },
+          {
+            "w": "Mouth",
+            "chunks": [
+              "Mou",
+              "th"
+            ],
+            "ipa": "/maʊθ/",
+            "vi": "Cái miệng",
+            "e": "👄",
+            "sent": "Open your mouth.",
+            "related": [
+              {
+                "w": "Speak",
+                "vi": "Nói",
+                "e": "🗣️"
+              },
+              {
+                "w": "Sing",
+                "vi": "Hát",
+                "e": "🎤"
+              },
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😁"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "🍎"
+              }
+            ]
+          },
+          {
+            "w": "Neck",
+            "chunks": [
+              "Ne",
+              "ck"
+            ],
+            "ipa": "/nek/",
+            "vi": "Cái cổ",
+            "e": "🧣",
+            "sent": "Turn your neck.",
+            "related": [
+              {
+                "w": "Scarf",
+                "vi": "Khăn",
+                "e": "🧣"
+              },
+              {
+                "w": "Turn",
+                "vi": "Xoay",
+                "e": "🔄"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "🦒"
+              },
+              {
+                "w": "Head",
+                "vi": "Đầu",
+                "e": "🙂"
+              }
+            ]
+          },
+          {
+            "w": "Shoulder",
+            "chunks": [
+              "Shoul",
+              "der"
+            ],
+            "ipa": "/ˈʃoʊldər/",
+            "vi": "Bờ vai",
+            "e": "🤷‍♀️",
+            "sent": "Shrug your shoulders.",
+            "related": [
+              {
+                "w": "Arm",
+                "vi": "Cánh tay",
+                "e": "💪"
+              },
+              {
+                "w": "Carry",
+                "vi": "Vác",
+                "e": "🎒"
+              },
+              {
+                "w": "Two",
+                "vi": "Hai",
+                "e": "2️⃣"
+              },
+              {
+                "w": "Move",
+                "vi": "Cử động",
+                "e": "🏃"
+              }
+            ]
+          },
+          {
+            "w": "Hand",
+            "chunks": [
+              "Ha",
+              "nd"
+            ],
+            "ipa": "/hænd/",
+            "vi": "Bàn tay",
+            "e": "✋",
+            "sent": "Clap your hands.",
+            "related": [
+              {
+                "w": "Finger",
+                "vi": "Ngón tay",
+                "e": "🖐️"
+              },
+              {
+                "w": "Clap",
+                "vi": "Vỗ tay",
+                "e": "👏"
+              },
+              {
+                "w": "Write",
+                "vi": "Viết",
+                "e": "✍️"
+              },
+              {
+                "w": "Wash",
+                "vi": "Rửa",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Knee",
+            "chunks": [
+              "Kn",
+              "ee"
+            ],
+            "ipa": "/niː/",
+            "vi": "Đầu gối",
+            "e": "🧎‍♀️",
+            "sent": "Bend your knees.",
+            "related": [
+              {
+                "w": "Leg",
+                "vi": "Chân",
+                "e": "🦵"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🦘"
+              },
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Bend",
+                "vi": "Gập",
+                "e": "↩️"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Family",
+            "chunks": [
+              "Fam",
+              "i",
+              "ly"
+            ],
+            "ipa": "/ˈfæməli/",
+            "vi": "Gia đình",
+            "e": "🏡",
+            "sent": "A happy family.",
+            "related": [
+              {
+                "w": "Love",
+                "vi": "Yêu thương",
+                "e": "❤️"
+              },
+              {
+                "w": "Home",
+                "vi": "Nhà",
+                "e": "🏠"
+              },
+              {
+                "w": "Happy",
+                "vi": "Hạnh phúc",
+                "e": "😊"
+              },
+              {
+                "w": "Together",
+                "vi": "Bên nhau",
+                "e": "🤝"
+              }
+            ]
+          },
+          {
+            "w": "Father",
+            "chunks": [
+              "Fa",
+              "ther"
+            ],
+            "ipa": "/ˈfɑːðər/",
+            "vi": "Bố / Ba",
+            "e": "👨",
+            "sent": "My father is tall.",
+            "related": [
+              {
+                "w": "Dad",
+                "vi": "Ba",
+                "e": "🧔"
+              },
+              {
+                "w": "Strong",
+                "vi": "Khỏe",
+                "e": "💪"
+              },
+              {
+                "w": "Work",
+                "vi": "Làm việc",
+                "e": "💼"
+              },
+              {
+                "w": "Tall",
+                "vi": "Cao",
+                "e": "📏"
+              }
+            ]
+          },
+          {
+            "w": "Mother",
+            "chunks": [
+              "Mo",
+              "ther"
+            ],
+            "ipa": "/ˈmʌðər/",
+            "vi": "Mẹ / Má",
+            "e": "👩",
+            "sent": "I love my mother.",
+            "related": [
+              {
+                "w": "Mom",
+                "vi": "Mẹ",
+                "e": "💖"
+              },
+              {
+                "w": "Cook",
+                "vi": "Nấu ăn",
+                "e": "🍳"
+              },
+              {
+                "w": "Kind",
+                "vi": "Hiền",
+                "e": "🌸"
+              },
+              {
+                "w": "Care",
+                "vi": "Chăm sóc",
+                "e": "🤗"
+              }
+            ]
+          },
+          {
+            "w": "Brother",
+            "chunks": [
+              "Bro",
+              "ther"
+            ],
+            "ipa": "/ˈbrʌðər/",
+            "vi": "Anh/Em trai",
+            "e": "👦",
+            "sent": "My brother is ten.",
+            "related": [
+              {
+                "w": "Boy",
+                "vi": "Con trai",
+                "e": "👦"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "⚽"
+              },
+              {
+                "w": "Tall",
+                "vi": "Cao",
+                "e": "📏"
+              },
+              {
+                "w": "Young",
+                "vi": "Trẻ",
+                "e": "🌱"
+              }
+            ]
+          },
+          {
+            "w": "Sister",
+            "chunks": [
+              "Sis",
+              "ter"
+            ],
+            "ipa": "/ˈsɪstər/",
+            "vi": "Chị/Em gái",
+            "e": "👧",
+            "sent": "She is my sister.",
+            "related": [
+              {
+                "w": "Girl",
+                "vi": "Con gái",
+                "e": "👧"
+              },
+              {
+                "w": "Sing",
+                "vi": "Hát",
+                "e": "🎤"
+              },
+              {
+                "w": "Cute",
+                "vi": "Dễ thương",
+                "e": "🎀"
+              },
+              {
+                "w": "Read",
+                "vi": "Đọc",
+                "e": "📖"
+              }
+            ]
+          },
+          {
+            "w": "Grandfather",
+            "chunks": [
+              "Grand",
+              "fa",
+              "ther"
+            ],
+            "ipa": "/ˈɡrænfɑːðər/",
+            "vi": "Ông",
+            "e": "👴",
+            "sent": "My grandfather is kind.",
+            "related": [
+              {
+                "w": "Old",
+                "vi": "Lớn tuổi",
+                "e": "🕰️"
+              },
+              {
+                "w": "Glasses",
+                "vi": "Kính",
+                "e": "👓"
+              },
+              {
+                "w": "Story",
+                "vi": "Kể chuyện",
+                "e": "📖"
+              },
+              {
+                "w": "Walk",
+                "vi": "Đi bộ",
+                "e": "🚶"
+              }
+            ]
+          },
+          {
+            "w": "Grandmother",
+            "chunks": [
+              "Grand",
+              "mo",
+              "ther"
+            ],
+            "ipa": "/ˈɡrænmʌðər/",
+            "vi": "Bà",
+            "e": "👵",
+            "sent": "Grandmother cooks well.",
+            "related": [
+              {
+                "w": "Warm",
+                "vi": "Ấm áp",
+                "e": "☕"
+              },
+              {
+                "w": "Cook",
+                "vi": "Nấu",
+                "e": "🍲"
+              },
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😊"
+              },
+              {
+                "w": "Garden",
+                "vi": "Vườn",
+                "e": "🌷"
+              }
+            ]
+          },
+          {
+            "w": "Baby",
+            "chunks": [
+              "Ba",
+              "by"
+            ],
+            "ipa": "/ˈbeɪbi/",
+            "vi": "Em bé",
+            "e": "👶",
+            "sent": "The baby is sleeping.",
+            "related": [
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              },
+              {
+                "w": "Sleep",
+                "vi": "Ngủ",
+                "e": "😴"
+              },
+              {
+                "w": "Milk",
+                "vi": "Sữa",
+                "e": "🍼"
+              },
+              {
+                "w": "Cute",
+                "vi": "Đáng yêu",
+                "e": "🧸"
+              }
+            ]
+          },
+          {
+            "w": "Doctor",
+            "chunks": [
+              "Doc",
+              "tor"
+            ],
+            "ipa": "/ˈdɑːktər/",
+            "vi": "Bác sĩ",
+            "e": "👨‍⚕️",
+            "sent": "The doctor helps us.",
+            "related": [
+              {
+                "w": "Hospital",
+                "vi": "Bệnh viện",
+                "e": "🏥"
+              },
+              {
+                "w": "Help",
+                "vi": "Giúp",
+                "e": "❤️"
+              },
+              {
+                "w": "Nurse",
+                "vi": "Y tá",
+                "e": "👩‍⚕️"
+              },
+              {
+                "w": "Health",
+                "vi": "Sức khỏe",
+                "e": "💪"
+              }
+            ]
+          },
+          {
+            "w": "Farmer",
+            "chunks": [
+              "Far",
+              "mer"
+            ],
+            "ipa": "/ˈfɑːrmər/",
+            "vi": "Nông dân",
+            "e": "👨‍🌾",
+            "sent": "The farmer grows rice.",
+            "related": [
+              {
+                "w": "Farm",
+                "vi": "Nông trại",
+                "e": "🌾"
+              },
+              {
+                "w": "Cow",
+                "vi": "Bò",
+                "e": "🐄"
+              },
+              {
+                "w": "Rice",
+                "vi": "Lúa gạo",
+                "e": "🍚"
+              },
+              {
+                "w": "Sun",
+                "vi": "Nắng",
+                "e": "☀️"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

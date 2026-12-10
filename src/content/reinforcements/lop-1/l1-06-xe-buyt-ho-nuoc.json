@@ -1,0 +1,519 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-06-xe-buyt-ho-nuoc",
+  "order": 6,
+  "unitLabel": "Unit 11–12",
+  "emoji": "🚌",
+  "title": "Xe buýt & Bên hồ",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t6",
+      "name": "Lớp 1 • Unit 11–12: Xe buýt & Bên hồ (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Bus",
+            "chunks": [
+              "B",
+              "us"
+            ],
+            "ipa": "/bʌs/",
+            "vi": "Xe buýt",
+            "e": "🚌",
+            "sent": "Get on the bus.",
+            "related": [
+              {
+                "w": "Wheel",
+                "vi": "Bánh xe",
+                "e": "🛞"
+              },
+              {
+                "w": "Stop",
+                "vi": "Trạm dừng",
+                "e": "🚏"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Ride",
+                "vi": "Đi xe",
+                "e": "🛣️"
+              }
+            ]
+          },
+          {
+            "w": "Truck",
+            "chunks": [
+              "Tru",
+              "ck"
+            ],
+            "ipa": "/trʌk/",
+            "vi": "Xe tải",
+            "e": "🚚",
+            "sent": "A big red truck.",
+            "related": [
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐘"
+              },
+              {
+                "w": "Heavy",
+                "vi": "Nặng",
+                "e": "🏋️"
+              },
+              {
+                "w": "Road",
+                "vi": "Đường",
+                "e": "🛣️"
+              },
+              {
+                "w": "Drive",
+                "vi": "Lái",
+                "e": "🚘"
+              }
+            ]
+          },
+          {
+            "w": "Sun",
+            "chunks": [
+              "S",
+              "un"
+            ],
+            "ipa": "/sʌn/",
+            "vi": "Mặt trời",
+            "e": "☀️",
+            "sent": "The sun is bright.",
+            "related": [
+              {
+                "w": "Bright",
+                "vi": "Sáng",
+                "e": "✨"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Sky",
+                "vi": "Trời",
+                "e": "🌤️"
+              }
+            ]
+          },
+          {
+            "w": "Running",
+            "chunks": [
+              "Run",
+              "ning"
+            ],
+            "ipa": "/ˈrʌnɪŋ/",
+            "vi": "Đang chạy",
+            "e": "🏃",
+            "sent": "She's running.",
+            "related": [
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Leg",
+                "vi": "Chân",
+                "e": "🦵"
+              },
+              {
+                "w": "Park",
+                "vi": "Công viên",
+                "e": "🌳"
+              },
+              {
+                "w": "Shoes",
+                "vi": "Giày",
+                "e": "👟"
+              }
+            ]
+          },
+          {
+            "w": "Taxi",
+            "chunks": [
+              "Ta",
+              "xi"
+            ],
+            "ipa": "/ˈtæksi/",
+            "vi": "Xe taxi",
+            "e": "🚕",
+            "sent": "Call a taxi.",
+            "related": [
+              {
+                "w": "Car",
+                "vi": "Ô tô",
+                "e": "🚗"
+              },
+              {
+                "w": "City",
+                "vi": "Thành phố",
+                "e": "🏙️"
+              },
+              {
+                "w": "Ride",
+                "vi": "Đi",
+                "e": "🛣️"
+              },
+              {
+                "w": "Driver",
+                "vi": "Tài xế",
+                "e": "👨‍✈️"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Lake",
+            "chunks": [
+              "La",
+              "ke"
+            ],
+            "ipa": "/leɪk/",
+            "vi": "Hồ nước",
+            "e": "🏞️",
+            "sent": "Look at the lake.",
+            "related": [
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Blue",
+                "vi": "Xanh",
+                "e": "🔵"
+              },
+              {
+                "w": "Boat",
+                "vi": "Thuyền",
+                "e": "⛵"
+              },
+              {
+                "w": "Calm",
+                "vi": "Êm ả",
+                "e": "😌"
+              }
+            ]
+          },
+          {
+            "w": "Leaf",
+            "chunks": [
+              "Le",
+              "af"
+            ],
+            "ipa": "/liːf/",
+            "vi": "Chiếc lá",
+            "e": "🍃",
+            "sent": "A green leaf.",
+            "related": [
+              {
+                "w": "Green",
+                "vi": "Xanh lá",
+                "e": "🟢"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              },
+              {
+                "w": "Wind",
+                "vi": "Gió",
+                "e": "🌬️"
+              },
+              {
+                "w": "Fall",
+                "vi": "Rơi",
+                "e": "🍂"
+              }
+            ]
+          },
+          {
+            "w": "Lemon",
+            "chunks": [
+              "Le",
+              "mon"
+            ],
+            "ipa": "/ˈlemən/",
+            "vi": "Quả chanh",
+            "e": "🍋",
+            "sent": "Sour yellow lemon.",
+            "related": [
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Sour",
+                "vi": "Chua",
+                "e": "😖"
+              },
+              {
+                "w": "Juice",
+                "vi": "Nước chanh",
+                "e": "🥤"
+              },
+              {
+                "w": "Fresh",
+                "vi": "Tươi",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Boat",
+            "chunks": [
+              "Bo",
+              "at"
+            ],
+            "ipa": "/boʊt/",
+            "vi": "Con thuyền",
+            "e": "⛵",
+            "sent": "Row your boat.",
+            "related": [
+              {
+                "w": "Row",
+                "vi": "Chèo",
+                "e": "🚣"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Sail",
+                "vi": "Buồm",
+                "e": "⛵"
+              },
+              {
+                "w": "Lake",
+                "vi": "Hồ",
+                "e": "🏞️"
+              }
+            ]
+          },
+          {
+            "w": "Swan",
+            "chunks": [
+              "Sw",
+              "an"
+            ],
+            "ipa": "/swɑːn/",
+            "vi": "Thiên nga",
+            "e": "🦢",
+            "sent": "A white swan.",
+            "related": [
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Graceful",
+                "vi": "Duyên dáng",
+                "e": "✨"
+              },
+              {
+                "w": "Bird",
+                "vi": "Chim",
+                "e": "🐦"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Train",
+            "chunks": [
+              "Tra",
+              "in"
+            ],
+            "ipa": "/treɪn/",
+            "vi": "Tàu hỏa",
+            "e": "🚂",
+            "sent": "Choo-choo train!",
+            "related": [
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              },
+              {
+                "w": "Track",
+                "vi": "Đường ray",
+                "e": "🛤️"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Ticket",
+                "vi": "Vé",
+                "e": "🎫"
+              }
+            ]
+          },
+          {
+            "w": "Road",
+            "chunks": [
+              "Ro",
+              "ad"
+            ],
+            "ipa": "/roʊd/",
+            "vi": "Con đường",
+            "e": "🛣️",
+            "sent": "Walk on the road.",
+            "related": [
+              {
+                "w": "Car",
+                "vi": "Xe",
+                "e": "🚗"
+              },
+              {
+                "w": "Cross",
+                "vi": "Qua đường",
+                "e": "🚸"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              },
+              {
+                "w": "Safe",
+                "vi": "An toàn",
+                "e": "🛡️"
+              }
+            ]
+          },
+          {
+            "w": "Helmet",
+            "chunks": [
+              "Hel",
+              "met"
+            ],
+            "ipa": "/ˈhelmɪt/",
+            "vi": "Mũ bảo hiểm",
+            "e": "⛑️",
+            "sent": "Wear a helmet.",
+            "related": [
+              {
+                "w": "Head",
+                "vi": "Đầu",
+                "e": "🙂"
+              },
+              {
+                "w": "Safe",
+                "vi": "An toàn",
+                "e": "🛡️"
+              },
+              {
+                "w": "Bike",
+                "vi": "Xe đạp",
+                "e": "🚲"
+              },
+              {
+                "w": "Hard",
+                "vi": "Cứng",
+                "e": "🪨"
+              }
+            ]
+          },
+          {
+            "w": "Bridge",
+            "chunks": [
+              "Bri",
+              "dge"
+            ],
+            "ipa": "/brɪdʒ/",
+            "vi": "Cây cầu",
+            "e": "🌉",
+            "sent": "Over the bridge.",
+            "related": [
+              {
+                "w": "River",
+                "vi": "Sông",
+                "e": "🌊"
+              },
+              {
+                "w": "Cross",
+                "vi": "Đi qua",
+                "e": "🚶"
+              },
+              {
+                "w": "High",
+                "vi": "Cao",
+                "e": "⬆️"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              }
+            ]
+          },
+          {
+            "w": "Cloud",
+            "chunks": [
+              "Clo",
+              "ud"
+            ],
+            "ipa": "/klaʊd/",
+            "vi": "Đám mây",
+            "e": "☁️",
+            "sent": "White clouds.",
+            "related": [
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Sky",
+                "vi": "Bầu trời",
+                "e": "🌤️"
+              },
+              {
+                "w": "Rain",
+                "vi": "Mưa",
+                "e": "🌧️"
+              },
+              {
+                "w": "Soft",
+                "vi": "Êm",
+                "e": "☁️"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-04-vuon-cong-vien",
+  "order": 4,
+  "unitLabel": "Unit 7–8",
+  "emoji": "🌳",
+  "title": "Khu vườn & Công viên",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t4",
+      "name": "Lớp 1 • Unit 7–8: Khu vườn & Công viên (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Garden",
+            "chunks": [
+              "Gar",
+              "den"
+            ],
+            "ipa": "/ˈɡɑːrdn/",
+            "vi": "Khu vườn",
+            "e": "🏡",
+            "sent": "Flowers in the garden.",
+            "related": [
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🌸"
+              },
+              {
+                "w": "Water",
+                "vi": "Tưới nước",
+                "e": "🚿"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh",
+                "e": "🌿"
+              },
+              {
+                "w": "Sun",
+                "vi": "Nắng",
+                "e": "☀️"
+              }
+            ]
+          },
+          {
+            "w": "Gate",
+            "chunks": [
+              "Ga",
+              "te"
+            ],
+            "ipa": "/ɡeɪt/",
+            "vi": "Cái cổng",
+            "e": "⛩️",
+            "sent": "Open the gate.",
+            "related": [
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "🔓"
+              },
+              {
+                "w": "Close",
+                "vi": "Đóng",
+                "e": "🔒"
+              },
+              {
+                "w": "House",
+                "vi": "Nhà",
+                "e": "🏠"
+              },
+              {
+                "w": "Big",
+                "vi": "To",
+                "e": "🐘"
+              }
+            ]
+          },
+          {
+            "w": "Girl",
+            "chunks": [
+              "Gi",
+              "rl"
+            ],
+            "ipa": "/ɡɜːrl/",
+            "vi": "Bé gái",
+            "e": "👧",
+            "sent": "The girl smiles.",
+            "related": [
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😊"
+              },
+              {
+                "w": "Hair",
+                "vi": "Tóc",
+                "e": "💇‍♀️"
+              },
+              {
+                "w": "Dress",
+                "vi": "Váy",
+                "e": "👗"
+              },
+              {
+                "w": "Happy",
+                "vi": "Vui",
+                "e": "🎉"
+              }
+            ]
+          },
+          {
+            "w": "Goat",
+            "chunks": [
+              "Go",
+              "at"
+            ],
+            "ipa": "/ɡoʊt/",
+            "vi": "Con dê",
+            "e": "🐐",
+            "sent": "A white goat.",
+            "related": [
+              {
+                "w": "Grass",
+                "vi": "Cỏ",
+                "e": "🌱"
+              },
+              {
+                "w": "Milk",
+                "vi": "Sữa",
+                "e": "🥛"
+              },
+              {
+                "w": "Farm",
+                "vi": "Nông trại",
+                "e": "🚜"
+              },
+              {
+                "w": "Horn",
+                "vi": "Sừng",
+                "e": "🐏"
+              }
+            ]
+          },
+          {
+            "w": "Flower",
+            "chunks": [
+              "Flow",
+              "er"
+            ],
+            "ipa": "/ˈflaʊər/",
+            "vi": "Bông hoa",
+            "e": "🌸",
+            "sent": "A pink flower.",
+            "related": [
+              {
+                "w": "Smell",
+                "vi": "Ngửi",
+                "e": "👃"
+              },
+              {
+                "w": "Petal",
+                "vi": "Cánh hoa",
+                "e": "🌺"
+              },
+              {
+                "w": "Bee",
+                "vi": "Ong",
+                "e": "🐝"
+              },
+              {
+                "w": "Grow",
+                "vi": "Lớn lên",
+                "e": "🌱"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Hair",
+            "chunks": [
+              "Ha",
+              "ir"
+            ],
+            "ipa": "/her/",
+            "vi": "Mái tóc",
+            "e": "💇‍♀️",
+            "sent": "Brush your hair.",
+            "related": [
+              {
+                "w": "Brush",
+                "vi": "Chải",
+                "e": "🪮"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "📏"
+              },
+              {
+                "w": "Black",
+                "vi": "Đen",
+                "e": "⬛"
+              },
+              {
+                "w": "Head",
+                "vi": "Đầu",
+                "e": "🙂"
+              }
+            ]
+          },
+          {
+            "w": "Hand",
+            "chunks": [
+              "Ha",
+              "nd"
+            ],
+            "ipa": "/hænd/",
+            "vi": "Bàn tay",
+            "e": "✋",
+            "sent": "Wash your hands.",
+            "related": [
+              {
+                "w": "Clap",
+                "vi": "Vỗ tay",
+                "e": "👏"
+              },
+              {
+                "w": "Finger",
+                "vi": "Ngón tay",
+                "e": "🖐️"
+              },
+              {
+                "w": "Wave",
+                "vi": "Vẫy tay",
+                "e": "👋"
+              },
+              {
+                "w": "Wash",
+                "vi": "Rửa",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Head",
+            "chunks": [
+              "He",
+              "ad"
+            ],
+            "ipa": "/hed/",
+            "vi": "Cái đầu",
+            "e": "🙂",
+            "sent": "Nod your head.",
+            "related": [
+              {
+                "w": "Face",
+                "vi": "Mặt",
+                "e": "😊"
+              },
+              {
+                "w": "Hat",
+                "vi": "Mũ",
+                "e": "👒"
+              },
+              {
+                "w": "Think",
+                "vi": "Suy nghĩ",
+                "e": "💭"
+              },
+              {
+                "w": "Top",
+                "vi": "Trên cùng",
+                "e": "⬆️"
+              }
+            ]
+          },
+          {
+            "w": "Horse",
+            "chunks": [
+              "Hor",
+              "se"
+            ],
+            "ipa": "/hɔːrs/",
+            "vi": "Con ngựa",
+            "e": "🐴",
+            "sent": "Ride a horse.",
+            "related": [
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "💨"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "⚡"
+              },
+              {
+                "w": "Brown",
+                "vi": "Nâu",
+                "e": "🟤"
+              },
+              {
+                "w": "Grass",
+                "vi": "Cỏ",
+                "e": "🌱"
+              }
+            ]
+          },
+          {
+            "w": "Hill",
+            "chunks": [
+              "Hi",
+              "ll"
+            ],
+            "ipa": "/hɪl/",
+            "vi": "Ngọn đồi",
+            "e": "⛰️",
+            "sent": "Climb the hill.",
+            "related": [
+              {
+                "w": "Climb",
+                "vi": "Leo",
+                "e": "🧗"
+              },
+              {
+                "w": "High",
+                "vi": "Cao",
+                "e": "☁️"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh",
+                "e": "🌿"
+              },
+              {
+                "w": "Wind",
+                "vi": "Gió",
+                "e": "🍃"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Butterfly",
+            "chunks": [
+              "But",
+              "ter",
+              "fly"
+            ],
+            "ipa": "/ˈbʌtərflaɪ/",
+            "vi": "Con bướm",
+            "e": "🦋",
+            "sent": "A pretty butterfly.",
+            "related": [
+              {
+                "w": "Fly",
+                "vi": "Bay",
+                "e": "🕊️"
+              },
+              {
+                "w": "Wings",
+                "vi": "Cánh",
+                "e": "🪽"
+              },
+              {
+                "w": "Color",
+                "vi": "Đầy màu",
+                "e": "🌈"
+              },
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🌸"
+              }
+            ]
+          },
+          {
+            "w": "Bee",
+            "chunks": [
+              "B",
+              "ee"
+            ],
+            "ipa": "/biː/",
+            "vi": "Con ong",
+            "e": "🐝",
+            "sent": "Busy little bee.",
+            "related": [
+              {
+                "w": "Honey",
+                "vi": "Mật ong",
+                "e": "🍯"
+              },
+              {
+                "w": "Buzz",
+                "vi": "Vo ve",
+                "e": "🔊"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Fly",
+                "vi": "Bay",
+                "e": "🪽"
+              }
+            ]
+          },
+          {
+            "w": "Frog",
+            "chunks": [
+              "Fr",
+              "og"
+            ],
+            "ipa": "/frɑːɡ/",
+            "vi": "Con ếch",
+            "e": "🐸",
+            "sent": "Jump like a frog!",
+            "related": [
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🦘"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh lá",
+                "e": "🟢"
+              },
+              {
+                "w": "Pond",
+                "vi": "Ao",
+                "e": "🪷"
+              },
+              {
+                "w": "Ribbit",
+                "vi": "Ộp ộp",
+                "e": "💬"
+              }
+            ]
+          },
+          {
+            "w": "Kite",
+            "chunks": [
+              "Ki",
+              "te"
+            ],
+            "ipa": "/kaɪt/",
+            "vi": "Cánh diều",
+            "e": "🪁",
+            "sent": "Fly a kite.",
+            "related": [
+              {
+                "w": "Wind",
+                "vi": "Gió",
+                "e": "🌬️"
+              },
+              {
+                "w": "Sky",
+                "vi": "Bầu trời",
+                "e": "🌤️"
+              },
+              {
+                "w": "String",
+                "vi": "Dây",
+                "e": "🧵"
+              },
+              {
+                "w": "High",
+                "vi": "Cao",
+                "e": "⬆️"
+              }
+            ]
+          },
+          {
+            "w": "Happy",
+            "chunks": [
+              "Hap",
+              "py"
+            ],
+            "ipa": "/ˈhæpi/",
+            "vi": "Vui vẻ",
+            "e": "😄",
+            "sent": "I am happy!",
+            "related": [
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😁"
+              },
+              {
+                "w": "Laugh",
+                "vi": "Cười to",
+                "e": "😂"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "🎈"
+              },
+              {
+                "w": "Love",
+                "vi": "Yêu thương",
+                "e": "❤️"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

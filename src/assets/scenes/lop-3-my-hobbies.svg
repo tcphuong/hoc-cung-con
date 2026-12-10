@@ -1,0 +1,171 @@
+<svg id="hobby-svg" viewBox="0 0 460 560" class="w-full h-auto overflow-visible" role="img" aria-label="Bảng minh họa 12 sở thích của bé">
+            <defs>
+              <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f0f9ff" />
+                <stop offset="100%" stop-color="#fff1f2" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="452" height="552" rx="28" fill="url(#skyBg)" stroke="#e0f2fe" stroke-width="2" />
+
+            <!-- Row 1: Reading, Drawing, Singing -->
+            <!-- 1. Reading -->
+            <g class="hobby-node" data-part="reading" tabindex="0" aria-label="Reading - Đọc sách">
+              <rect class="hobby-card-bg" x="18" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+              <!-- Open Book SVG -->
+              <path d="M54 54 Q84 48 84 64 L84 92 Q66 84 54 90 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.8" />
+              <path d="M114 54 Q84 48 84 64 L84 92 Q102 84 114 90 Z" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.8" />
+              <line x1="60" y1="64" x2="77" y2="67" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <line x1="60" y1="73" x2="77" y2="76" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <line x1="91" y1="67" x2="108" y2="64" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <text x="84" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Reading</text>
+              <text x="84" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Đọc sách</text>
+            </g>
+
+            <!-- 2. Drawing -->
+            <g class="hobby-node" data-part="drawing" tabindex="0" aria-label="Drawing - Vẽ tranh">
+              <rect class="hobby-card-bg" x="164" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#fbcfe8" stroke-width="2" />
+              <!-- Sketchpad & Pencil -->
+              <rect x="200" y="42" width="50" height="46" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" />
+              <circle cx="218" cy="59" r="6" fill="#fb7185" />
+              <path d="M208 80 L222 66 L232 74 L242 62 L245 80 Z" fill="#34d399" />
+              <path d="M244 46 L262 64 L256 70 L238 52 Z" fill="#f43f5e" stroke="#be123c" stroke-width="1.5" />
+              <polygon points="262,64 266,72 256,70" fill="#fde68a" />
+              <text x="230" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Drawing</text>
+              <text x="230" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Vẽ tranh</text>
+            </g>
+
+            <!-- 3. Singing -->
+            <g class="hobby-node" data-part="singing" tabindex="0" aria-label="Singing - Ca hát">
+              <rect class="hobby-card-bg" x="310" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" />
+              <!-- Microphone & Music Notes -->
+              <circle cx="366" cy="54" r="11" fill="#a78bfa" stroke="#7c3aed" stroke-width="2" />
+              <rect x="362" y="64" width="8" height="24" rx="4" fill="#475569" />
+              <path d="M388 46 L388 68 M388 46 L402 42 L402 64" fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="384" cy="69" r="4" fill="#ec4899" />
+              <circle cx="398" cy="65" r="4" fill="#ec4899" />
+              <text x="376" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Singing</text>
+              <text x="376" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Ca hát</text>
+            </g>
+
+            <!-- Row 2: Dancing, Swimming, Cycling -->
+            <!-- 4. Dancing -->
+            <g class="hobby-node" data-part="dancing" tabindex="0" aria-label="Dancing - Nhảy múa">
+              <rect class="hobby-card-bg" x="18" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="2" />
+              <!-- Cute dancer silhouette -->
+              <circle cx="84" cy="178" r="9" fill="#fde0c8" stroke="#e2a882" stroke-width="1.5" />
+              <path d="M72 194 L96 194 L104 216 L64 216 Z" fill="#fb7185" />
+              <path d="M74 196 L58 182 M94 196 L108 184" stroke="#e2a882" stroke-width="4" stroke-linecap="round" />
+              <path d="M78 216 L72 232 M90 216 L98 230" stroke="#e2a882" stroke-width="4" stroke-linecap="round" />
+              <text x="84" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Dancing</text>
+              <text x="84" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Nhảy múa</text>
+            </g>
+
+            <!-- 5. Swimming -->
+            <g class="hobby-node" data-part="swimming" tabindex="0" aria-label="Swimming - Bơi lội">
+              <rect class="hobby-card-bg" x="164" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#a5f3fc" stroke-width="2" />
+              <!-- Water waves & swimmer -->
+              <ellipse cx="230" cy="212" rx="44" ry="16" fill="#38bdf8" opacity="0.25" />
+              <circle cx="222" cy="192" r="9" fill="#fde0c8" stroke="#0284c7" stroke-width="1.5" />
+              <path d="M196 206 Q212 198 230 206 T264 206" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round" />
+              <path d="M190 218 Q210 210 230 218 T270 218" fill="none" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" />
+              <text x="230" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Swimming</text>
+              <text x="230" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Bơi lội</text>
+            </g>
+
+            <!-- 6. Cycling -->
+            <g class="hobby-node" data-part="cycling" tabindex="0" aria-label="Cycling - Đạp xe">
+              <rect class="hobby-card-bg" x="310" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#bbf7d0" stroke-width="2" />
+              <!-- Bicycle -->
+              <circle cx="352" cy="214" r="14" fill="none" stroke="#10b981" stroke-width="3" />
+              <circle cx="400" cy="214" r="14" fill="none" stroke="#10b981" stroke-width="3" />
+              <path d="M352 214 L372 192 L392 192 L400 214 M372 192 L378 214 L352 214" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="392" y1="192" x2="396" y2="184" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" />
+              <text x="376" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Cycling</text>
+              <text x="376" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Đạp xe</text>
+            </g>
+
+            <!-- Row 3: Cooking, Playing Piano, Painting -->
+            <!-- 7. Cooking -->
+            <g class="hobby-node" data-part="cooking" tabindex="0" aria-label="Cooking - Nấu ăn">
+              <rect class="hobby-card-bg" x="18" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="2" />
+              <!-- Chef hat & cooking pot -->
+              <path d="M68 324 C62 316, 72 308, 84 312 C96 308, 106 316, 100 324 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8" />
+              <rect x="62" y="334" width="44" height="24" rx="6" fill="#f59e0b" stroke="#d97706" stroke-width="1.8" />
+              <line x1="56" y1="340" x2="62" y2="340" stroke="#78350f" stroke-width="3" stroke-linecap="round" />
+              <line x1="106" y1="340" x2="112" y2="340" stroke="#78350f" stroke-width="3" stroke-linecap="round" />
+              <text x="84" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Cooking</text>
+              <text x="84" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Nấu ăn</text>
+            </g>
+
+            <!-- 8. Playing Piano -->
+            <g class="hobby-node" data-part="piano" tabindex="0" aria-label="Playing piano - Chơi đàn">
+              <rect class="hobby-card-bg" x="164" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#c7d2fe" stroke-width="2" />
+              <!-- Piano keyboard -->
+              <rect x="194" y="316" width="72" height="40" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2" />
+              <line x1="212" y1="316" x2="212" y2="356" stroke="#cbd5e1" stroke-width="1.5" />
+              <line x1="230" y1="316" x2="230" y2="356" stroke="#cbd5e1" stroke-width="1.5" />
+              <line x1="248" y1="316" x2="248" y2="356" stroke="#cbd5e1" stroke-width="1.5" />
+              <rect x="206" y="316" width="10" height="23" rx="2" fill="#1e293b" />
+              <rect x="225" y="316" width="10" height="23" rx="2" fill="#1e293b" />
+              <rect x="243" y="316" width="10" height="23" rx="2" fill="#1e293b" />
+              <text x="230" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Playing Piano</text>
+              <text x="230" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Chơi đàn</text>
+            </g>
+
+            <!-- 9. Painting -->
+            <g class="hobby-node" data-part="painting" tabindex="0" aria-label="Painting - Tô màu">
+              <rect class="hobby-card-bg" x="310" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#fed7aa" stroke-width="2" />
+              <!-- Color palette -->
+              <ellipse cx="376" cy="338" rx="30" ry="22" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+              <circle cx="362" cy="332" r="5" fill="#ef4444" />
+              <circle cx="376" cy="325" r="5" fill="#3b82f6" />
+              <circle cx="390" cy="332" r="5" fill="#10b981" />
+              <circle cx="386" cy="347" r="5" fill="#a855f7" />
+              <circle cx="364" cy="346" r="4" fill="#ffffff" stroke="#d97706" stroke-width="1.5" />
+              <text x="376" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Painting</text>
+              <text x="376" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Tô màu</text>
+            </g>
+
+            <!-- Row 4: Running, Gardening, Playing Soccer -->
+            <!-- 10. Running -->
+            <g class="hobby-node" data-part="running" tabindex="0" aria-label="Running - Chạy bộ">
+              <rect class="hobby-card-bg" x="18" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+              <!-- Running sneaker -->
+              <path d="M56 482 L94 482 Q108 482 108 492 L54 492 Z" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.8" />
+              <path d="M60 482 L68 462 L82 472 L94 482" fill="#38bdf8" stroke="#0369a1" stroke-width="1.8" />
+              <line x1="48" y1="470" x2="60" y2="470" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" />
+              <line x1="44" y1="480" x2="52" y2="480" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" />
+              <text x="84" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Running</text>
+              <text x="84" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Chạy bộ</text>
+            </g>
+
+            <!-- 11. Gardening -->
+            <g class="hobby-node" data-part="gardening" tabindex="0" aria-label="Gardening - Trồng cây">
+              <rect class="hobby-card-bg" x="164" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#bbf7d0" stroke-width="2" />
+              <!-- Flower in pot -->
+              <polygon points="214,474 246,474 240,496 220,496" fill="#f97316" stroke="#c2410c" stroke-width="1.8" />
+              <line x1="230" y1="474" x2="230" y2="452" stroke="#16a34a" stroke-width="3" stroke-linecap="round" />
+              <circle cx="230" cy="448" r="7" fill="#f43f5e" />
+              <circle cx="222" cy="446" r="5" fill="#fb7185" />
+              <circle cx="238" cy="446" r="5" fill="#fb7185" />
+              <circle cx="230" cy="440" r="5" fill="#fb7185" />
+              <circle cx="230" cy="448" r="4" fill="#fde047" />
+              <text x="230" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Gardening</text>
+              <text x="230" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Trồng cây</text>
+            </g>
+
+            <!-- 12. Playing Soccer -->
+            <g class="hobby-node" data-part="soccer" tabindex="0" aria-label="Playing soccer - Đá bóng">
+              <rect class="hobby-card-bg" x="310" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#bbf7d0" stroke-width="2" />
+              <!-- Soccer ball -->
+              <circle cx="376" cy="470" r="24" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+              <polygon points="376,460 385,467 382,478 370,478 367,467" fill="#1e293b" />
+              <line x1="376" y1="460" x2="376" y2="446" stroke="#1e293b" stroke-width="2" />
+              <line x1="385" y1="467" x2="399" y2="462" stroke="#1e293b" stroke-width="2" />
+              <line x1="367" y1="467" x2="353" y2="462" stroke="#1e293b" stroke-width="2" />
+              <line x1="382" y1="478" x2="391" y2="490" stroke="#1e293b" stroke-width="2" />
+              <line x1="370" y1="478" x2="361" y2="490" stroke="#1e293b" stroke-width="2" />
+              <text x="376" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Playing Soccer</text>
+              <text x="376" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Đá bóng</text>
+            </g>
+          </svg>

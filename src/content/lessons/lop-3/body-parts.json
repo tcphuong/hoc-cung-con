@@ -1,0 +1,312 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "body-parts",
+  "order": 4,
+  "unitLabel": "Unit 4",
+  "emoji": "👀",
+  "title": "Our Bodies",
+  "fullTitle": "Bé Học Bộ Phận Cơ Thể",
+  "subtitle": "Bộ phận cơ thể",
+  "scene": "lop-3-body-parts",
+  "items": [
+    {
+      "id": "head",
+      "en": "Head",
+      "ipa": "/hed/",
+      "vi": "Đầu",
+      "emoji": "🙂",
+      "sentEn": "Touch your head!",
+      "sentVi": "Chạm vào đầu của con nhé!"
+    },
+    {
+      "id": "hair",
+      "en": "Hair",
+      "ipa": "/her/",
+      "vi": "Tóc",
+      "emoji": "💇‍♀️",
+      "sentEn": "Brush your hair!",
+      "sentVi": "Chải tóc gọn gàng nào!"
+    },
+    {
+      "id": "eyes",
+      "en": "Eyes",
+      "ipa": "/aɪz/",
+      "vi": "Đôi mắt",
+      "emoji": "👀",
+      "sentEn": "Close your eyes!",
+      "sentVi": "Nhắm mắt lại nào!"
+    },
+    {
+      "id": "ears",
+      "en": "Ears",
+      "ipa": "/ɪrz/",
+      "vi": "Đôi tai",
+      "emoji": "👂",
+      "sentEn": "Listen with your ears!",
+      "sentVi": "Lắng nghe bằng đôi tai nhé!"
+    },
+    {
+      "id": "nose",
+      "en": "Nose",
+      "ipa": "/noʊz/",
+      "vi": "Mũi",
+      "emoji": "👃",
+      "sentEn": "Point to your nose!",
+      "sentVi": "Chỉ vào mũi của con nào!"
+    },
+    {
+      "id": "mouth",
+      "en": "Mouth",
+      "ipa": "/maʊθ/",
+      "vi": "Miệng",
+      "emoji": "👄",
+      "sentEn": "Open your mouth!",
+      "sentVi": "Há miệng ra nào!"
+    },
+    {
+      "id": "neck",
+      "en": "Neck",
+      "ipa": "/nek/",
+      "vi": "Cổ",
+      "emoji": "🧣",
+      "sentEn": "Turn your neck gently!",
+      "sentVi": "Xoay nhẹ cổ của con nhé!"
+    },
+    {
+      "id": "shoulders",
+      "en": "Shoulders",
+      "ipa": "/ˈʃoʊldərz/",
+      "vi": "Đôi vai",
+      "emoji": "🤷‍♀️",
+      "sentEn": "Shrug your shoulders!",
+      "sentVi": "Nhún vai lên nào!"
+    },
+    {
+      "id": "chest",
+      "en": "Chest",
+      "ipa": "/tʃest/",
+      "vi": "Ngực",
+      "emoji": "💗",
+      "sentEn": "Take a deep breath in your chest!",
+      "sentVi": "Hít thở sâu vào lồng ngực nhé!"
+    },
+    {
+      "id": "stomach",
+      "en": "Stomach",
+      "ipa": "/ˈstʌmək/",
+      "vi": "Bụng",
+      "emoji": "🍎",
+      "sentEn": "Rub your stomach!",
+      "sentVi": "Xoa bụng của con nào!"
+    },
+    {
+      "id": "arms",
+      "en": "Arms",
+      "ipa": "/ɑːrmz/",
+      "vi": "Cánh tay",
+      "emoji": "💪",
+      "sentEn": "Raise your arms high!",
+      "sentVi": "Giơ cao hai cánh tay nào!"
+    },
+    {
+      "id": "elbows",
+      "en": "Elbows",
+      "ipa": "/ˈelboʊz/",
+      "vi": "Khuỷu tay",
+      "emoji": "🦾",
+      "sentEn": "Bend your elbows!",
+      "sentVi": "Gập khuỷu tay lại nhé!"
+    },
+    {
+      "id": "hands",
+      "en": "Hands",
+      "ipa": "/hændz/",
+      "vi": "Bàn tay",
+      "emoji": "🙌",
+      "sentEn": "Clap your hands!",
+      "sentVi": "Vỗ tay hoan hô nào!"
+    },
+    {
+      "id": "fingers",
+      "en": "Fingers",
+      "ipa": "/ˈfɪŋɡərz/",
+      "vi": "Ngón tay",
+      "emoji": "🖐️",
+      "sentEn": "Wiggle your fingers!",
+      "sentVi": "Ngọ nguậy các ngón tay nào!"
+    },
+    {
+      "id": "legs",
+      "en": "Legs",
+      "ipa": "/leɡz/",
+      "vi": "Đôi chân",
+      "emoji": "🦵",
+      "sentEn": "Kick your legs!",
+      "sentVi": "Đá chân nhẹ nhàng nào!"
+    },
+    {
+      "id": "knees",
+      "en": "Knees",
+      "ipa": "/niːz/",
+      "vi": "Đầu gối",
+      "emoji": "🧎‍♀️",
+      "sentEn": "Bend your knees!",
+      "sentVi": "Khuỵu đầu gối xuống nào!"
+    },
+    {
+      "id": "feet",
+      "en": "Feet",
+      "ipa": "/fiːt/",
+      "vi": "Bàn chân",
+      "emoji": "🦶",
+      "sentEn": "Stomp your feet!",
+      "sentVi": "Dậm chân thình thịch nào!"
+    },
+    {
+      "id": "toes",
+      "en": "Toes",
+      "ipa": "/toʊz/",
+      "vi": "Ngón chân",
+      "emoji": "👣",
+      "sentEn": "Touch your toes!",
+      "sentVi": "Chạm vào các ngón chân nhé!"
+    }
+  ],
+  "song": {
+    "title": "Head, Shoulders, Knees & Toes",
+    "videos": [
+      {
+        "id": "lMQcwNZVUO8",
+        "label": "Head, Shoulders, Knees & Toes (Learn It)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Head",
+            "part": "head"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "shoulders",
+            "part": "shoulders"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "knees",
+            "part": "knees"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "toes",
+            "part": "toes"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "knees",
+            "part": "knees"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "toes",
+            "part": "toes"
+          }
+        ],
+        "vi": "Đầu, đôi vai, đầu gối và ngón chân, đầu gối và ngón chân"
+      },
+      {
+        "tokens": [
+          {
+            "text": "And "
+          },
+          {
+            "text": "eyes",
+            "part": "eyes"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "ears",
+            "part": "ears"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "mouth",
+            "part": "mouth"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "nose",
+            "part": "nose"
+          }
+        ],
+        "vi": "Và đôi mắt, đôi tai, cái miệng, và cái mũi"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Head",
+            "part": "head"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "shoulders",
+            "part": "shoulders"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "knees",
+            "part": "knees"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "toes",
+            "part": "toes"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "knees",
+            "part": "knees"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "toes",
+            "part": "toes"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Đầu, đôi vai, đầu gối và ngón chân, đầu gối và ngón chân!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Bộ Phận"
+}

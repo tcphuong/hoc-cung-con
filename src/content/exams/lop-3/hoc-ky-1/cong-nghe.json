@@ -1,0 +1,1334 @@
+{
+  "grade": "lop-3",
+  "subject": "cong-nghe",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Công nghệ Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Phần 1 · KNTT",
+  "description": "Sản phẩm công nghệ gia đình, đèn học, quạt điện, ti-vi, an toàn",
+  "emoji": "💡",
+  "theme": "amber",
+  "order": 6,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Nguồn: DeThiCongNghe.com",
+      "questions": [
+        {
+          "id": "e1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Những sản phẩm công nghệ trong gia đình thường dùng để phục vụ các nhu cầu gì của con người?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhu cầu ăn, mặc."
+            },
+            {
+              "key": "B",
+              "text": "Nhu cầu nghỉ ngơi, học tập và giải trí."
+            },
+            {
+              "key": "C",
+              "text": "Nhu cầu ăn, giải trí, học tập."
+            },
+            {
+              "key": "D",
+              "text": "Nhu cầu ăn, mặc, nghỉ ngơi, học tập và giải trí."
+            }
+          ],
+          "answer": "D",
+          "explain": "Sản phẩm công nghệ trong gia đình phục vụ đa dạng các nhu cầu thiết yếu như ăn, mặc, nghỉ ngơi, học tập và giải trí."
+        },
+        {
+          "id": "e1_q2",
+          "num": 2,
+          "type": "match",
+          "points": 1,
+          "text": "Nối tên các bộ phận chính của đèn học với chức năng của chúng cho phù hợp:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Thân đèn"
+            },
+            {
+              "id": "2",
+              "label": "2. Công tắc"
+            },
+            {
+              "id": "3",
+              "label": "3. Bóng đèn"
+            },
+            {
+              "id": "4",
+              "label": "4. Chụp đèn"
+            },
+            {
+              "id": "5",
+              "label": "5. Đế đèn"
+            },
+            {
+              "id": "6",
+              "label": "6. Dây nguồn"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Bật, tắt, điều chỉnh độ sáng của đèn"
+            },
+            {
+              "id": "b",
+              "label": "b. Phát ra ánh sáng"
+            },
+            {
+              "id": "c",
+              "label": "c. Giúp đèn đứng vững trên mặt bàn"
+            },
+            {
+              "id": "d",
+              "label": "d. Bảo vệ bóng đèn, tập trung ánh sáng và chống chói mắt"
+            },
+            {
+              "id": "e",
+              "label": "e. Nối đèn học với nguồn điện"
+            },
+            {
+              "id": "g",
+              "label": "g. Giữ bóng đèn và chụp đèn, có thể điều chỉnh hướng chiếu sáng của đèn"
+            }
+          ],
+          "answer": {
+            "1": "g",
+            "2": "a",
+            "3": "b",
+            "4": "d",
+            "5": "c",
+            "6": "e"
+          },
+          "explain": "Đáp án đúng: 1-g, 2-a, 3-b, 4-d, 5-c, 6-e."
+        },
+        {
+          "id": "e1_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) cho mỗi ý sau khi sử dụng đèn học:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Đặt đèn trên bề mặt bàn bị ướt.",
+              "answer": "S"
+            },
+            {
+              "id": "b",
+              "text": "Tắt đèn khi không sử dụng.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Điều chỉnh độ cao, độ sáng và hướng chiếu sáng của đèn cho phù hợp.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Đặt đèn đúng vị trí, bật đèn, điều chỉnh độ sáng và hướng chiếu sáng, tắt đèn khi không sử dụng.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Không đặt đèn trên bề mặt ướt để tránh rò điện. Ba ý còn lại đều đúng."
+        },
+        {
+          "id": "e1_q4",
+          "num": 4,
+          "type": "order",
+          "points": 1,
+          "text": "Chọn số thứ tự 1, 2, 3, 4 thích hợp theo trình tự các thao tác sử dụng quạt điện:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bật quạt.",
+              "answer": "2"
+            },
+            {
+              "id": "b",
+              "text": "Đặt quạt.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Tắt quạt khi không sử dụng.",
+              "answer": "4"
+            },
+            {
+              "id": "d",
+              "text": "Điều chỉnh tốc độ quạt và hướng gió.",
+              "answer": "3"
+            }
+          ],
+          "explain": "Trình tự đúng: 1. Đặt quạt → 2. Bật quạt → 3. Điều chỉnh tốc độ quạt và hướng gió → 4. Tắt quạt khi không sử dụng."
+        },
+        {
+          "id": "e1_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Máy thu hình được dùng để:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sản xuất các chương trình truyền hình."
+            },
+            {
+              "key": "B",
+              "text": "Xem các chương trình truyền hình."
+            },
+            {
+              "key": "C",
+              "text": "Thu tín hiệu truyền hình."
+            },
+            {
+              "key": "D",
+              "text": "Phát tín hiệu âm thanh."
+            }
+          ],
+          "answer": "B",
+          "explain": "Máy thu hình (ti-vi) dùng để xem các chương trình truyền hình."
+        },
+        {
+          "id": "e1_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn từ gợi ý thích hợp để điền vào chỗ trống:",
+          "wordBank": [
+            "chắc chắn",
+            "trái",
+            "phải",
+            "chiếu thẳng",
+            "điều chỉnh"
+          ],
+          "parts": [
+            "Đặt đèn học ở vị trí ",
+            {
+              "blankIndex": 0,
+              "answer": "chắc chắn"
+            },
+            ", phía bên ",
+            {
+              "blankIndex": 1,
+              "answer": "trái"
+            },
+            " người học. ",
+            {
+              "blankIndex": 2,
+              "answer": "điều chỉnh"
+            },
+            " hướng chiếu sáng để ánh sáng không ",
+            {
+              "blankIndex": 3,
+              "answer": "chiếu thẳng"
+            },
+            " vào mắt, gây chói mắt."
+          ],
+          "explain": "Thứ tự điền lần lượt là: chắc chắn, trái, điều chỉnh, chiếu thẳng."
+        },
+        {
+          "id": "e1_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Đánh dấu chọn (✓) vào các cách phòng tránh tai nạn bỏng, ngạt khí ga trong gia đình (mỗi ý đúng 0,5 điểm):",
+          "items": [
+            {
+              "id": "1",
+              "text": "Không nghịch bàn là đang nóng.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Không chơi đùa trong bếp và chạm vào các vật nóng.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Tự ý rút ổ cắm điện.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Tự ý bật bếp ga, nghịch lửa.",
+              "correct": false
+            },
+            {
+              "id": "5",
+              "text": "Báo với người lớn khi bị bỏng, ngửi thấy mùi ga hoặc phát hiện bếp ga chưa tắt.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Nghịch, dùng que chọc vào ổ điện.",
+              "correct": false
+            },
+            {
+              "id": "7",
+              "text": "Chạy nhảy gần nơi có dây điện bị đứt, hở, mất lớp nhựa cách điện bên ngoài.",
+              "correct": false
+            },
+            {
+              "id": "8",
+              "text": "Không tự ý nấu nướng, sử dụng các đồ dùng công nghệ trong gia đình khi chưa có sự cho phép của người lớn.",
+              "correct": true
+            }
+          ],
+          "explain": "4 cách đúng là: Không nghịch bàn là đang nóng; Không chơi đùa trong bếp và chạm vào các vật nóng; Báo với người lớn khi bị bỏng/ngửi thấy mùi ga/bếp ga chưa tắt; Không tự ý nấu nướng, sử dụng đồ dùng công nghệ khi chưa được phép."
+        },
+        {
+          "id": "e1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi viết tự luận:",
+          "subPrompt": "a. Em hãy cho biết ngồi xem ti-vi như thế nào là đúng cách?\nb. Em hãy kể tên 2 chương trình truyền hình và cho biết tác dụng của các chương trình đó.",
+          "sampleAnswer": "a. Cách ngồi xem ti-vi đúng:\n• Ngồi xem ở vị trí chính diện và ngang tầm mắt với ti-vi.\n• Ngồi cách ti-vi một khoảng theo hướng dẫn của nhà sản xuất.\n\nb. Ví dụ 2 chương trình truyền hình:\n• Chương trình Nhanh như chớp nhí – Tác dụng: Giải trí.\n• Chương trình Thời sự – Tác dụng: Cập nhật tin tức.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2",
+      "subtitle": "Trắc nghiệm (8 điểm) & Tự luận (2 điểm) • Nguồn: DeThiCongNghe.com",
+      "questions": [
+        {
+          "id": "e2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (8 điểm)",
+          "text": "Nếu sử dụng sản phẩm công nghệ không đúng cách có thể xảy ra điều gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gây tốn điện, làm các sản phẩm nhanh hỏng và không được bền."
+            },
+            {
+              "key": "B",
+              "text": "Gây cháy nổ, chập điện và làm các sản phẩm sử dụng không hiệu quả."
+            },
+            {
+              "key": "C",
+              "text": "Gây hại cho sản phẩm và ảnh hưởng đến sức khoẻ, tính mạng của con người."
+            }
+          ],
+          "answer": "C",
+          "explain": "Sử dụng sản phẩm công nghệ không đúng cách vừa gây hại cho sản phẩm, vừa ảnh hưởng đến sức khoẻ và tính mạng con người."
+        },
+        {
+          "id": "e2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Hành động nào dưới đây là an toàn trong gia đình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khóa bình ga khi không sử dụng."
+            },
+            {
+              "key": "B",
+              "text": "Để chung thuốc của động vật và con người."
+            },
+            {
+              "key": "C",
+              "text": "Tay ướt cắm phích điện."
+            }
+          ],
+          "answer": "A",
+          "explain": "Khóa bình ga khi không sử dụng giúp phòng tránh rò rỉ khí ga và cháy nổ."
+        },
+        {
+          "id": "e2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi sử dụng quạt điện, chúng ta cần thực hiện theo trình tự nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bật, điều chỉnh hướng, đặt ở vị trí phù hợp, tắt khi không sử dụng."
+            },
+            {
+              "key": "B",
+              "text": "Đặt ở vị trí phù hợp, bật, điều chỉnh hướng, tắt khi không sử dụng."
+            },
+            {
+              "key": "C",
+              "text": "Điều chỉnh hướng, bật, đặt ở vị trí phù hợp, tắt khi không sử dụng."
+            }
+          ],
+          "answer": "B",
+          "explain": "Trình tự đúng: Đặt ở vị trí phù hợp → Bật → Điều chỉnh hướng/tốc độ → Tắt khi không sử dụng."
+        },
+        {
+          "id": "e2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đài phát thanh thường phát bao nhiêu kênh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhiều kênh"
+            },
+            {
+              "key": "B",
+              "text": "10 kênh"
+            },
+            {
+              "key": "C",
+              "text": "1 kênh"
+            }
+          ],
+          "answer": "A",
+          "explain": "Đài phát thanh phát nhiều kênh khác nhau (VOV1, VOV2, VOV3, đài địa phương...)."
+        },
+        {
+          "id": "e2_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nội dung của kênh truyền hình VTV3 là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời sự"
+            },
+            {
+              "key": "B",
+              "text": "Đối ngoại quốc gia"
+            },
+            {
+              "key": "C",
+              "text": "Giải trí tổng hợp"
+            }
+          ],
+          "answer": "C",
+          "explain": "VTV3 là kênh truyền hình về thể thao và giải trí tổng hợp."
+        },
+        {
+          "id": "e2_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi có cháy nổ, ta cần gọi vào số điện thoại nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "113"
+            },
+            {
+              "key": "B",
+              "text": "114"
+            },
+            {
+              "key": "C",
+              "text": "115"
+            }
+          ],
+          "answer": "B",
+          "explain": "114 là số điện thoại cứu hỏa, cứu nạn cứu hộ (113: Công an, 115: Cấp cứu y tế)."
+        },
+        {
+          "id": "e2_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Máy thu thanh còn gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ti-vi."
+            },
+            {
+              "key": "B",
+              "text": "Ka-ra-ô-ke."
+            },
+            {
+              "key": "C",
+              "text": "Ra-đi-ô."
+            }
+          ],
+          "answer": "C",
+          "explain": "Máy thu thanh còn gọi là ra-đi-ô (đài)."
+        },
+        {
+          "id": "e2_q8",
+          "num": 8,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi xem truyền hình, em sẽ ngồi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngồi gần sát ti-vi để xem cho rõ."
+            },
+            {
+              "key": "B",
+              "text": "Ngồi rất xa ti-vi để xem."
+            },
+            {
+              "key": "C",
+              "text": "Ngồi vừa với khoảng cách và tầm mắt an toàn theo khuyến cáo."
+            }
+          ],
+          "answer": "C",
+          "explain": "Ngồi đúng khoảng cách và ngang tầm mắt giúp bảo vệ thị lực."
+        },
+        {
+          "id": "e2_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "section": "II. PHẦN TỰ LUẬN (2 điểm)",
+          "text": "Em hãy nêu 2 việc làm để bảo quản và giữ gìn tủ lạnh được bền đẹp.",
+          "subPrompt": "Gợi ý: Nghĩ về cách đóng mở cửa tủ, thức ăn nóng hay nguội, nguồn điện...",
+          "sampleAnswer": "• Không mở cửa tủ lạnh quá lâu (0,5 điểm).\n• Không đặt thực phẩm còn nóng vào tủ lạnh (0,5 điểm).\n• Sử dụng nguồn điện ổn định, thường xuyên lau chùi vệ sinh tủ.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1
+          ]
+        },
+        {
+          "id": "e2_q10",
+          "num": 10,
+          "type": "essay",
+          "points": 1,
+          "text": "Em hãy giới thiệu về một chương trình truyền hình mà em yêu thích.",
+          "subPrompt": "Gợi ý: Tên chương trình là gì? Ở kênh nào? Nội dung chương trình đó là gì? Chương trình đó mang lại cho em điều gì?",
+          "sampleAnswer": "Ví dụ: Em thích chương trình Thế giới động vật được phát ở kênh VTV3. Nội dung chương trình nói về thế giới của các loài vật. Qua chương trình em biết được rất nhiều thông tin bổ ích và lí thú về loài vật.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3",
+      "subtitle": "Trắc nghiệm (8 điểm) & Tự luận (2 điểm) • Nguồn: DeThi.edu.vn",
+      "questions": [
+        {
+          "id": "e3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (8 điểm)",
+          "text": "Nội dung chương trình truyền hình thường là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tin tức, giải trí."
+            },
+            {
+              "key": "B",
+              "text": "Chương trình giáo dục."
+            },
+            {
+              "key": "C",
+              "text": "Cả 2 ý trên."
+            }
+          ],
+          "answer": "C",
+          "explain": "Các chương trình truyền hình rất đa dạng, bao gồm cả tin tức, giải trí và giáo dục."
+        },
+        {
+          "id": "e3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi xem ti-vi, em cần ngồi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngồi gần sát ti-vi."
+            },
+            {
+              "key": "B",
+              "text": "Ngồi rất xa ti-vi."
+            },
+            {
+              "key": "C",
+              "text": "Ngồi chính diện với màn hình ti-vi, giữ khoảng cách an toàn theo khuyến cáo của nhà sản xuất."
+            }
+          ],
+          "answer": "C",
+          "explain": "Ngồi chính diện và giữ khoảng cách an toàn theo khuyến cáo giúp bảo vệ mắt."
+        },
+        {
+          "id": "e3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Những sản phẩm công nghệ trong gia đình thường được dùng để phục vụ các nhu cầu của con người:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhu cầu ăn, mặc."
+            },
+            {
+              "key": "B",
+              "text": "Nhu cầu nghỉ ngơi, học tập và giải trí."
+            },
+            {
+              "key": "C",
+              "text": "Nhu cầu ăn, mặc, nghỉ ngơi, học tập và giải trí."
+            }
+          ],
+          "answer": "C",
+          "explain": "Sản phẩm công nghệ phục vụ đầy đủ các nhu cầu ăn, mặc, nghỉ ngơi, học tập và giải trí."
+        },
+        {
+          "id": "e3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Công tắc đèn học có tác dụng:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giữ cho đèn đứng vững."
+            },
+            {
+              "key": "B",
+              "text": "Bật và tắt đèn."
+            },
+            {
+              "key": "C",
+              "text": "Điều chỉnh hướng chiếu sáng của đèn."
+            }
+          ],
+          "answer": "B",
+          "explain": "Công tắc đèn dùng để bật và tắt đèn (một số loại còn điều chỉnh độ sáng)."
+        },
+        {
+          "id": "e3_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nếu sử dụng sản phẩm công nghệ không đúng cách có thể xảy ra điều gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gây hại cho sản phẩm."
+            },
+            {
+              "key": "B",
+              "text": "Ảnh hưởng đến tính mạng con người."
+            },
+            {
+              "key": "C",
+              "text": "Gây hại cho sản phẩm và ảnh hưởng đến sức khoẻ, tính mạng của con người."
+            }
+          ],
+          "answer": "C",
+          "explain": "Dùng sai cách vừa làm hỏng sản phẩm, vừa gây nguy hiểm cho sức khỏe và tính mạng."
+        },
+        {
+          "id": "e3_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Sử dụng quạt điện cần báo cho người lớn khi:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quạt quay bình thường."
+            },
+            {
+              "key": "B",
+              "text": "Quạt phát ra tiếng kêu khác thường hay bị rung lắc."
+            },
+            {
+              "key": "C",
+              "text": "Quạt bật, tắt bình thường."
+            }
+          ],
+          "answer": "B",
+          "explain": "Khi quạt có tiếng kêu lạ, rung lắc hoặc có mùi khét, cần ngắt điện và báo ngay cho người lớn."
+        },
+        {
+          "id": "e3_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Máy thu thanh còn gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ti-vi."
+            },
+            {
+              "key": "B",
+              "text": "Karaoke."
+            },
+            {
+              "key": "C",
+              "text": "Ra-đi-ô."
+            }
+          ],
+          "answer": "C",
+          "explain": "Máy thu thanh còn được gọi là ra-đi-ô."
+        },
+        {
+          "id": "e3_q8",
+          "num": 8,
+          "type": "mcq",
+          "points": 1,
+          "text": "Ý nghĩa của nhãn cảnh báo dưới đây là gì?",
+          "mediaHtml": "<div class=\"my-3 flex justify-center\">\n              <div class=\"p-3 bg-slate-50 rounded-xl border border-slate-200 inline-flex items-center justify-center\">\n                <svg width=\"92\" height=\"84\" viewBox=\"0 0 100 90\" xmlns=\"http://www.w3.org/2000/svg\" aria-label=\"Biển cảnh báo có điện\">\n                  <polygon points=\"50,6 94,82 6,82\" fill=\"#facc15\" stroke=\"#1e293b\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n                  <polygon points=\"54,28 38,54 50,54 44,74 64,46 51,46\" fill=\"#0f172a\"/>\n                </svg>\n              </div>\n            </div>",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cảnh báo có điện."
+            },
+            {
+              "key": "B",
+              "text": "Cảnh báo vật sắc nhọn."
+            },
+            {
+              "key": "C",
+              "text": "Cảnh báo khí gas."
+            }
+          ],
+          "answer": "A",
+          "explain": "Tam giác vàng có tia sét là biểu tượng cảnh báo nguy hiểm về điện (cảnh báo có điện)."
+        },
+        {
+          "id": "e3_q9",
+          "num": 9,
+          "type": "fill",
+          "points": 1,
+          "section": "II. PHẦN TỰ LUẬN (2 điểm)",
+          "text": "Cho các từ: Máy thu thanh, Đài phát thanh. Em hãy điền từ thích hợp để hoàn thiện các câu dưới đây:",
+          "wordBank": [
+            "Máy thu thanh",
+            "Đài phát thanh"
+          ],
+          "parts": [
+            "a) ",
+            {
+              "blankIndex": 0,
+              "answer": "Đài phát thanh"
+            },
+            " là nơi sản xuất các chương trình phát thanh và phát tín hiệu truyền thanh qua ăng-ten.\n\nb) ",
+            {
+              "blankIndex": 1,
+              "answer": "Máy thu thanh"
+            },
+            " là thiết bị thu nhận các tín hiệu truyền thanh qua ăng-ten và phát ra loa."
+          ],
+          "explain": "a) Đài phát thanh; b) Máy thu thanh."
+        },
+        {
+          "id": "e3_q10",
+          "num": 10,
+          "type": "essay",
+          "points": 1,
+          "text": "Khi có tình huống không an toàn xảy ra, em cần làm gì?",
+          "subPrompt": "Gợi ý: Em cần báo cho ai hoặc gọi số điện thoại nào?",
+          "sampleAnswer": "Khi có tình huống không an toàn xảy ra, em cần bình tĩnh, tránh xa nơi nguy hiểm, báo ngay cho người lớn biết hoặc gọi điện đến các số điện thoại khẩn cấp (113, 114, 115).",
+          "scoreSteps": [
+            0,
+            0.5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4",
+      "subtitle": "Trắc nghiệm (7 điểm) & Tự luận (3 điểm) • Nguồn: DeThi.edu.vn",
+      "questions": [
+        {
+          "id": "e4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (7 điểm)",
+          "text": "Những sản phẩm công nghệ trong gia đình thường dùng để phục vụ các nhu cầu gì của con người?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhu cầu ăn, mặc, nghỉ ngơi, học tập và giải trí."
+            },
+            {
+              "key": "B",
+              "text": "Nhu cầu nghỉ ngơi, học tập và giải trí."
+            },
+            {
+              "key": "C",
+              "text": "Nhu cầu ăn, mặc."
+            },
+            {
+              "key": "D",
+              "text": "Nhu cầu đi chơi."
+            }
+          ],
+          "answer": "A",
+          "explain": "Sản phẩm công nghệ trong gia đình phục vụ các nhu cầu ăn, mặc, nghỉ ngơi, học tập và giải trí."
+        },
+        {
+          "id": "e4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi sử dụng đèn học, cần:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặt đèn ở vị trí phù hợp, bật đèn."
+            },
+            {
+              "key": "B",
+              "text": "Điều chỉnh độ cao, độ sáng và hướng chiếu sáng của đèn cho phù hợp."
+            },
+            {
+              "key": "C",
+              "text": "Tắt đèn khi không sử dụng."
+            },
+            {
+              "key": "D",
+              "text": "Tất cả các đáp án trên."
+            }
+          ],
+          "answer": "D",
+          "explain": "Cả A, B, C đều là các bước đúng khi sử dụng đèn học."
+        },
+        {
+          "id": "e4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi xem truyền hình, em sẽ ngồi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngồi gần sát ti-vi."
+            },
+            {
+              "key": "B",
+              "text": "Ngồi rất xa ti-vi."
+            },
+            {
+              "key": "C",
+              "text": "Ngồi xem vừa với khoảng cách theo khuyến cáo của nhà sản xuất."
+            },
+            {
+              "key": "D",
+              "text": "Ngồi lệch sang một bên màn hình."
+            }
+          ],
+          "answer": "C",
+          "explain": "Cần ngồi chính diện, vừa tầm mắt và đúng khoảng cách khuyến cáo của nhà sản xuất."
+        },
+        {
+          "id": "e4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Không nên sử dụng điện thoại trong trường hợp nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đủ ánh sáng."
+            },
+            {
+              "key": "B",
+              "text": "Ban ngày."
+            },
+            {
+              "key": "C",
+              "text": "Thiếu ánh sáng quá lâu."
+            },
+            {
+              "key": "D",
+              "text": "Trời mát."
+            }
+          ],
+          "answer": "C",
+          "explain": "Sử dụng điện thoại trong điều kiện thiếu ánh sáng quá lâu sẽ gây hại cho mắt."
+        },
+        {
+          "id": "e4_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Máy thu thanh còn gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ti-vi."
+            },
+            {
+              "key": "B",
+              "text": "Đài."
+            },
+            {
+              "key": "C",
+              "text": "Ra-đi-ô."
+            },
+            {
+              "key": "D",
+              "text": "B hoặc C."
+            }
+          ],
+          "answer": "D",
+          "explain": "Máy thu thanh còn gọi là đài hoặc ra-đi-ô."
+        },
+        {
+          "id": "e4_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quạt điện có tác dụng:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tạo ra gió."
+            },
+            {
+              "key": "B",
+              "text": "Tạo ra gió, giúp làm mát."
+            },
+            {
+              "key": "C",
+              "text": "Giúp làm mát."
+            },
+            {
+              "key": "D",
+              "text": "Để trang trí."
+            }
+          ],
+          "answer": "B",
+          "explain": "Quạt điện tạo ra gió giúp làm mát cho con người."
+        },
+        {
+          "id": "e4_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nếu sử dụng sản phẩm công nghệ không đúng cách có thể xảy ra điều gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gây nguy hiểm cho con người."
+            },
+            {
+              "key": "B",
+              "text": "Gây hại cho sản phẩm và ảnh hưởng đến sức khoẻ, tính mạng của con người."
+            },
+            {
+              "key": "C",
+              "text": "Gây tử vong."
+            },
+            {
+              "key": "D",
+              "text": "Gây mệt mỏi."
+            }
+          ],
+          "answer": "B",
+          "explain": "Sử dụng sai cách gây hại cho cả sản phẩm và sức khỏe, tính mạng con người."
+        },
+        {
+          "id": "e4_q8",
+          "num": 8,
+          "type": "order",
+          "points": 1,
+          "section": "II. PHẦN TỰ LUẬN (3 điểm)",
+          "text": "Đánh số thứ tự 1, 2, 3, 4 cho các bước sử dụng ti-vi đúng cách:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Điều chỉnh âm lượng.",
+              "answer": "2"
+            },
+            {
+              "id": "b",
+              "text": "Bật ti-vi.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Tắt ti-vi khi không sử dụng.",
+              "answer": "4"
+            },
+            {
+              "id": "d",
+              "text": "Điều chỉnh kênh.",
+              "answer": "3"
+            }
+          ],
+          "explain": "Trình tự đúng: 1. Bật ti-vi → 2. Điều chỉnh âm lượng → 3. Điều chỉnh kênh → 4. Tắt ti-vi khi không sử dụng."
+        },
+        {
+          "id": "e4_q9",
+          "num": 9,
+          "type": "match",
+          "points": 1,
+          "text": "Nối các tình huống mất an toàn với cách xử lí phù hợp nhất:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Bỏng"
+            },
+            {
+              "id": "2",
+              "label": "2. Cháy / khói"
+            },
+            {
+              "id": "3",
+              "label": "3. Điện giật"
+            },
+            {
+              "id": "4",
+              "label": "4. Cắt / đâm chảy máu"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Rửa vết bỏng bằng nước nguội sạch."
+            },
+            {
+              "id": "b",
+              "label": "b. Lấy khăn che miệng mũi, cúi khom người thoát ra ngoài và gọi 114."
+            },
+            {
+              "id": "c",
+              "label": "c. Ngắt các nguồn điện và gọi người lớn / cấp cứu 115."
+            },
+            {
+              "id": "d",
+              "label": "d. Lấy bông, băng, gạc để băng bó vết chảy máu."
+            }
+          ],
+          "answer": {
+            "1": "a",
+            "2": "b",
+            "3": "c",
+            "4": "d"
+          },
+          "explain": "Đáp án: 1-a (Bỏng → rửa nước nguội sạch), 2-b (Cháy/khói → che mũi thoát hiểm & gọi 114), 3-c (Điện giật → ngắt nguồn điện & gọi 115), 4-d (Cắt/đâm → băng bó vết chảy máu)."
+        },
+        {
+          "id": "e4_q10",
+          "num": 10,
+          "type": "essay",
+          "points": 1,
+          "text": "Khi có tình huống không an toàn xảy ra, em cần làm gì?",
+          "subPrompt": "Gợi ý: Em cần báo cho ai hoặc gọi số điện thoại nào?",
+          "sampleAnswer": "Khi có tình huống không an toàn xảy ra, em cần báo cho người lớn biết hoặc gọi điện đến các số điện thoại khẩn cấp (113, 114, 115).",
+          "scoreSteps": [
+            0,
+            0.5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5",
+      "subtitle": "10 Câu Trắc Nghiệm Tổng Hợp (Chấm 100% Tự Động) • Nguồn: VietJack",
+      "questions": [
+        {
+          "id": "e5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "TRẮC NGHIỆM TỔNG HỢP (10 điểm)",
+          "text": "Đâu là đối tượng tự nhiên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cây xanh."
+            },
+            {
+              "key": "B",
+              "text": "Đèn học."
+            },
+            {
+              "key": "C",
+              "text": "Quạt trần."
+            },
+            {
+              "key": "D",
+              "text": "Ti-vi."
+            }
+          ],
+          "answer": "A",
+          "explain": "Cây xanh là đối tượng tự nhiên; đèn học, quạt trần, ti-vi là sản phẩm công nghệ do con người tạo ra."
+        },
+        {
+          "id": "e5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đâu là sản phẩm công nghệ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tảng đá."
+            },
+            {
+              "key": "B",
+              "text": "Mặt trời."
+            },
+            {
+              "key": "C",
+              "text": "Nước."
+            },
+            {
+              "key": "D",
+              "text": "Xe máy."
+            }
+          ],
+          "answer": "D",
+          "explain": "Xe máy do con người chế tạo nên là sản phẩm công nghệ."
+        },
+        {
+          "id": "e5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bộ phận nào của đèn học thực hiện nhiệm vụ bật và tắt đèn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chụp đèn."
+            },
+            {
+              "key": "B",
+              "text": "Công tắc."
+            },
+            {
+              "key": "C",
+              "text": "Dây nguồn."
+            },
+            {
+              "key": "D",
+              "text": "Bóng đèn."
+            }
+          ],
+          "answer": "B",
+          "explain": "Công tắc dùng để bật và tắt đèn."
+        },
+        {
+          "id": "e5_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bộ phận nào của đèn học thực hiện nhiệm vụ phát ra ánh sáng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chụp đèn."
+            },
+            {
+              "key": "B",
+              "text": "Công tắc."
+            },
+            {
+              "key": "C",
+              "text": "Dây nguồn."
+            },
+            {
+              "key": "D",
+              "text": "Bóng đèn."
+            }
+          ],
+          "answer": "D",
+          "explain": "Bóng đèn là bộ phận phát ra ánh sáng."
+        },
+        {
+          "id": "e5_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Để tiết kiệm điện và bảo vệ đèn, em nên thực hiện việc \"Tắt đèn\" vào lúc nào là hợp lí nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khi đang đọc sách vào buổi tối."
+            },
+            {
+              "key": "B",
+              "text": "Khi đang viết bài."
+            },
+            {
+              "key": "C",
+              "text": "Khi bắt đầu học bài."
+            },
+            {
+              "key": "D",
+              "text": "Khi không sử dụng."
+            }
+          ],
+          "answer": "D",
+          "explain": "Tắt đèn khi không sử dụng giúp tiết kiệm điện và tăng tuổi thọ bóng đèn."
+        },
+        {
+          "id": "e5_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi sử dụng quạt điện, việc \"Điều chỉnh hướng gió\" nên thực hiện vào lúc nào là hợp lí nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trước khi bật quạt."
+            },
+            {
+              "key": "B",
+              "text": "Sau khi tắt quạt."
+            },
+            {
+              "key": "C",
+              "text": "Sau khi đã bật quạt."
+            },
+            {
+              "key": "D",
+              "text": "Trước khi bật quạt hoặc sau khi tắt quạt."
+            }
+          ],
+          "answer": "C",
+          "explain": "Theo quy trình sử dụng quạt điện: Đặt quạt → Bật quạt → Điều chỉnh tốc độ và hướng gió → Tắt quạt."
+        },
+        {
+          "id": "e5_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Có mấy bước sử dụng máy thu thanh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1."
+            },
+            {
+              "key": "B",
+              "text": "2."
+            },
+            {
+              "key": "C",
+              "text": "3."
+            },
+            {
+              "key": "D",
+              "text": "4."
+            }
+          ],
+          "answer": "D",
+          "explain": "Sử dụng máy thu thanh gồm 4 bước: (1) Bật công tắc nguồn, (2) Điều chỉnh âm lượng, (3) Chọn kênh phát thanh, (4) Tắt nguồn khi không sử dụng."
+        },
+        {
+          "id": "e5_q8",
+          "num": 8,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bước 3 của quá trình sử dụng máy thu thanh là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bật công tắc nguồn."
+            },
+            {
+              "key": "B",
+              "text": "Điều chỉnh âm lượng."
+            },
+            {
+              "key": "C",
+              "text": "Chọn kênh phát thanh."
+            },
+            {
+              "key": "D",
+              "text": "Tắt nguồn khi không sử dụng."
+            }
+          ],
+          "answer": "C",
+          "explain": "Bước 3 là chọn kênh phát thanh phù hợp."
+        },
+        {
+          "id": "e5_q9",
+          "num": 9,
+          "type": "mcq",
+          "points": 1,
+          "text": "Theo em, chương trình phát thanh phù hợp với lứa tuổi học sinh tiểu học là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quốc hội với cử tri."
+            },
+            {
+              "key": "B",
+              "text": "Ca nhạc thiếu nhi."
+            },
+            {
+              "key": "C",
+              "text": "Thanh niên."
+            },
+            {
+              "key": "D",
+              "text": "Nhạc top – Báo giờ."
+            }
+          ],
+          "answer": "B",
+          "explain": "Ca nhạc thiếu nhi là chương trình phù hợp với lứa tuổi học sinh tiểu học."
+        },
+        {
+          "id": "e5_q10",
+          "num": 10,
+          "type": "mcq",
+          "points": 1,
+          "text": "Em có biết trụ sở của Đài Tiếng nói Việt Nam nằm ở thành phố nào của nước ta không?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hải Dương."
+            },
+            {
+              "key": "B",
+              "text": "Hưng Yên."
+            },
+            {
+              "key": "C",
+              "text": "Hà Nội."
+            },
+            {
+              "key": "D",
+              "text": "Thành phố Hồ Chí Minh."
+            }
+          ],
+          "answer": "C",
+          "explain": "Trụ sở chính của Đài Tiếng nói Việt Nam (VOV) đặt tại Thủ đô Hà Nội."
+        }
+      ]
+    }
+  ]
+}

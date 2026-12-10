@@ -1,0 +1,217 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u11-bus-stop",
+  "order": 11,
+  "unitLabel": "Unit 11",
+  "emoji": "🚌",
+  "title": "At the Bus Stop",
+  "fullTitle": "Lớp 1 • Unit 11: At the Bus Stop",
+  "subtitle": "Trạm xe buýt",
+  "items": [
+    {
+      "id": "bus",
+      "en": "Bus",
+      "audio": "bus",
+      "ipa": "/bʌs/",
+      "vi": "Xe buýt",
+      "emoji": "🚌",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Get on the bus!",
+      "sentVi": "Lên xe buýt nào!"
+    },
+    {
+      "id": "truck",
+      "en": "Truck",
+      "audio": "truck",
+      "ipa": "/trʌk/",
+      "vi": "Xe tải",
+      "emoji": "🚚",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A big red truck.",
+      "sentVi": "Một chiếc xe tải đỏ to."
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "audio": "sun",
+      "ipa": "/sʌn/",
+      "vi": "Mặt trời",
+      "emoji": "☀️",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "The sun is bright.",
+      "sentVi": "Mặt trời thật sáng."
+    },
+    {
+      "id": "running",
+      "en": "Running",
+      "audio": "running",
+      "ipa": "/ˈrʌnɪŋ/",
+      "vi": "Đang chạy",
+      "emoji": "🏃",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "She's running!",
+      "sentVi": "Bạn ấy đang chạy kìa!"
+    },
+    {
+      "id": "car",
+      "en": "Car",
+      "audio": "car",
+      "ipa": "/kɑːr/",
+      "vi": "Xe ô tô",
+      "emoji": "🚗",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A blue car.",
+      "sentVi": "Chiếc ô tô xanh."
+    },
+    {
+      "id": "taxi",
+      "en": "Taxi",
+      "audio": "taxi",
+      "ipa": "/ˈtæksi/",
+      "vi": "Xe taxi",
+      "emoji": "🚕",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Call a taxi.",
+      "sentVi": "Gọi một chiếc taxi."
+    },
+    {
+      "id": "bike",
+      "en": "Bicycle",
+      "audio": "bicycle",
+      "ipa": "/ˈbaɪsɪkl/",
+      "vi": "Xe đạp",
+      "emoji": "🚲",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Ride a bicycle.",
+      "sentVi": "Đi xe đạp."
+    },
+    {
+      "id": "train",
+      "en": "Train",
+      "audio": "train",
+      "ipa": "/treɪn/",
+      "vi": "Tàu hỏa",
+      "emoji": "🚂",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "The train is fast.",
+      "sentVi": "Tàu hỏa chạy nhanh."
+    },
+    {
+      "id": "umbrella",
+      "en": "Umbrella",
+      "audio": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "vi": "Cái ô / Dù",
+      "emoji": "☂️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Hold your umbrella.",
+      "sentVi": "Cầm ô che nắng mưa nhé."
+    },
+    {
+      "id": "road",
+      "en": "Road",
+      "audio": "road",
+      "ipa": "/roʊd/",
+      "vi": "Con đường",
+      "emoji": "🛣️",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Look left and right on the road.",
+      "sentVi": "Nhìn trái phải khi qua đường."
+    },
+    {
+      "id": "light",
+      "en": "Traffic Light",
+      "audio": "traffic",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "vi": "Đèn giao thông",
+      "emoji": "🚦",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Red means stop!",
+      "sentVi": "Đèn đỏ là dừng lại!"
+    },
+    {
+      "id": "helmet",
+      "en": "Helmet",
+      "audio": "helmet",
+      "ipa": "/ˈhelmɪt/",
+      "vi": "Mũ bảo hiểm",
+      "emoji": "⛑️",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Wear a helmet.",
+      "sentVi": "Đội mũ bảo hiểm nhé."
+    }
+  ],
+  "song": {
+    "title": "The Wheels On The Bus",
+    "videos": [
+      {
+        "id": "yWirdnSDsV4",
+        "label": "🚌 Wheels On The Bus (Noodle)"
+      },
+      {
+        "id": "GzrjwOQpAl0",
+        "label": "🎶 Wheels On The Bus (Classic)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "The wheels on the "
+          },
+          {
+            "text": "bus",
+            "part": "bus"
+          },
+          {
+            "text": " go round and round, all through the town!"
+          }
+        ],
+        "vi": "Bánh xe buýt quay tròn, quay tròn khắp phố phường!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "truck",
+            "part": "truck"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "sun",
+            "part": "sun"
+          },
+          {
+            "text": ", and the boy "
+          },
+          {
+            "text": "running",
+            "part": "running"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn chiếc xe tải, mặt trời và bạn nhỏ đang chạy kìa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Phương Tiện Giao Thông"
+}

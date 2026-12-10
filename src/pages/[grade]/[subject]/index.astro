@@ -1,0 +1,186 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../../layouts/AppLayout.astro';
+import { getGrade, getSubject } from '../../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const [lessons, reinforcements, workbooks, examSets] = await Promise.all([
+    getCollection('lessons'),
+    getCollection('reinforcements'),
+    getCollection('workbooks'),
+    getCollection('exams'),
+  ]);
+
+  const pairs = new Map<string, { grade: string; subject: string }>();
+  for (const item of [...lessons, ...reinforcements, ...workbooks, ...examSets]) {
+    const key = `${item.data.grade}/${item.data.subject}`;
+    if (!pairs.has(key)) pairs.set(key, { grade: item.data.grade, subject: item.data.subject });
+  }
+
+  return [...pairs.values()].map(({ grade, subject }) => ({
+    params: { grade, subject },
+  }));
+}
+
+const { grade, subject } = Astro.params;
+const gradeInfo = getGrade(grade!)!;
+const subjectInfo = getSubject(subject!);
+
+const [lessons, reinforcements, workbooks, examSets] = await Promise.all([
+  getCollection('lessons', (x) => x.data.grade === grade && x.data.subject === subject),
+  getCollection('reinforcements', (x) => x.data.grade === grade && x.data.subject === subject),
+  getCollection('workbooks', (x) => x.data.grade === grade && x.data.subject === subject),
+  getCollection('exams', (x) => x.data.grade === grade && x.data.subject === subject),
+]);
+
+const sortedLessons = lessons.sort((a, b) => a.data.order - b.data.order);
+const sortedReinforcements = reinforcements.sort((a, b) => a.data.order - b.data.order);
+const workbook = workbooks[0];
+const sortedExamSets = examSets.sort((a, b) => a.data.order - b.data.order);
+---
+
+<AppLayout
+  title={`${subjectInfo.name} ${gradeInfo.label}`}
+  breadcrumbs={[
+    { label: gradeInfo.label, href: `/${grade}/` },
+    { label: subjectInfo.name },
+  ]}
+>
+  <!-- Subject Header -->
+  <section class="bg-white/95 border border-sky-100 rounded-3xl shadow-sm p-5 sm:p-6 mb-6 flex items-center gap-4">
+    <div class="w-14 h-14 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-3xl shrink-0">
+      {subjectInfo.emoji}
+    </div>
+    <div>
+      <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-md bg-sky-50 text-sky-700 border border-sky-200 mb-1">
+        {gradeInfo.label} · {subjectInfo.badge}
+      </span>
+      <h1 class="font-display text-2xl sm:text-3xl font-black text-slate-900">
+        {subjectInfo.name} {gradeInfo.label}
+      </h1>
+      <p class="text-xs sm:text-sm text-slate-500 mt-0.5">{subjectInfo.shortDesc}</p>
+    </div>
+  </section>
+
+  <!-- 1. Exam Sets (Ôn tập / Luyện thi) -->
+  {sortedExamSets.length > 0 && (
+    <section class="mb-8" aria-labelledby="sec-exams">
+      <h2 id="sec-exams" class="font-display text-xl font-black text-slate-900 mb-3">
+        📝 Bộ đề ôn tập &amp; kiểm tra
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {sortedExamSets.map((ex) => (
+          <a
+            href={`/${grade}/${subject}/on-tap/${ex.data.termSlug}/`}
+            class="group bg-white/95 border-2 border-emerald-100 hover:border-emerald-400 rounded-3xl p-5 shadow-2xs hover:shadow-md transition flex items-start gap-4"
+          >
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+              {ex.data.emoji}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">
+                  {ex.data.termLabel}
+                </span>
+                <span class="text-xs font-bold text-slate-500">{ex.data.exams.length} đề luyện thi</span>
+              </div>
+              <h3 class="font-display text-lg font-black text-slate-900 group-hover:text-emerald-700 mt-1">
+                {ex.data.title}
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">{ex.data.description}</p>
+            </div>
+            <span class="self-center text-emerald-600 font-black text-sm shrink-0">Làm bài →</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- 2. Interactive Workbook + Quick Jump to Reinforcements -->
+  {workbook && (
+    <section class="mb-8" aria-labelledby="sec-wb">
+      <h2 id="sec-wb" class="font-display text-xl font-black text-slate-900 mb-3">
+        📘 Sách bài tập tương tác
+      </h2>
+      <a
+        href={`/${grade}/${subject}/bai-tap/`}
+        class="group bg-gradient-to-r from-amber-50 via-white to-rose-50 border-2 border-amber-200 hover:border-amber-400 rounded-3xl p-5 shadow-2xs hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+      >
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-rose-500 text-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+            📘
+          </div>
+          <div>
+            <h3 class="font-display text-lg sm:text-xl font-black text-slate-900 group-hover:text-rose-600">
+              {workbook.data.title}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600">{workbook.data.subtitle}</p>
+          </div>
+        </div>
+        <span class="px-4 py-2 rounded-xl bg-amber-500 text-white font-extrabold text-xs sm:text-sm self-start sm:self-auto shrink-0">
+          Mở sách bài tập →
+        </span>
+      </a>
+    </section>
+  )}
+
+  <!-- 3. Vocab 4-in-1 Reinforcements -->
+  {sortedReinforcements.length > 0 && (
+    <section class="mb-8" aria-labelledby="sec-reinf">
+      <h2 id="sec-reinf" class="font-display text-xl font-black text-slate-900 mb-3">
+        🚀 Tăng cường từ vựng 4-trong-1 ({sortedReinforcements.length} chuyên đề)
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        {sortedReinforcements.map((r) => (
+          <a
+            href={`/${grade}/${subject}/tang-cuong/${r.data.itemSlug}/`}
+            class="group bg-white/95 border border-violet-200/80 hover:border-violet-400 rounded-2xl p-4 shadow-2xs hover:shadow-sm transition flex items-start gap-3"
+          >
+            <span class="w-10 h-10 rounded-xl bg-violet-50 border border-violet-100 flex items-center justify-center text-xl shrink-0">
+              {r.data.emoji}
+            </span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-violet-700">{r.data.unitLabel}</div>
+              <div class="font-display text-sm font-black text-slate-900 group-hover:text-violet-700 leading-snug">
+                {r.data.title}
+              </div>
+              <div class="text-[11px] text-slate-500 mt-0.5">{r.data.subtitle}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- 4. Unit Lessons -->
+  {sortedLessons.length > 0 && (
+    <section aria-labelledby="sec-lessons">
+      <h2 id="sec-lessons" class="font-display text-xl font-black text-slate-900 mb-3">
+        📚 Bài học tương tác ({sortedLessons.length} bài)
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {sortedLessons.map((lesson) => (
+          <a
+            href={`/${grade}/${subject}/bai-hoc/${lesson.data.lessonSlug}/`}
+            class="group bg-white/95 border border-slate-200 hover:border-sky-400 rounded-2xl p-4 shadow-2xs hover:shadow-sm transition flex items-start gap-3"
+          >
+            <span class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+              {lesson.data.emoji}
+            </span>
+            <div class="min-w-0">
+              {lesson.data.unitLabel && (
+                <div class="text-[11px] font-extrabold text-sky-700">{lesson.data.unitLabel}</div>
+              )}
+              <div class="font-display text-base font-black text-slate-900 group-hover:text-sky-600 leading-snug">
+                {lesson.data.title}
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">
+                {lesson.data.subtitle} · {lesson.data.items.length} từ
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</AppLayout>

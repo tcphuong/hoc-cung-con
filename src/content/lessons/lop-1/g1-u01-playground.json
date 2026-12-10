@@ -1,0 +1,224 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u01-playground",
+  "order": 1,
+  "unitLabel": "Unit 1",
+  "emoji": "🛝",
+  "title": "In the School Playground",
+  "fullTitle": "Lớp 1 • Unit 1: In the School Playground",
+  "subtitle": "Sân chơi trường học",
+  "items": [
+    {
+      "id": "ball",
+      "en": "Ball",
+      "audio": "ball",
+      "ipa": "/bɔːl/",
+      "vi": "Quả bóng",
+      "emoji": "⚽",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I play with a ball.",
+      "sentVi": "Con chơi với quả bóng."
+    },
+    {
+      "id": "bike",
+      "en": "Bike",
+      "audio": "bike",
+      "ipa": "/baɪk/",
+      "vi": "Xe đạp",
+      "emoji": "🚲",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I ride my bike.",
+      "sentVi": "Con đạp xe đạp."
+    },
+    {
+      "id": "book",
+      "en": "Book",
+      "audio": "book",
+      "ipa": "/bʊk/",
+      "vi": "Quyển sách",
+      "emoji": "📖",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "This is my book.",
+      "sentVi": "Đây là quyển sách của con."
+    },
+    {
+      "id": "slide",
+      "en": "Slide",
+      "audio": "slide",
+      "ipa": "/slaɪd/",
+      "vi": "Cầu trượt",
+      "emoji": "🛝",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Go down the slide!",
+      "sentVi": "Trượt cầu trượt nào!"
+    },
+    {
+      "id": "swing",
+      "en": "Swing",
+      "audio": "swing",
+      "ipa": "/swɪŋ/",
+      "vi": "Xích đu",
+      "emoji": "🪁",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Push me on the swing.",
+      "sentVi": "Đẩy xích đu cho con nhé."
+    },
+    {
+      "id": "seesaw",
+      "en": "Seesaw",
+      "audio": "seesaw",
+      "ipa": "/ˈsiːsɔː/",
+      "vi": "Bập bênh",
+      "emoji": "⚖️",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Up and down on the seesaw.",
+      "sentVi": "Lên xuống trên bập bênh."
+    },
+    {
+      "id": "sandbox",
+      "en": "Sandbox",
+      "audio": "sandbox",
+      "ipa": "/ˈsændbɑːks/",
+      "vi": "Hố cát",
+      "emoji": "🏖️",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Play in the sandbox.",
+      "sentVi": "Chơi trong hố cát."
+    },
+    {
+      "id": "bench",
+      "en": "Bench",
+      "audio": "bench",
+      "ipa": "/bentʃ/",
+      "vi": "Ghế dài",
+      "emoji": "🪑",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Sit on the bench.",
+      "sentVi": "Ngồi lên ghế dài nhé."
+    },
+    {
+      "id": "rope",
+      "en": "Jump Rope",
+      "audio": "rope",
+      "ipa": "/dʒʌmp roʊp/",
+      "vi": "Dây nhảy",
+      "emoji": "➰",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I have a jump rope.",
+      "sentVi": "Con có dây nhảy."
+    },
+    {
+      "id": "bell",
+      "en": "Bell",
+      "audio": "bell",
+      "ipa": "/bel/",
+      "vi": "Chuông trường",
+      "emoji": "🔔",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Ring the bell!",
+      "sentVi": "Rung chuông nào!"
+    },
+    {
+      "id": "tree",
+      "en": "Tree",
+      "audio": "tree",
+      "ipa": "/triː/",
+      "vi": "Cây xanh",
+      "emoji": "🌳",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A big green tree.",
+      "sentVi": "Một cái cây xanh lớn."
+    },
+    {
+      "id": "boy",
+      "en": "Boy",
+      "audio": "boy",
+      "ipa": "/bɔɪ/",
+      "vi": "Bé trai",
+      "emoji": "👦",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The boy is happy.",
+      "sentVi": "Cậu bé rất vui."
+    }
+  ],
+  "song": {
+    "title": "Yes Yes Playground Song & Fun on the Playground",
+    "videos": [
+      {
+        "id": "KTOwPz-zMWY",
+        "label": "🛝 Yes Yes Playground"
+      },
+      {
+        "id": "r8WEo1ORY0c",
+        "label": "🎡 Fun on the Playground"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Let's play on the "
+          },
+          {
+            "text": "slide",
+            "part": "slide"
+          },
+          {
+            "text": " and the "
+          },
+          {
+            "text": "swing",
+            "part": "swing"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Cùng chơi cầu trượt và xích đu nào!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "ball",
+            "part": "ball"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "bike",
+            "part": "bike"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "book",
+            "part": "book"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có quả bóng, xe đạp và quyển sách!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Vật Ở Sân Chơi"
+}

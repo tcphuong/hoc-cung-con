@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../../../layouts/AppLayout.astro';
+import LessonPlayer from '../../../../components/LessonPlayer';
+import { getGrade, getSubject } from '../../../../lib/curriculum';
+
+const sceneModules = import.meta.glob<string>('/src/assets/scenes/*.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
+export async function getStaticPaths() {
+  const lessons = await getCollection('lessons');
+  return lessons.map((entry) => ({
+    params: {
+      grade: entry.data.grade,
+      subject: entry.data.subject,
+      slug: entry.data.lessonSlug,
+    },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const lesson = entry.data;
+const gradeInfo = getGrade(lesson.grade)!;
+const subjectInfo = getSubject(lesson.subject);
+
+const siblings = (
+  await getCollection('lessons', (x) => x.data.grade === lesson.grade && x.data.subject === lesson.subject)
+).sort((a, b) => a.data.order - b.data.order);
+
+const idx = siblings.findIndex((s) => s.data.lessonSlug === lesson.lessonSlug);
+const prev = idx > 0 ? siblings[idx - 1].data : null;
+const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1].data : null;
+
+const customSvg = lesson.scene
+  ? sceneModules[`/src/assets/scenes/${lesson.scene}.svg`]
+  : undefined;
+---
+
+<AppLayout
+  title={`${lesson.unitLabel ? `${lesson.unitLabel}: ` : ''}${lesson.title}`}
+  description={`${subjectInfo.name} ${gradeInfo.label} · ${lesson.title} (${lesson.subtitle})`}
+  breadcrumbs={[
+    { label: gradeInfo.label, href: `/${lesson.grade}/` },
+    { label: subjectInfo.name, href: `/${lesson.grade}/${lesson.subject}/` },
+    { label: lesson.unitLabel || lesson.title },
+  ]}
+>
+  <LessonPlayer client:load lesson={lesson as any} customSvg={customSvg} />
+
+  {(prev || next) && (
+    <nav class="mt-6 flex flex-wrap items-center justify-between gap-3" aria-label="Chuyển bài học">
+      {prev ? (
+        <a
+          href={`/${lesson.grade}/${lesson.subject}/bai-hoc/${prev.lessonSlug}/`}
+          class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 hover:border-sky-400 text-xs sm:text-sm font-bold text-slate-700 shadow-2xs transition"
+        >
+          ← {prev.unitLabel || ''} {prev.title}
+        </a>
+      ) : (
+        <span />
+      )}
+      {next && (
+        <a
+          href={`/${lesson.grade}/${lesson.subject}/bai-hoc/${next.lessonSlug}/`}
+          class="px-4 py-2.5 rounded-2xl bg-sky-600 hover:bg-sky-700 text-xs sm:text-sm font-bold text-white shadow-sm transition"
+        >
+          {next.unitLabel || ''} {next.title} →
+        </a>
+      )}
+    </nav>
+  )}
+</AppLayout>

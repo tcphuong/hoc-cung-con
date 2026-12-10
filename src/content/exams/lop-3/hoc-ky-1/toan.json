@@ -1,0 +1,1169 @@
+{
+  "grade": "lop-3",
+  "subject": "toan",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Toán Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Tập 1 · KNTT",
+  "description": "Bảng nhân chia, biểu thức số, đo lường (mm, g, ml, °C), hình học",
+  "emoji": "🧮",
+  "theme": "indigo",
+  "order": 1,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Ôn tập tổng hợp Bảng nhân chia & Biểu thức",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Sát chương trình Toán 3 Tập 1 KNTT",
+      "questions": [
+        {
+          "id": "t1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Số gồm 6 trăm, 4 chục và 9 đơn vị viết là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "694"
+            },
+            {
+              "key": "B",
+              "text": "649"
+            },
+            {
+              "key": "C",
+              "text": "469"
+            },
+            {
+              "key": "D",
+              "text": "964"
+            }
+          ],
+          "answer": "B",
+          "explain": "6 trăm = 600, 4 chục = 40, 9 đơn vị = 9 → viết là 649."
+        },
+        {
+          "id": "t1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Kết quả của phép tính 7 × 8 + 14 là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "56"
+            },
+            {
+              "key": "B",
+              "text": "60"
+            },
+            {
+              "key": "C",
+              "text": "70"
+            },
+            {
+              "key": "D",
+              "text": "154"
+            }
+          ],
+          "answer": "C",
+          "explain": "Thực hiện nhân trước, cộng sau: 7 × 8 = 56; 56 + 14 = 70."
+        },
+        {
+          "id": "t1_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Một hình tròn có bán kính dài 6 cm. Đường kính của hình tròn đó dài bao nhiêu xăng-ti-mét?",
+          "options": [
+            {
+              "key": "A",
+              "text": "3 cm"
+            },
+            {
+              "key": "B",
+              "text": "6 cm"
+            },
+            {
+              "key": "C",
+              "text": "12 cm"
+            },
+            {
+              "key": "D",
+              "text": "18 cm"
+            }
+          ],
+          "answer": "C",
+          "explain": "Đường kính gấp 2 lần bán kính: 6 × 2 = 12 (cm)."
+        },
+        {
+          "id": "t1_q4",
+          "num": 4,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn số thích hợp điền vào chỗ trống:",
+          "wordBank": [
+            "9",
+            "32",
+            "50",
+            "8",
+            "100"
+          ],
+          "parts": [
+            "a) 63 : 7 = ",
+            {
+              "blankIndex": 0,
+              "answer": "9"
+            },
+            "\nb) 4 × 8 = ",
+            {
+              "blankIndex": 1,
+              "answer": "32"
+            },
+            "\nc) 1/2 của 100 g là ",
+            {
+              "blankIndex": 2,
+              "answer": "50"
+            },
+            " g",
+            "\nd) 72 : 9 = ",
+            {
+              "blankIndex": 3,
+              "answer": "8"
+            }
+          ],
+          "explain": "63 : 7 = 9; 4 × 8 = 32; 100 : 2 = 50 g; 72 : 9 = 8."
+        },
+        {
+          "id": "t1_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) cho mỗi nhận xét sau:",
+          "items": [
+            {
+              "id": "a",
+              "text": "1 cm = 10 mm.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Khối lập phương có 6 mặt đều là hình chữ nhật không bằng nhau.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Trong phép chia có dư, số dư luôn bé hơn số chia.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Giá trị của biểu thức 40 : (2 + 6) là 26.",
+              "answer": "S"
+            }
+          ],
+          "explain": "a) Đúng. b) Sai (6 mặt khối lập phương là các hình vuông bằng nhau). c) Đúng. d) Sai: 40 : 8 = 5."
+        },
+        {
+          "id": "t1_q6",
+          "num": 6,
+          "type": "match",
+          "points": 1,
+          "text": "Nối mỗi phép tính với kết quả đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. 125 × 4"
+            },
+            {
+              "id": "2",
+              "label": "2. 486 : 6"
+            },
+            {
+              "id": "3",
+              "label": "3. 5 × (18 - 9)"
+            },
+            {
+              "id": "4",
+              "label": "4. 36 : 4 + 21"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. 81"
+            },
+            {
+              "id": "b",
+              "label": "b. 500"
+            },
+            {
+              "id": "c",
+              "label": "c. 30"
+            },
+            {
+              "id": "d",
+              "label": "d. 45"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "a",
+            "3": "d",
+            "4": "c"
+          },
+          "explain": "125 × 4 = 500; 486 : 6 = 81; 5 × 9 = 45; 9 + 21 = 30."
+        },
+        {
+          "id": "t1_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Tìm thành phần chưa biết trong các phép tính sau:",
+          "subPrompt": "a) ? × 6 = 54\nb) ? : 5 = 128\nc) 456 - ? = 189",
+          "sampleAnswer": "a) ? = 54 : 6 = 9\nb) ? = 128 × 5 = 640\nc) ? = 456 - 189 = 267",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "t1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Giải bài toán có lời văn (2 bước tính):",
+          "subPrompt": "Thùng thứ nhất đựng 24 lít mật ong. Thùng thứ hai đựng số lít mật ong gấp 3 lần thùng thứ nhất. Hỏi cả hai thùng đựng bao nhiêu lít mật ong?",
+          "sampleAnswer": "Bài giải:\nThùng thứ hai đựng số lít mật ong là:\n24 × 3 = 72 (lít)\nCả hai thùng đựng số lít mật ong là:\n24 + 72 = 96 (lít)\nĐáp số: 96 lít mật ong.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Phép nhân chia có dư & Đơn vị đo lường",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Chủ đề 4 & 5 KNTT",
+      "questions": [
+        {
+          "id": "t2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Phép chia 47 : 5 có thương và số dư là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thương là 9, dư 2"
+            },
+            {
+              "key": "B",
+              "text": "Thương là 8, dư 7"
+            },
+            {
+              "key": "C",
+              "text": "Thương là 9, dư 1"
+            },
+            {
+              "key": "D",
+              "text": "Thương là 7, dư 12"
+            }
+          ],
+          "answer": "A",
+          "explain": "5 × 9 = 45; 47 - 45 = 2 (2 < 5). Vậy 47 : 5 = 9 (dư 2)."
+        },
+        {
+          "id": "t2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Giảm 56 đi 8 lần ta được:",
+          "options": [
+            {
+              "key": "A",
+              "text": "48"
+            },
+            {
+              "key": "B",
+              "text": "7"
+            },
+            {
+              "key": "C",
+              "text": "64"
+            },
+            {
+              "key": "D",
+              "text": "8"
+            }
+          ],
+          "answer": "B",
+          "explain": "Giảm một số đi 8 lần tức là chia cho 8: 56 : 8 = 7."
+        },
+        {
+          "id": "t2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nhiệt độ cơ thể người khỏe mạnh bình thường vào khoảng bao nhiêu độ C?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0 °C"
+            },
+            {
+              "key": "B",
+              "text": "20 °C"
+            },
+            {
+              "key": "C",
+              "text": "37 °C"
+            },
+            {
+              "key": "D",
+              "text": "100 °C"
+            }
+          ],
+          "answer": "C",
+          "explain": "Nhiệt độ bình thường của cơ thể người là khoảng 37 °C (nước đóng băng ở 0 °C, sôi ở 100 °C)."
+        },
+        {
+          "id": "t2_q4",
+          "num": 4,
+          "type": "fill",
+          "points": 1,
+          "text": "Đổi đơn vị đo và chọn số thích hợp:",
+          "wordBank": [
+            "30",
+            "1000",
+            "250",
+            "5",
+            "500"
+          ],
+          "parts": [
+            "a) 3 cm = ",
+            {
+              "blankIndex": 0,
+              "answer": "30"
+            },
+            " mm",
+            "\nb) 1 kg = ",
+            {
+              "blankIndex": 1,
+              "answer": "1000"
+            },
+            " g",
+            "\nc) 1/4 của 1000 ml là ",
+            {
+              "blankIndex": 2,
+              "answer": "250"
+            },
+            " ml",
+            "\nd) 50 mm = ",
+            {
+              "blankIndex": 3,
+              "answer": "5"
+            },
+            " cm"
+          ],
+          "explain": "1 cm = 10 mm; 1 kg = 1000 g; 1000 : 4 = 250 ml; 50 mm = 5 cm."
+        },
+        {
+          "id": "t2_q5",
+          "num": 5,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn tất cả các biểu thức có giá trị bằng 24:",
+          "items": [
+            {
+              "id": "1",
+              "text": "3 × 8",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "40 - 4 × 4",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "(12 + 12) : 2",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "48 : 2",
+              "correct": true
+            }
+          ],
+          "explain": "3 × 8 = 24; 40 - 16 = 24; 48 : 2 = 24. Còn (12 + 12) : 2 = 12."
+        },
+        {
+          "id": "t2_q6",
+          "num": 6,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp giá trị các phép tính sau theo thứ tự từ BÉ đến LỚN (1 là bé nhất, 4 là lớn nhất):",
+          "items": [
+            {
+              "id": "a",
+              "text": "180 : 3",
+              "answer": "2"
+            },
+            {
+              "id": "b",
+              "text": "25 × 4",
+              "answer": "4"
+            },
+            {
+              "id": "c",
+              "text": "9 × 5",
+              "answer": "1"
+            },
+            {
+              "id": "d",
+              "text": "35 + 45",
+              "answer": "3"
+            }
+          ],
+          "explain": "9 × 5 = 45 (1) < 180 : 3 = 60 (2) < 35 + 45 = 80 (3) < 25 × 4 = 100 (4)."
+        },
+        {
+          "id": "t2_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Đặt tính rồi tính:",
+          "subPrompt": "a) 218 × 4\nb) 163 × 5\nc) 847 : 7\nd) 648 : 4",
+          "sampleAnswer": "a) 218 × 4 = 872\nb) 163 × 5 = 815\nc) 847 : 7 = 121\nd) 648 : 4 = 162",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "t2_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Giải bài toán chia có dư:",
+          "subPrompt": "Có 38 bông hoa cắm đều vào các lọ, mỗi lọ 6 bông hoa. Hỏi cắm được nhiều nhất bao nhiêu lọ hoa và còn thừa mấy bông hoa?",
+          "sampleAnswer": "Bài giải:\nTa có: 38 : 6 = 6 (dư 2)\nVậy cắm được nhiều nhất 6 lọ hoa và còn thừa 2 bông hoa.\nĐáp số: 6 lọ hoa, thừa 2 bông hoa.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Hình phẳng, Hình khối & Trung điểm",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Chủ đề 3 KNTT",
+      "questions": [
+        {
+          "id": "t3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Cho đoạn thẳng AB dài 18 cm. M là trung điểm của đoạn thẳng AB. Độ dài đoạn thẳng AM là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "36 cm"
+            },
+            {
+              "key": "B",
+              "text": "9 cm"
+            },
+            {
+              "key": "C",
+              "text": "6 cm"
+            },
+            {
+              "key": "D",
+              "text": "10 cm"
+            }
+          ],
+          "answer": "B",
+          "explain": "Trung điểm chia đoạn thẳng thành hai phần bằng nhau: AM = 18 : 2 = 9 (cm)."
+        },
+        {
+          "id": "t3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Hình hộp chữ nhật và khối lập phương đều có bao nhiêu đỉnh, cạnh và mặt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "6 đỉnh, 8 cạnh, 12 mặt"
+            },
+            {
+              "key": "B",
+              "text": "8 đỉnh, 12 cạnh, 6 mặt"
+            },
+            {
+              "key": "C",
+              "text": "8 đỉnh, 6 cạnh, 12 mặt"
+            },
+            {
+              "key": "D",
+              "text": "4 đỉnh, 8 cạnh, 6 mặt"
+            }
+          ],
+          "answer": "B",
+          "explain": "Khối hộp chữ nhật và khối lập phương đều có 8 đỉnh, 12 cạnh và 6 mặt."
+        },
+        {
+          "id": "t3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Hình chữ nhật có mấy góc vuông?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 góc vuông"
+            },
+            {
+              "key": "B",
+              "text": "2 góc vuông"
+            },
+            {
+              "key": "C",
+              "text": "3 góc vuông"
+            },
+            {
+              "key": "D",
+              "text": "4 góc vuông"
+            }
+          ],
+          "answer": "D",
+          "explain": "Hình chữ nhật (và hình vuông) đều có 4 góc vuông."
+        },
+        {
+          "id": "t3_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối tên dụng cụ với đại lượng dùng để đo:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Cân đồng hồ"
+            },
+            {
+              "id": "2",
+              "label": "2. Nhiệt kế"
+            },
+            {
+              "id": "3",
+              "label": "3. Ca đong có vạch ml"
+            },
+            {
+              "id": "4",
+              "label": "4. Thước kẻ có vạch mm"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Đo độ dài"
+            },
+            {
+              "id": "b",
+              "label": "b. Đo dung tích (chất lỏng)"
+            },
+            {
+              "id": "c",
+              "label": "c. Đo khối lượng"
+            },
+            {
+              "id": "d",
+              "label": "d. Đo nhiệt độ"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "b",
+            "4": "a"
+          },
+          "explain": "Cân đo khối lượng (g, kg); nhiệt kế đo nhiệt độ (°C); ca đong đo dung tích (ml, l); thước đo độ dài (mm, cm)."
+        },
+        {
+          "id": "t3_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về hình tròn tâm O:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Tâm O là trung điểm của đường kính.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Bán kính dài gấp đôi đường kính.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Trong một hình tròn, các bán kính đều có độ dài bằng nhau.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Độ dài bán kính bằng 1/2 độ dài đường kính.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Đường kính dài gấp 2 lần bán kính, nên bán kính bằng 1/2 đường kính và tâm O là trung điểm đường kính."
+        },
+        {
+          "id": "t3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn số thích hợp điền vào câu chuyện tính tuổi:",
+          "wordBank": [
+            "4",
+            "8",
+            "32",
+            "24",
+            "6"
+          ],
+          "parts": [
+            "Năm nay con ",
+            {
+              "blankIndex": 0,
+              "answer": "8"
+            },
+            " tuổi, tuổi bố là ",
+            {
+              "blankIndex": 1,
+              "answer": "32"
+            },
+            " tuổi. Vậy tuổi bố gấp ",
+            {
+              "blankIndex": 2,
+              "answer": "4"
+            },
+            " lần tuổi con. Bố hơn con ",
+            {
+              "blankIndex": 3,
+              "answer": "24"
+            },
+            " tuổi."
+          ],
+          "explain": "32 : 8 = 4 (lần); 32 - 8 = 24 (tuổi)."
+        },
+        {
+          "id": "t3_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Tính giá trị của các biểu thức sau:",
+          "subPrompt": "a) 245 + 15 × 3\nb) (120 + 60) : 6\nc) 96 : 3 - 12",
+          "sampleAnswer": "a) 245 + 15 × 3 = 245 + 45 = 290\nb) (120 + 60) : 6 = 180 : 6 = 30\nc) 96 : 3 - 12 = 32 - 12 = 20",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "t3_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Giải bài toán (giảm đi một số lần & tìm một phần mấy):",
+          "subPrompt": "Một cửa hàng có 72 kg gạo nếp. Buổi sáng cửa hàng đã bán 1/3 số gạo nếp đó. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo nếp?",
+          "sampleAnswer": "Bài giải:\nSố gạo nếp đã bán là:\n72 : 3 = 24 (kg)\nSố gạo nếp còn lại là:\n72 - 24 = 48 (kg)\nĐáp số: 48 kg gạo nếp.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Phép nhân chia trong phạm vi 1000",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Luyện kỹ năng tính toán",
+      "questions": [
+        {
+          "id": "t4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Số dư lớn nhất có thể có trong phép chia cho 7 là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "5"
+            },
+            {
+              "key": "B",
+              "text": "6"
+            },
+            {
+              "key": "C",
+              "text": "7"
+            },
+            {
+              "key": "D",
+              "text": "8"
+            }
+          ],
+          "answer": "B",
+          "explain": "Số dư luôn bé hơn số chia, nên khi chia cho 7 thì số dư lớn nhất là 7 - 1 = 6."
+        },
+        {
+          "id": "t4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trong một hộp có 240 viên bi. Lấy ra 1/4 số bi đó thì lấy ra bao nhiêu viên bi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "40 viên"
+            },
+            {
+              "key": "B",
+              "text": "60 viên"
+            },
+            {
+              "key": "C",
+              "text": "80 viên"
+            },
+            {
+              "key": "D",
+              "text": "236 viên"
+            }
+          ],
+          "answer": "B",
+          "explain": "1/4 của 240 là: 240 : 4 = 60 (viên bi)."
+        },
+        {
+          "id": "t4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bình nước thứ nhất chứa 450 ml nước. Bình thứ hai chứa 350 ml nước. Tổng lượng nước ở cả hai bình là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "700 ml"
+            },
+            {
+              "key": "B",
+              "text": "800 ml"
+            },
+            {
+              "key": "C",
+              "text": "100 ml"
+            },
+            {
+              "key": "D",
+              "text": "850 ml"
+            }
+          ],
+          "answer": "B",
+          "explain": "450 + 350 = 800 (ml)."
+        },
+        {
+          "id": "t4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Số lớn là 54, số bé là 9. Số lớn gấp mấy lần số bé?",
+          "options": [
+            {
+              "key": "A",
+              "text": "45 lần"
+            },
+            {
+              "key": "B",
+              "text": "6 lần"
+            },
+            {
+              "key": "C",
+              "text": "7 lần"
+            },
+            {
+              "key": "D",
+              "text": "9 lần"
+            }
+          ],
+          "answer": "B",
+          "explain": "Muốn biết số lớn gấp mấy lần số bé, ta lấy số lớn chia cho số bé: 54 : 9 = 6 (lần)."
+        },
+        {
+          "id": "t4_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Số liền sau của 999 là 1000.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "6 × 9 = 56.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Một quả cam nặng khoảng 200 g.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Khi biểu thức chỉ có phép cộng và trừ, ta làm phép cộng trước dù trừ đứng đầu.",
+              "answer": "S"
+            }
+          ],
+          "explain": "6 × 9 = 54 (không phải 56). Biểu thức chỉ có cộng/trừ hoặc nhân/chia thì tính từ trái sang phải."
+        },
+        {
+          "id": "t4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền dấu (<, >, =) hoặc số thích hợp:",
+          "wordBank": [
+            "=",
+            ">",
+            "<",
+            "800",
+            "900"
+          ],
+          "parts": [
+            "a) 120 × 3 ",
+            {
+              "blankIndex": 0,
+              "answer": ">"
+            },
+            " 350",
+            "\nb) 400 + 200 × 2 = ",
+            {
+              "blankIndex": 1,
+              "answer": "800"
+            },
+            "\nc) 720 : 8 ",
+            {
+              "blankIndex": 2,
+              "answer": "="
+            },
+            " 9 × 10",
+            "\nd) 640 : 8 ",
+            {
+              "blankIndex": 3,
+              "answer": "<"
+            },
+            " 85"
+          ],
+          "explain": "120×3=360 > 350; 400+400=800; 720:8=90 = 9×10; 640:8=80 < 85."
+        },
+        {
+          "id": "t4_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Tính giá trị biểu thức:",
+          "subPrompt": "a) 500 - 45 × 4\nb) 84 : 2 + 158\nc) (312 - 240) : 8",
+          "sampleAnswer": "a) 500 - 180 = 320\nb) 42 + 158 = 200\nc) 72 : 8 = 9",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "t4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Giải bài toán bằng hai bước tính:",
+          "subPrompt": "Khối lớp Ba có 125 học sinh nam. Số học sinh nữ nhiều hơn số học sinh nam là 18 bạn. Hỏi khối lớp Ba có tất cả bao nhiêu học sinh?",
+          "sampleAnswer": "Bài giải:\nSố học sinh nữ của khối lớp Ba là:\n125 + 18 = 143 (học sinh)\nKhối lớp Ba có tất cả số học sinh là:\n125 + 143 = 268 (học sinh)\nĐáp số: 268 học sinh.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đề thi thử Cuối Học Kì 1 Chuẩn Cấu Trúc",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Tổng ôn toàn bộ Tập 1",
+      "questions": [
+        {
+          "id": "t5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Chữ số 7 trong số 785 có giá trị là bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "7"
+            },
+            {
+              "key": "B",
+              "text": "70"
+            },
+            {
+              "key": "C",
+              "text": "700"
+            },
+            {
+              "key": "D",
+              "text": "780"
+            }
+          ],
+          "answer": "C",
+          "explain": "Chữ số 7 nằm ở hàng trăm nên có giá trị là 700."
+        },
+        {
+          "id": "t5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Một thùng nước mắm có 45 lít, đã rót ra 1/5 số lít nước mắm đó. Hỏi trong thùng còn lại bao nhiêu lít?",
+          "options": [
+            {
+              "key": "A",
+              "text": "9 lít"
+            },
+            {
+              "key": "B",
+              "text": "36 lít"
+            },
+            {
+              "key": "C",
+              "text": "40 lít"
+            },
+            {
+              "key": "D",
+              "text": "5 lít"
+            }
+          ],
+          "answer": "B",
+          "explain": "Đã rót: 45 : 5 = 9 (lít). Còn lại: 45 - 9 = 36 (lít)."
+        },
+        {
+          "id": "t5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Giá trị của biểu thức 72 : (3 × 3) là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "72"
+            },
+            {
+              "key": "B",
+              "text": "8"
+            },
+            {
+              "key": "C",
+              "text": "24"
+            },
+            {
+              "key": "D",
+              "text": "9"
+            }
+          ],
+          "answer": "B",
+          "explain": "Tính trong ngoặc trước: 3 × 3 = 9; 72 : 9 = 8."
+        },
+        {
+          "id": "t5_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối bài toán với phép tính đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Gấp 14 lên 5 lần"
+            },
+            {
+              "id": "2",
+              "label": "2. Giảm 84 đi 4 lần"
+            },
+            {
+              "id": "3",
+              "label": "3. 48 gấp mấy lần 6?"
+            },
+            {
+              "id": "4",
+              "label": "4. 1/7 của 63"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. 63 : 7 = 9"
+            },
+            {
+              "id": "b",
+              "label": "b. 14 × 5 = 70"
+            },
+            {
+              "id": "c",
+              "label": "c. 48 : 6 = 8"
+            },
+            {
+              "id": "d",
+              "label": "d. 84 : 4 = 21"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "d",
+            "3": "c",
+            "4": "a"
+          },
+          "explain": "Gấp lên → nhân; Giảm đi / Tìm một phần mấy / So sánh gấp mấy lần → chia."
+        },
+        {
+          "id": "t5_q5",
+          "num": 5,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn các câu ĐÚNG về hình học lớp 3:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Hình tam giác có 3 cạnh và 3 đỉnh.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Hình tứ giác có 4 cạnh và 4 đỉnh.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Hình tròn có 4 góc vuông.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Khối lập phương có 6 mặt là hình vuông bằng nhau.",
+              "correct": true
+            }
+          ],
+          "explain": "Hình tròn không có cạnh và không có góc vuông; 3 câu còn lại đều đúng."
+        },
+        {
+          "id": "t5_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "205 × 4 = 820.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "100 g + 900 g = 1 kg.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "85 : 4 = 21 (dư 2).",
+              "answer": "S"
+            },
+            {
+              "id": "d",
+              "text": "Nếu M là điểm ở giữa A và B thì AM luôn bằng MB.",
+              "answer": "S"
+            }
+          ],
+          "explain": "c) 85 : 4 = 21 (dư 1). d) Chỉ khi M là TRUNG ĐIỂM của AB thì AM mới bằng MB."
+        },
+        {
+          "id": "t5_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Đặt tính rồi tính và thử lại:",
+          "subPrompt": "a) 327 × 3\nb) 963 : 3\nc) 425 : 5\nd) 142 × 6",
+          "sampleAnswer": "a) 327 × 3 = 981\nb) 963 : 3 = 321\nc) 425 : 5 = 85\nd) 142 × 6 = 852",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "t5_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Bài toán thực tế:",
+          "subPrompt": "Lan có 48 quyển vở. Hoa có số vở bằng 1/4 số vở của Lan. Hỏi Lan có nhiều hơn Hoa bao nhiêu quyển vở?",
+          "sampleAnswer": "Bài giải:\nSố quyển vở của Hoa là:\n48 : 4 = 12 (quyển)\nLan có nhiều hơn Hoa số quyển vở là:\n48 - 12 = 36 (quyển)\nĐáp số: 36 quyển vở.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

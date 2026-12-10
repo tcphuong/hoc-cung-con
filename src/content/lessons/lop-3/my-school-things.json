@@ -1,0 +1,226 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "my-school-things",
+  "order": 8,
+  "unitLabel": "Unit 8",
+  "emoji": "🎒",
+  "title": "My School Things",
+  "fullTitle": "Bé Học Đồ Dùng Học Tập — My School Things",
+  "subtitle": "Đồ dùng học tập",
+  "scene": "lop-3-my-school-things",
+  "items": [
+    {
+      "id": "backpack",
+      "en": "Backpack",
+      "audio": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "vi": "Ba lô / Cặp sách",
+      "emoji": "🎒",
+      "sentEn": "I have a blue backpack.",
+      "sentVi": "Con có một chiếc ba lô màu xanh dương."
+    },
+    {
+      "id": "book",
+      "en": "Book",
+      "audio": "book",
+      "ipa": "/bʊk/",
+      "vi": "Quyển sách",
+      "emoji": "📕",
+      "sentEn": "Open your book, please.",
+      "sentVi": "Mở sách ra nhé!"
+    },
+    {
+      "id": "notebook",
+      "en": "Notebook",
+      "audio": "notebook",
+      "ipa": "/ˈnoʊtbʊk/",
+      "vi": "Quyển vở",
+      "emoji": "📒",
+      "sentEn": "I write in my notebook.",
+      "sentVi": "Con viết vào quyển vở."
+    },
+    {
+      "id": "pencil",
+      "en": "Pencil",
+      "audio": "pencil",
+      "ipa": "/ˈpensl/",
+      "vi": "Bút chì",
+      "emoji": "✏️",
+      "sentEn": "This is my yellow pencil.",
+      "sentVi": "Đây là bút chì màu vàng của con."
+    },
+    {
+      "id": "pen",
+      "en": "Pen",
+      "audio": "pen",
+      "ipa": "/pen/",
+      "vi": "Bút mực / Bút bi",
+      "emoji": "🖊️",
+      "sentEn": "I write with a pen.",
+      "sentVi": "Con viết bằng bút mực."
+    },
+    {
+      "id": "eraser",
+      "en": "Eraser",
+      "audio": "eraser",
+      "ipa": "/ɪˈreɪsər/",
+      "vi": "Cục tẩy / Gôm",
+      "emoji": "🧼",
+      "sentEn": "Can I borrow your eraser?",
+      "sentVi": "Cho mình mượn cục tẩy nhé?"
+    },
+    {
+      "id": "ruler",
+      "en": "Ruler",
+      "audio": "ruler",
+      "ipa": "/ˈruːlər/",
+      "vi": "Thước kẻ",
+      "emoji": "📏",
+      "sentEn": "Use a ruler to draw a line.",
+      "sentVi": "Dùng thước để kẻ đường thẳng nhé."
+    },
+    {
+      "id": "crayon",
+      "en": "Crayon",
+      "audio": "crayon",
+      "ipa": "/ˈkreɪɑːn/",
+      "vi": "Bút sáp màu",
+      "emoji": "🖍️",
+      "sentEn": "Color with your crayon!",
+      "sentVi": "Tô màu bằng bút sáp nhé!"
+    },
+    {
+      "id": "scissors",
+      "en": "Scissors",
+      "audio": "scissors",
+      "ipa": "/ˈsɪzərz/",
+      "vi": "Cái kéo",
+      "emoji": "✂️",
+      "sentEn": "Be careful with scissors.",
+      "sentVi": "Cẩn thận khi dùng kéo nhé."
+    },
+    {
+      "id": "glue",
+      "en": "Glue",
+      "audio": "glue",
+      "ipa": "/ɡluː/",
+      "vi": "Hồ dán / Keo dán",
+      "emoji": "🧴",
+      "sentEn": "Stick the paper with glue.",
+      "sentVi": "Dán giấy bằng hồ dán nhé."
+    },
+    {
+      "id": "pencilcase",
+      "en": "Pencil Case",
+      "audio": "pencil",
+      "ipa": "/ˈpensl keɪs/",
+      "vi": "Hộp bút",
+      "emoji": "👝",
+      "sentEn": "Put your pens in the pencil case.",
+      "sentVi": "Cất bút vào hộp bút nhé."
+    },
+    {
+      "id": "sharpener",
+      "en": "Sharpener",
+      "audio": "sharpener",
+      "ipa": "/ˈʃɑːrpənər/",
+      "vi": "Gọt bút chì",
+      "emoji": "⚙️",
+      "sentEn": "Sharpen your pencil!",
+      "sentVi": "Gọt bút chì nào!"
+    }
+  ],
+  "song": {
+    "title": "Do You Have A Crayon? & School Supplies Song",
+    "videos": [
+      {
+        "id": "dbklZrO5H78",
+        "label": "Do You Have A Crayon? (Super Simple Songs)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Do you have a "
+          },
+          {
+            "text": "crayon",
+            "part": "crayon"
+          },
+          {
+            "text": "? Yes, I do! Do you have a "
+          },
+          {
+            "text": "pencil",
+            "part": "pencil"
+          },
+          {
+            "text": "? Yes, I do!"
+          }
+        ],
+        "vi": "Bạn có bút sáp màu không? Có chứ! Bạn có bút chì không? Có chứ!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "book",
+            "part": "book"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "notebook",
+            "part": "notebook"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "ruler",
+            "part": "ruler"
+          },
+          {
+            "text": " and an "
+          },
+          {
+            "text": "eraser",
+            "part": "eraser"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có quyển sách, quyển vở, thước kẻ và cục tẩy!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Put them in your "
+          },
+          {
+            "text": "backpack",
+            "part": "backpack"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "pencil case",
+            "part": "pencilcase"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Cất chúng vào ba lô và hộp bút nào!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Dùng"
+}

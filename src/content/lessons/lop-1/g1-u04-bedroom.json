@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u04-bedroom",
+  "order": 4,
+  "unitLabel": "Unit 4",
+  "emoji": "🛏️",
+  "title": "In the Bedroom",
+  "fullTitle": "Lớp 1 • Unit 4: In the Bedroom",
+  "subtitle": "Phòng ngủ",
+  "items": [
+    {
+      "id": "desk",
+      "en": "Desk",
+      "audio": "desk",
+      "ipa": "/desk/",
+      "vi": "Bàn học",
+      "emoji": "🖥️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "This is my desk.",
+      "sentVi": "Đây là bàn học của con."
+    },
+    {
+      "id": "dog",
+      "en": "Dog",
+      "audio": "dog",
+      "ipa": "/dɔːɡ/",
+      "vi": "Con chó",
+      "emoji": "🐶",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The dog is by the bed.",
+      "sentVi": "Chú chó ở cạnh giường."
+    },
+    {
+      "id": "door",
+      "en": "Door",
+      "audio": "door",
+      "ipa": "/dɔːr/",
+      "vi": "Cửa ra vào",
+      "emoji": "🚪",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Open the door!",
+      "sentVi": "Mở cửa ra nào!"
+    },
+    {
+      "id": "duck",
+      "en": "Duck",
+      "audio": "duck",
+      "ipa": "/dʌk/",
+      "vi": "Con vịt",
+      "emoji": "🦆",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "A yellow toy duck.",
+      "sentVi": "Chú vịt đồ chơi màu vàng."
+    },
+    {
+      "id": "bed",
+      "en": "Bed",
+      "audio": "bed",
+      "ipa": "/bed/",
+      "vi": "Cái giường",
+      "emoji": "🛏️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Go to bed!",
+      "sentVi": "Đi ngủ thôi nào!"
+    },
+    {
+      "id": "doll",
+      "en": "Doll",
+      "audio": "doll",
+      "ipa": "/dɑːl/",
+      "vi": "Búp bê",
+      "emoji": "🪆",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "My cute doll.",
+      "sentVi": "Búp bê xinh của con."
+    },
+    {
+      "id": "pillow",
+      "en": "Pillow",
+      "audio": "pillow",
+      "ipa": "/ˈpɪloʊ/",
+      "vi": "Cái gối",
+      "emoji": "🛋️",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "A soft pillow.",
+      "sentVi": "Chiếc gối êm ái."
+    },
+    {
+      "id": "blanket",
+      "en": "Blanket",
+      "audio": "blanket",
+      "ipa": "/ˈblæŋkɪt/",
+      "vi": "Cái chăn / Mền",
+      "emoji": "🧣",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A warm blanket.",
+      "sentVi": "Chiếc chăn ấm áp."
+    },
+    {
+      "id": "lamp",
+      "en": "Lamp",
+      "audio": "lamp",
+      "ipa": "/læmp/",
+      "vi": "Đèn ngủ",
+      "emoji": "💡",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Turn off the lamp.",
+      "sentVi": "Tắt đèn ngủ nhé."
+    },
+    {
+      "id": "clock",
+      "en": "Clock",
+      "audio": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "Đồng hồ",
+      "emoji": "⏰",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Look at the clock.",
+      "sentVi": "Nhìn đồng hồ kìa."
+    },
+    {
+      "id": "mirror",
+      "en": "Mirror",
+      "audio": "mirror",
+      "ipa": "/ˈmɪrər/",
+      "vi": "Cái gương",
+      "emoji": "🪞",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Look in the mirror.",
+      "sentVi": "Soi gương nào."
+    },
+    {
+      "id": "teddy",
+      "en": "Teddy Bear",
+      "audio": "teddy",
+      "ipa": "/ˈtedi ber/",
+      "vi": "Gấu bông",
+      "emoji": "🧸",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Sleep with teddy bear.",
+      "sentVi": "Ngủ cùng gấu bông nhé."
+    }
+  ],
+  "song": {
+    "title": "Hide & Seek Around The House",
+    "videos": [
+      {
+        "id": "CnevsHDtJXo",
+        "label": "🏡 Around The House"
+      },
+      {
+        "id": "uP3qXCkKIto",
+        "label": "🐱 Can You Find The Cat?"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Look in the bedroom: a "
+          },
+          {
+            "text": "desk",
+            "part": "desk"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "door",
+            "part": "door"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "bed",
+            "part": "bed"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn trong phòng ngủ: cái bàn, cánh cửa và cái giường!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Here is a "
+          },
+          {
+            "text": "dog",
+            "part": "dog"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "duck",
+            "part": "duck"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "doll",
+            "part": "doll"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Đây là chú chó, chú vịt và búp bê!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Trong Phòng Ngủ"
+}

@@ -1,0 +1,217 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u08-in-the-park",
+  "order": 8,
+  "unitLabel": "Unit 8",
+  "emoji": "🌳",
+  "title": "In the Park",
+  "fullTitle": "Lớp 1 • Unit 8: In the Park",
+  "subtitle": "Trong công viên",
+  "items": [
+    {
+      "id": "hair",
+      "en": "Hair",
+      "audio": "hair",
+      "ipa": "/her/",
+      "vi": "Mái tóc",
+      "emoji": "💇‍♀️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Touch your hair!",
+      "sentVi": "Chạm vào tóc của con!"
+    },
+    {
+      "id": "hand",
+      "en": "Hand",
+      "audio": "hand",
+      "ipa": "/hænd/",
+      "vi": "Bàn tay",
+      "emoji": "✋",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Clap your hands!",
+      "sentVi": "Vỗ tay nào!"
+    },
+    {
+      "id": "head",
+      "en": "Head",
+      "audio": "head",
+      "ipa": "/hed/",
+      "vi": "Cái đầu",
+      "emoji": "🙂",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Touch your head!",
+      "sentVi": "Chạm vào đầu nhé!"
+    },
+    {
+      "id": "horse",
+      "en": "Horse",
+      "audio": "horse",
+      "ipa": "/hɔːrs/",
+      "vi": "Con ngựa",
+      "emoji": "🐴",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Look at the brown horse!",
+      "sentVi": "Nhìn chú ngựa nâu kìa!"
+    },
+    {
+      "id": "hat",
+      "en": "Hat",
+      "audio": "hat",
+      "ipa": "/hæt/",
+      "vi": "Cái mũ",
+      "emoji": "🧢",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Wear your hat.",
+      "sentVi": "Đội mũ vào nhé."
+    },
+    {
+      "id": "hill",
+      "en": "Hill",
+      "audio": "hill",
+      "ipa": "/hɪl/",
+      "vi": "Ngọn đồi",
+      "emoji": "⛰️",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A green hill.",
+      "sentVi": "Ngọn đồi xanh."
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "audio": "kite",
+      "ipa": "/kaɪt/",
+      "vi": "Cánh diều",
+      "emoji": "🪁",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Fly a kite in the park.",
+      "sentVi": "Thả diều ở công viên."
+    },
+    {
+      "id": "pond",
+      "en": "Pond",
+      "audio": "pond",
+      "ipa": "/pɑːnd/",
+      "vi": "Cái ao",
+      "emoji": "🪷",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Ducks in the pond.",
+      "sentVi": "Những chú vịt dưới ao."
+    },
+    {
+      "id": "bench",
+      "en": "Bench",
+      "audio": "bench",
+      "ipa": "/bentʃ/",
+      "vi": "Ghế công viên",
+      "emoji": "🪑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Rest on the bench.",
+      "sentVi": "Nghỉ trên ghế công viên."
+    },
+    {
+      "id": "run",
+      "en": "Run",
+      "audio": "run",
+      "ipa": "/rʌn/",
+      "vi": "Chạy bộ",
+      "emoji": "🏃",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Run in the park!",
+      "sentVi": "Chạy bộ trong công viên!"
+    },
+    {
+      "id": "walk",
+      "en": "Walk",
+      "audio": "walk",
+      "ipa": "/wɔːk/",
+      "vi": "Đi bộ",
+      "emoji": "🚶",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Walk slowly.",
+      "sentVi": "Đi bộ chậm rãi."
+    },
+    {
+      "id": "happy",
+      "en": "Happy",
+      "audio": "happy",
+      "ipa": "/ˈhæpi/",
+      "vi": "Vui vẻ",
+      "emoji": "😄",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "I am very happy!",
+      "sentVi": "Con rất vui!"
+    }
+  ],
+  "song": {
+    "title": "Head Shoulders Knees And Toes",
+    "videos": [
+      {
+        "id": "ZanHgPprl-0",
+        "label": "🎶 Head Shoulders Knees"
+      },
+      {
+        "id": "f9vIk_DvljU",
+        "label": "🏃 We Want To Play-O"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Touch your "
+          },
+          {
+            "text": "head",
+            "part": "head"
+          },
+          {
+            "text": ", touch your "
+          },
+          {
+            "text": "hair",
+            "part": "hair"
+          },
+          {
+            "text": ", clap your "
+          },
+          {
+            "text": "hand",
+            "part": "hand"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Chạm vào đầu, chạm vào tóc, vỗ tay nào!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "horse",
+            "part": "horse"
+          },
+          {
+            "text": " running in the park!"
+          }
+        ],
+        "vi": "Nhìn chú ngựa đang chạy trong công viên kìa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Từ Trong Công Viên"
+}

@@ -1,0 +1,224 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u13-school-canteen",
+  "order": 13,
+  "unitLabel": "Unit 13",
+  "emoji": "🍜",
+  "title": "In the School Canteen",
+  "fullTitle": "Lớp 1 • Unit 13: In the School Canteen",
+  "subtitle": "Nhà ăn trường học",
+  "items": [
+    {
+      "id": "bananas",
+      "en": "Bananas",
+      "audio": "banana",
+      "ipa": "/bəˈnænəz/",
+      "vi": "Quả chuối",
+      "emoji": "🍌",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "I like bananas.",
+      "sentVi": "Con thích ăn chuối."
+    },
+    {
+      "id": "noodles",
+      "en": "Noodles",
+      "audio": "noodles",
+      "ipa": "/ˈnuːdlz/",
+      "vi": "Mì / Phở",
+      "emoji": "🍜",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "She's having noodles.",
+      "sentVi": "Bạn ấy đang ăn mì."
+    },
+    {
+      "id": "nuts",
+      "en": "Nuts",
+      "audio": "nut",
+      "ipa": "/nʌts/",
+      "vi": "Các loại hạt",
+      "emoji": "🥜",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Crunchy nuts!",
+      "sentVi": "Những hạt giòn bùi!"
+    },
+    {
+      "id": "napkin",
+      "en": "Napkin",
+      "audio": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "vi": "Khăn giấy ăn",
+      "emoji": "🧻",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "Use a napkin.",
+      "sentVi": "Dùng khăn giấy lau miệng nhé."
+    },
+    {
+      "id": "soup",
+      "en": "Soup",
+      "audio": "soup",
+      "ipa": "/suːp/",
+      "vi": "Súp / Canh",
+      "emoji": "🍲",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Warm vegetable soup.",
+      "sentVi": "Món súp rau ấm nóng."
+    },
+    {
+      "id": "bread",
+      "en": "Bread",
+      "audio": "bread",
+      "ipa": "/bred/",
+      "vi": "Bánh mì",
+      "emoji": "🍞",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Fresh bread.",
+      "sentVi": "Bánh mì mới nướng."
+    },
+    {
+      "id": "milk",
+      "en": "Milk",
+      "audio": "milk",
+      "ipa": "/mɪlk/",
+      "vi": "Hộp sữa",
+      "emoji": "🥛",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A carton of milk.",
+      "sentVi": "Một hộp sữa tươi."
+    },
+    {
+      "id": "yogurt",
+      "en": "Yogurt",
+      "audio": "yogurt",
+      "ipa": "/ˈjoʊɡərt/",
+      "vi": "Sữa chua",
+      "emoji": "🍨",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Strawberry yogurt.",
+      "sentVi": "Sữa chua dâu."
+    },
+    {
+      "id": "tray",
+      "en": "Tray",
+      "audio": "tray",
+      "ipa": "/treɪ/",
+      "vi": "Khay thức ăn",
+      "emoji": "🍱",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Carry your lunch tray.",
+      "sentVi": "Bưng khay cơm trưa nhé."
+    },
+    {
+      "id": "watermelon",
+      "en": "Watermelon",
+      "audio": "watermelon",
+      "ipa": "/ˈwɔːtərmelən/",
+      "vi": "Dưa hấu",
+      "emoji": "🍉",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Sweet red watermelon.",
+      "sentVi": "Dưa hấu đỏ ngọt."
+    },
+    {
+      "id": "grapes",
+      "en": "Grapes",
+      "audio": "grape",
+      "ipa": "/ɡreɪps/",
+      "vi": "Chùm nho",
+      "emoji": "🍇",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Purple grapes.",
+      "sentVi": "Chùm nho tím."
+    },
+    {
+      "id": "snack",
+      "en": "Snack",
+      "audio": "snack",
+      "ipa": "/snæk/",
+      "vi": "Đồ ăn nhẹ",
+      "emoji": "🥨",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Time for a snack!",
+      "sentVi": "Đến giờ ăn nhẹ rồi!"
+    }
+  ],
+  "song": {
+    "title": "Apples & Bananas",
+    "videos": [
+      {
+        "id": "r5WLXZspD1M",
+        "label": "🍌 Apples & Bananas"
+      },
+      {
+        "id": "frN3nvhIHUk",
+        "label": "🍜 Do You Like...?"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "She's having "
+          },
+          {
+            "text": "noodles",
+            "part": "noodles"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "bananas",
+            "part": "bananas"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "nuts",
+            "part": "nuts"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Bạn ấy đang ăn mì, chuối và các loại hạt!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Drink your "
+          },
+          {
+            "text": "milk",
+            "part": "milk"
+          },
+          {
+            "text": " and eat your "
+          },
+          {
+            "text": "watermelon",
+            "part": "watermelon"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Uống sữa và ăn dưa hấu nhé!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Món Ở Nhà Ăn"
+}

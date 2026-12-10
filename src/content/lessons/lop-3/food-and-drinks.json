@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "food-and-drinks",
+  "order": 15,
+  "unitLabel": "Unit 15",
+  "emoji": "🍕",
+  "title": "Food & Drinks",
+  "fullTitle": "Bé Học Đồ Ăn & Thức Uống (Food & Drinks)",
+  "subtitle": "Đồ ăn & Thức uống",
+  "items": [
+    {
+      "id": "rice",
+      "en": "Rice",
+      "audio": "rice",
+      "ipa": "/raɪs/",
+      "vi": "Cơm / Gạo",
+      "emoji": "🍚",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "I eat rice every day.",
+      "sentVi": "Con ăn cơm mỗi ngày."
+    },
+    {
+      "id": "bread",
+      "en": "Bread",
+      "audio": "bread",
+      "ipa": "/bred/",
+      "vi": "Bánh mì",
+      "emoji": "🍞",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I like bread for breakfast.",
+      "sentVi": "Con thích ăn bánh mì bữa sáng."
+    },
+    {
+      "id": "meat",
+      "en": "Meat",
+      "audio": "meat",
+      "ipa": "/miːt/",
+      "vi": "Thịt",
+      "emoji": "🥩",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Would you like some meat?",
+      "sentVi": "Con ăn thêm thịt nhé?"
+    },
+    {
+      "id": "fish",
+      "en": "Fish",
+      "audio": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "Cá",
+      "emoji": "🐟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Fish is good for you.",
+      "sentVi": "Ăn cá rất tốt cho con."
+    },
+    {
+      "id": "chicken",
+      "en": "Chicken",
+      "audio": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "vi": "Thịt gà",
+      "emoji": "🍗",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I love fried chicken.",
+      "sentVi": "Con thích ăn gà rán."
+    },
+    {
+      "id": "egg",
+      "en": "Egg",
+      "audio": "egg",
+      "ipa": "/eɡ/",
+      "vi": "Trứng",
+      "emoji": "🥚",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "I eat an egg.",
+      "sentVi": "Con ăn một quả trứng."
+    },
+    {
+      "id": "milk",
+      "en": "Milk",
+      "audio": "milk",
+      "ipa": "/mɪlk/",
+      "vi": "Sữa",
+      "emoji": "🥛",
+      "bg": "#f0f9ff",
+      "border": "#bae6fd",
+      "sentEn": "Drink your milk!",
+      "sentVi": "Uống sữa đi con!"
+    },
+    {
+      "id": "water",
+      "en": "Water",
+      "audio": "water",
+      "ipa": "/ˈwɔːtər/",
+      "vi": "Nước lọc",
+      "emoji": "💧",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Drink lots of water.",
+      "sentVi": "Uống nhiều nước nhé."
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "audio": "juice",
+      "ipa": "/dʒuːs/",
+      "vi": "Nước ép trái cây",
+      "emoji": "🧃",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Orange juice is sweet.",
+      "sentVi": "Nước cam rất ngọt."
+    },
+    {
+      "id": "noodles",
+      "en": "Noodles",
+      "audio": "noodles",
+      "ipa": "/ˈnuːdlz/",
+      "vi": "Mì / Phở / Bún",
+      "emoji": "🍜",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I like noodles.",
+      "sentVi": "Con thích ăn mì."
+    },
+    {
+      "id": "apple",
+      "en": "Apple",
+      "audio": "apple",
+      "ipa": "/ˈæpl/",
+      "vi": "Quả táo",
+      "emoji": "🍎",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "An apple a day!",
+      "sentVi": "Mỗi ngày một quả táo!"
+    },
+    {
+      "id": "icecream",
+      "en": "Ice Cream",
+      "audio": "cream",
+      "ipa": "/ˈaɪs kriːm/",
+      "vi": "Kem",
+      "emoji": "🍦",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I love ice cream!",
+      "sentVi": "Con thích ăn kem lắm!"
+    }
+  ],
+  "song": {
+    "title": "Do You Like Broccoli Ice Cream?",
+    "videos": [
+      {
+        "id": "frN3nvhIHUk",
+        "label": "🥦 Broccoli Ice Cream?"
+      },
+      {
+        "id": "YCf-PGu55Nc",
+        "label": "🧸 Phiên bản Rối tay"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Do you like "
+          },
+          {
+            "text": "ice cream",
+            "part": "icecream"
+          },
+          {
+            "text": "? Yes, I do! Do you like "
+          },
+          {
+            "text": "juice",
+            "part": "juice"
+          },
+          {
+            "text": "? Yes, I do!"
+          }
+        ],
+        "vi": "Bạn có thích kem không? Có! Bạn có thích nước ép không? Có!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I like "
+          },
+          {
+            "text": "rice",
+            "part": "rice"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "chicken",
+            "part": "chicken"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "milk",
+            "part": "milk"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "apple",
+            "part": "apple"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích cơm, thịt gà, sữa và táo!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Món Ăn & Thức Uống"
+}

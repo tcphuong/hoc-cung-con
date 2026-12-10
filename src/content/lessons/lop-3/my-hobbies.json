@@ -1,0 +1,241 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "my-hobbies",
+  "order": 5,
+  "unitLabel": "Unit 5",
+  "emoji": "🎨",
+  "title": "My Hobbies",
+  "fullTitle": "Bé Học Sở Thích — My Hobbies",
+  "subtitle": "Sở thích của em",
+  "scene": "lop-3-my-hobbies",
+  "items": [
+    {
+      "id": "reading",
+      "en": "Reading",
+      "audio": "reading",
+      "ipa": "/ˈriːdɪŋ/",
+      "vi": "Đọc sách",
+      "emoji": "📖",
+      "sentEn": "I like reading books.",
+      "sentVi": "Con thích đọc sách."
+    },
+    {
+      "id": "drawing",
+      "en": "Drawing",
+      "audio": "drawing",
+      "ipa": "/ˈdrɔːɪŋ/",
+      "vi": "Vẽ tranh",
+      "emoji": "✏️",
+      "sentEn": "I like drawing pictures.",
+      "sentVi": "Con thích vẽ tranh."
+    },
+    {
+      "id": "singing",
+      "en": "Singing",
+      "audio": "singing",
+      "ipa": "/ˈsɪŋɪŋ/",
+      "vi": "Ca hát",
+      "emoji": "🎤",
+      "sentEn": "I like singing songs.",
+      "sentVi": "Con thích hát."
+    },
+    {
+      "id": "dancing",
+      "en": "Dancing",
+      "audio": "dancing",
+      "ipa": "/ˈdænsɪŋ/",
+      "vi": "Nhảy múa",
+      "emoji": "💃",
+      "sentEn": "I like dancing to music.",
+      "sentVi": "Con thích nhảy múa theo nhạc."
+    },
+    {
+      "id": "swimming",
+      "en": "Swimming",
+      "audio": "swimming",
+      "ipa": "/ˈswɪmɪŋ/",
+      "vi": "Bơi lội",
+      "emoji": "🏊‍♀️",
+      "sentEn": "I like swimming in the pool.",
+      "sentVi": "Con thích bơi trong hồ bơi."
+    },
+    {
+      "id": "cycling",
+      "en": "Cycling",
+      "audio": "cycling",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "vi": "Đạp xe",
+      "emoji": "🚲",
+      "sentEn": "I like riding my bike.",
+      "sentVi": "Con thích đạp xe đạp."
+    },
+    {
+      "id": "cooking",
+      "en": "Cooking",
+      "audio": "cooking",
+      "ipa": "/ˈkʊkɪŋ/",
+      "vi": "Nấu ăn",
+      "emoji": "👩‍🍳",
+      "sentEn": "I like cooking with Mom.",
+      "sentVi": "Con thích nấu ăn cùng mẹ."
+    },
+    {
+      "id": "piano",
+      "en": "Playing Piano",
+      "audio": "piano",
+      "ipa": "/ˈpleɪɪŋ piˈænoʊ/",
+      "vi": "Chơi đàn piano",
+      "emoji": "🎹",
+      "sentEn": "I like playing the piano.",
+      "sentVi": "Con thích chơi đàn piano."
+    },
+    {
+      "id": "painting",
+      "en": "Painting",
+      "audio": "painting",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "vi": "Tô màu",
+      "emoji": "🎨",
+      "sentEn": "I like painting with colors.",
+      "sentVi": "Con thích tô màu sắc rực rỡ."
+    },
+    {
+      "id": "running",
+      "en": "Running",
+      "audio": "running",
+      "ipa": "/ˈrʌnɪŋ/",
+      "vi": "Chạy bộ",
+      "emoji": "👟",
+      "sentEn": "I like running in the park.",
+      "sentVi": "Con thích chạy bộ ở công viên."
+    },
+    {
+      "id": "gardening",
+      "en": "Gardening",
+      "audio": "gardening",
+      "ipa": "/ˈɡɑːrdnɪŋ/",
+      "vi": "Trồng cây",
+      "emoji": "🌻",
+      "sentEn": "I like watering the flowers.",
+      "sentVi": "Con thích tưới hoa."
+    },
+    {
+      "id": "soccer",
+      "en": "Playing Soccer",
+      "audio": "soccer",
+      "ipa": "/ˈsɑːkər/",
+      "vi": "Đá bóng",
+      "emoji": "⚽",
+      "sentEn": "I like playing soccer.",
+      "sentVi": "Con thích đá bóng."
+    }
+  ],
+  "song": {
+    "title": "What Do You Like To Do?",
+    "videos": [
+      {
+        "id": "nddRGDEKxA0",
+        "label": "What Do You Like To Do? (Super Simple Songs)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "What do you like to do? What do you like to do?"
+          }
+        ],
+        "vi": "Bạn thích làm gì nào? Bạn thích làm gì nào?"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I like to "
+          },
+          {
+            "text": "ride a bike (cycling)",
+            "part": "cycling"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "swim (swimming)",
+            "part": "swimming"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "dance (dancing)",
+            "part": "dancing"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích đạp xe, mình thích bơi lội, mình thích nhảy múa!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I like to "
+          },
+          {
+            "text": "sing (singing)",
+            "part": "singing"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "draw (drawing)",
+            "part": "drawing"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "read (reading)",
+            "part": "reading"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích ca hát, mình thích vẽ tranh, mình thích đọc sách!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I like to "
+          },
+          {
+            "text": "run (running)",
+            "part": "running"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "cook (cooking)",
+            "part": "cooking"
+          },
+          {
+            "text": ", I like to "
+          },
+          {
+            "text": "paint (painting)",
+            "part": "painting"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích chạy bộ, mình thích nấu ăn, mình thích tô màu!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Sở Thích"
+}

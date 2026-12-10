@@ -1,0 +1,224 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u10-at-the-zoo",
+  "order": 10,
+  "unitLabel": "Unit 10",
+  "emoji": "🦁",
+  "title": "At the Zoo",
+  "fullTitle": "Lớp 1 • Unit 10: At the Zoo",
+  "subtitle": "Ở sở thú",
+  "items": [
+    {
+      "id": "monkey",
+      "en": "Monkey",
+      "audio": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "vi": "Con khỉ",
+      "emoji": "🐒",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "That's a monkey!",
+      "sentVi": "Kia là một chú khỉ!"
+    },
+    {
+      "id": "mouse",
+      "en": "Mouse",
+      "audio": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "Con chuột",
+      "emoji": "🐭",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "A tiny mouse.",
+      "sentVi": "Một chú chuột nhỏ xíu."
+    },
+    {
+      "id": "mango",
+      "en": "Mango",
+      "audio": "mango",
+      "ipa": "/ˈmæŋɡoʊ/",
+      "vi": "Quả xoài",
+      "emoji": "🥭",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Eat a sweet mango.",
+      "sentVi": "Ăn một quả xoài ngọt."
+    },
+    {
+      "id": "mother",
+      "en": "Mother",
+      "audio": "mother",
+      "ipa": "/ˈmʌðər/",
+      "vi": "Mẹ",
+      "emoji": "👩",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I go with my mother.",
+      "sentVi": "Con đi cùng mẹ."
+    },
+    {
+      "id": "lion",
+      "en": "Lion",
+      "audio": "lion",
+      "ipa": "/ˈlaɪən/",
+      "vi": "Sư tử",
+      "emoji": "🦁",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The lion is strong.",
+      "sentVi": "Chú sư tử thật khỏe."
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "audio": "tiger",
+      "ipa": "/ˈtaɪɡər/",
+      "vi": "Con hổ",
+      "emoji": "🐯",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Look at the tiger.",
+      "sentVi": "Nhìn chú hổ kìa."
+    },
+    {
+      "id": "elephant",
+      "en": "Elephant",
+      "audio": "elephant",
+      "ipa": "/ˈelɪfənt/",
+      "vi": "Con voi",
+      "emoji": "🐘",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A big elephant!",
+      "sentVi": "Một chú voi to lớn!"
+    },
+    {
+      "id": "giraffe",
+      "en": "Giraffe",
+      "audio": "giraffe",
+      "ipa": "/dʒəˈræf/",
+      "vi": "Hươu cao cổ",
+      "emoji": "🦒",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "The giraffe is tall.",
+      "sentVi": "Hươu cao cổ thật cao."
+    },
+    {
+      "id": "zebra",
+      "en": "Zebra",
+      "audio": "zebra",
+      "ipa": "/ˈziːbrə/",
+      "vi": "Ngựa vằn",
+      "emoji": "🦓",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "A black and white zebra.",
+      "sentVi": "Ngựa vằn đen trắng."
+    },
+    {
+      "id": "bear",
+      "en": "Bear",
+      "audio": "bear",
+      "ipa": "/ber/",
+      "vi": "Con gấu",
+      "emoji": "🐻",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "A brown bear.",
+      "sentVi": "Một chú gấu nâu."
+    },
+    {
+      "id": "panda",
+      "en": "Panda",
+      "audio": "panda",
+      "ipa": "/ˈpændə/",
+      "vi": "Gấu trúc",
+      "emoji": "🐼",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Cute panda!",
+      "sentVi": "Gấu trúc dễ thương!"
+    },
+    {
+      "id": "hippo",
+      "en": "Hippo",
+      "audio": "hippo",
+      "ipa": "/ˈhɪpoʊ/",
+      "vi": "Hà mã",
+      "emoji": "🦛",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "The hippo likes water.",
+      "sentVi": "Hà mã thích nước."
+    }
+  ],
+  "song": {
+    "title": "Let's Go To The Zoo",
+    "videos": [
+      {
+        "id": "OwRmivbNgQk",
+        "label": "🐘 Let\\"
+      },
+      {
+        "id": "bYkN5Qk_C8U",
+        "label": "🦁 Animal Songs"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "That's a "
+          },
+          {
+            "text": "monkey",
+            "part": "monkey"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "mouse",
+            "part": "mouse"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "mango",
+            "part": "mango"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Kia là chú khỉ, chú chuột và quả xoài!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Stomp like "
+          },
+          {
+            "text": "elephants",
+            "part": "elephant"
+          },
+          {
+            "text": " and roar like "
+          },
+          {
+            "text": "lions",
+            "part": "lion"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Dậm chân như voi và gầm như sư tử!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Con Vật Ở Sở Thú"
+}

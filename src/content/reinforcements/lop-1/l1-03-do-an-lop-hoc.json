@@ -1,0 +1,520 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-03-do-an-lop-hoc",
+  "order": 3,
+  "unitLabel": "Unit 5–6",
+  "emoji": "🍟",
+  "title": "Cửa hàng ăn & Lớp học",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t3",
+      "name": "Lớp 1 • Unit 5–6: Cửa hàng ăn & Lớp học (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Fish",
+            "chunks": [
+              "Fi",
+              "sh"
+            ],
+            "ipa": "/fɪʃ/",
+            "vi": "Con cá",
+            "e": "🐟",
+            "sent": "Fish can swim.",
+            "related": [
+              {
+                "w": "Swim",
+                "vi": "Bơi",
+                "e": "🌊"
+              },
+              {
+                "w": "Sea",
+                "vi": "Biển",
+                "e": "🏖️"
+              },
+              {
+                "w": "Fin",
+                "vi": "Vây cá",
+                "e": "🦈"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "🍽️"
+              }
+            ]
+          },
+          {
+            "w": "Chips",
+            "chunks": [
+              "Chi",
+              "ps"
+            ],
+            "ipa": "/tʃɪps/",
+            "vi": "Khoai tây chiên",
+            "e": "🍟",
+            "sent": "Crispy chips!",
+            "related": [
+              {
+                "w": "Potato",
+                "vi": "Khoai tây",
+                "e": "🥔"
+              },
+              {
+                "w": "Salt",
+                "vi": "Muối",
+                "e": "🧂"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Gold",
+                "vi": "Vàng",
+                "e": "💛"
+              }
+            ]
+          },
+          {
+            "w": "Chicken",
+            "chunks": [
+              "Chi",
+              "cken"
+            ],
+            "ipa": "/ˈtʃɪkɪn/",
+            "vi": "Thịt gà",
+            "e": "🍗",
+            "sent": "Yummy chicken!",
+            "related": [
+              {
+                "w": "Wing",
+                "vi": "Cánh gà",
+                "e": "🪽"
+              },
+              {
+                "w": "Cook",
+                "vi": "Nấu",
+                "e": "🍳"
+              },
+              {
+                "w": "Lunch",
+                "vi": "Bữa trưa",
+                "e": "🍱"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              }
+            ]
+          },
+          {
+            "w": "Milk",
+            "chunks": [
+              "Mi",
+              "lk"
+            ],
+            "ipa": "/mɪlk/",
+            "vi": "Sữa",
+            "e": "🥛",
+            "sent": "Drink your milk.",
+            "related": [
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Cow",
+                "vi": "Bò sữa",
+                "e": "🐄"
+              },
+              {
+                "w": "Healthy",
+                "vi": "Khỏe",
+                "e": "💪"
+              },
+              {
+                "w": "Cup",
+                "vi": "Cốc",
+                "e": "☕"
+              }
+            ]
+          },
+          {
+            "w": "Pizza",
+            "chunks": [
+              "Piz",
+              "za"
+            ],
+            "ipa": "/ˈpiːtsə/",
+            "vi": "Bánh Pizza",
+            "e": "🍕",
+            "sent": "A slice of pizza.",
+            "related": [
+              {
+                "w": "Cheese",
+                "vi": "Phô mai",
+                "e": "🧀"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Share",
+                "vi": "Chia sẻ",
+                "e": "🤝"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Pen",
+            "chunks": [
+              "P",
+              "en"
+            ],
+            "ipa": "/pen/",
+            "vi": "Bút mực",
+            "e": "🖊️",
+            "sent": "My blue pen.",
+            "related": [
+              {
+                "w": "Write",
+                "vi": "Viết",
+                "e": "✍️"
+              },
+              {
+                "w": "Ink",
+                "vi": "Mực",
+                "e": "💧"
+              },
+              {
+                "w": "Blue",
+                "vi": "Xanh",
+                "e": "🔵"
+              },
+              {
+                "w": "Desk",
+                "vi": "Bàn",
+                "e": "🖥️"
+              }
+            ]
+          },
+          {
+            "w": "Pencil",
+            "chunks": [
+              "Pen",
+              "cil"
+            ],
+            "ipa": "/ˈpensl/",
+            "vi": "Bút chì",
+            "e": "✏️",
+            "sent": "Draw with a pencil.",
+            "related": [
+              {
+                "w": "Draw",
+                "vi": "Vẽ",
+                "e": "🎨"
+              },
+              {
+                "w": "Sharp",
+                "vi": "Nhọn",
+                "e": "📐"
+              },
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Eraser",
+                "vi": "Tẩy",
+                "e": "🧼"
+              }
+            ]
+          },
+          {
+            "w": "Red",
+            "chunks": [
+              "R",
+              "ed"
+            ],
+            "ipa": "/red/",
+            "vi": "Màu đỏ",
+            "e": "🔴",
+            "sent": "The apple is red.",
+            "related": [
+              {
+                "w": "Apple",
+                "vi": "Táo",
+                "e": "🍎"
+              },
+              {
+                "w": "Rose",
+                "vi": "Hoa hồng",
+                "e": "🌹"
+              },
+              {
+                "w": "Heart",
+                "vi": "Trái tim",
+                "e": "❤️"
+              },
+              {
+                "w": "Bright",
+                "vi": "Rực rỡ",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Bell",
+            "chunks": [
+              "Be",
+              "ll"
+            ],
+            "ipa": "/bel/",
+            "vi": "Chuông lớp",
+            "e": "🔔",
+            "sent": "Ring the bell!",
+            "related": [
+              {
+                "w": "Ring",
+                "vi": "Rung",
+                "e": "🔊"
+              },
+              {
+                "w": "Gold",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Break",
+                "vi": "Ra chơi",
+                "e": "⚽"
+              },
+              {
+                "w": "Loud",
+                "vi": "To",
+                "e": "📣"
+              }
+            ]
+          },
+          {
+            "w": "Eraser",
+            "chunks": [
+              "E",
+              "ra",
+              "ser"
+            ],
+            "ipa": "/ɪˈreɪsər/",
+            "vi": "Cục tẩy",
+            "e": "🧼",
+            "sent": "Use an eraser.",
+            "related": [
+              {
+                "w": "Clean",
+                "vi": "Xóa sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Mistake",
+                "vi": "Lỗi sai",
+                "e": "❌"
+              },
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "Pink",
+                "vi": "Hồng",
+                "e": "🌸"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Ruler",
+            "chunks": [
+              "Ru",
+              "ler"
+            ],
+            "ipa": "/ˈruːlər/",
+            "vi": "Thước kẻ",
+            "e": "📏",
+            "sent": "A long ruler.",
+            "related": [
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              },
+              {
+                "w": "Line",
+                "vi": "Đường thẳng",
+                "e": "➖"
+              },
+              {
+                "w": "Measure",
+                "vi": "Đo",
+                "e": "📐"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh lá",
+                "e": "🟢"
+              }
+            ]
+          },
+          {
+            "w": "Chair",
+            "chunks": [
+              "Ch",
+              "air"
+            ],
+            "ipa": "/tʃer/",
+            "vi": "Cái ghế",
+            "e": "🪑",
+            "sent": "Sit on the chair.",
+            "related": [
+              {
+                "w": "Sit",
+                "vi": "Ngồi",
+                "e": "🧘"
+              },
+              {
+                "w": "Wood",
+                "vi": "Gỗ",
+                "e": "🪵"
+              },
+              {
+                "w": "Legs",
+                "vi": "Chân ghế",
+                "e": "🦵"
+              },
+              {
+                "w": "Room",
+                "vi": "Phòng",
+                "e": "🏫"
+              }
+            ]
+          },
+          {
+            "w": "Board",
+            "chunks": [
+              "Bo",
+              "ard"
+            ],
+            "ipa": "/bɔːrd/",
+            "vi": "Bảng lớp",
+            "e": "🟩",
+            "sent": "Look at the board.",
+            "related": [
+              {
+                "w": "Chalk",
+                "vi": "Phấn",
+                "e": "🖍️"
+              },
+              {
+                "w": "Look",
+                "vi": "Nhìn",
+                "e": "👀"
+              },
+              {
+                "w": "Write",
+                "vi": "Viết",
+                "e": "✍️"
+              },
+              {
+                "w": "Teacher",
+                "vi": "Cô giáo",
+                "e": "👩‍🏫"
+              }
+            ]
+          },
+          {
+            "w": "Crayon",
+            "chunks": [
+              "Cray",
+              "on"
+            ],
+            "ipa": "/ˈkreɪɑːn/",
+            "vi": "Bút sáp màu",
+            "e": "🖍️",
+            "sent": "Color with crayons.",
+            "related": [
+              {
+                "w": "Color",
+                "vi": "Tô màu",
+                "e": "🎨"
+              },
+              {
+                "w": "Rainbow",
+                "vi": "Cầu vồng",
+                "e": "🌈"
+              },
+              {
+                "w": "Box",
+                "vi": "Hộp",
+                "e": "📦"
+              },
+              {
+                "w": "Art",
+                "vi": "Mỹ thuật",
+                "e": "🖼️"
+              }
+            ]
+          },
+          {
+            "w": "Rice",
+            "chunks": [
+              "Ri",
+              "ce"
+            ],
+            "ipa": "/raɪs/",
+            "vi": "Cơm",
+            "e": "🍚",
+            "sent": "I eat rice.",
+            "related": [
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Bát",
+                "e": "🥣"
+              },
+              {
+                "w": "Warm",
+                "vi": "Ấm",
+                "e": "♨️"
+              },
+              {
+                "w": "Dinner",
+                "vi": "Bữa tối",
+                "e": "🍽️"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u12-at-the-lake",
+  "order": 12,
+  "unitLabel": "Unit 12",
+  "emoji": "⛵",
+  "title": "At the Lake",
+  "fullTitle": "Lớp 1 • Unit 12: At the Lake",
+  "subtitle": "Bên hồ nước",
+  "items": [
+    {
+      "id": "lake",
+      "en": "Lake",
+      "audio": "lake",
+      "ipa": "/leɪk/",
+      "vi": "Hồ nước",
+      "emoji": "🏞️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Look at the lake!",
+      "sentVi": "Nhìn hồ nước kìa!"
+    },
+    {
+      "id": "leaf",
+      "en": "Leaf",
+      "audio": "leaf",
+      "ipa": "/liːf/",
+      "vi": "Chiếc lá",
+      "emoji": "🍃",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A green leaf.",
+      "sentVi": "Một chiếc lá xanh."
+    },
+    {
+      "id": "lemons",
+      "en": "Lemons",
+      "audio": "lemon",
+      "ipa": "/ˈlemənz/",
+      "vi": "Quả chanh vàng",
+      "emoji": "🍋",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Look at the lemons!",
+      "sentVi": "Nhìn những quả chanh kìa!"
+    },
+    {
+      "id": "boat",
+      "en": "Boat",
+      "audio": "boat",
+      "ipa": "/boʊt/",
+      "vi": "Con thuyền",
+      "emoji": "⛵",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Row your boat!",
+      "sentVi": "Chèo thuyền nào!"
+    },
+    {
+      "id": "duck",
+      "en": "Duck",
+      "audio": "duck",
+      "ipa": "/dʌk/",
+      "vi": "Con vịt",
+      "emoji": "🦆",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Ducks swim on the lake.",
+      "sentVi": "Vịt bơi trên mặt hồ."
+    },
+    {
+      "id": "lotus",
+      "en": "Lotus",
+      "audio": "lotus",
+      "ipa": "/ˈloʊtəs/",
+      "vi": "Hoa sen",
+      "emoji": "🪷",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Pink lotus flowers.",
+      "sentVi": "Những bông hoa sen hồng."
+    },
+    {
+      "id": "frog",
+      "en": "Frog",
+      "audio": "frog",
+      "ipa": "/frɑːɡ/",
+      "vi": "Con ếch",
+      "emoji": "🐸",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Frog on a leaf!",
+      "sentVi": "Chú ếch trên chiếc lá!"
+    },
+    {
+      "id": "fish",
+      "en": "Fish",
+      "audio": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "Con cá",
+      "emoji": "🐟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Fish in the lake.",
+      "sentVi": "Cá bơi dưới hồ."
+    },
+    {
+      "id": "bridge",
+      "en": "Bridge",
+      "audio": "bridge",
+      "ipa": "/brɪdʒ/",
+      "vi": "Cây cầu",
+      "emoji": "🌉",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Walk over the bridge.",
+      "sentVi": "Đi qua cây cầu."
+    },
+    {
+      "id": "cloud",
+      "en": "Cloud",
+      "audio": "cloud",
+      "ipa": "/klaʊd/",
+      "vi": "Đám mây",
+      "emoji": "☁️",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "White clouds above.",
+      "sentVi": "Mây trắng trên cao."
+    },
+    {
+      "id": "swan",
+      "en": "Swan",
+      "audio": "swan",
+      "ipa": "/swɑːn/",
+      "vi": "Thiên nga",
+      "emoji": "🦢",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "A graceful swan.",
+      "sentVi": "Chú thiên nga duyên dáng."
+    },
+    {
+      "id": "stone",
+      "en": "Stone",
+      "audio": "stone",
+      "ipa": "/stoʊn/",
+      "vi": "Hòn đá",
+      "emoji": "🪨",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Skip a stone on the lake.",
+      "sentVi": "Ném đá thia lia trên hồ."
+    }
+  ],
+  "song": {
+    "title": "Row Row Row Your Boat",
+    "videos": [
+      {
+        "id": "7otAJa3jui8",
+        "label": "🚣 Row Your Boat (Classic)"
+      },
+      {
+        "id": "8RPGN_w5zno",
+        "label": "🎶 Row Your Boat (Noodle)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Row, row, row your "
+          },
+          {
+            "text": "boat",
+            "part": "boat"
+          },
+          {
+            "text": " gently down the "
+          },
+          {
+            "text": "lake",
+            "part": "lake"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Chèo, chèo, chèo nhẹ con thuyền trên mặt hồ!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "leaf",
+            "part": "leaf"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "lemons",
+            "part": "lemons"
+          },
+          {
+            "text": ", and the "
+          },
+          {
+            "text": "duck",
+            "part": "duck"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn chiếc lá, quả chanh và chú vịt kìa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Cảnh Vật Bên Hồ"
+}

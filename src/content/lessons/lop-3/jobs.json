@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "jobs",
+  "order": 12,
+  "unitLabel": "Unit 12",
+  "emoji": "👩‍⚕️",
+  "title": "Jobs",
+  "fullTitle": "Bé Học Nghề Nghiệp (Jobs)",
+  "subtitle": "Nghề nghiệp",
+  "items": [
+    {
+      "id": "teacher",
+      "en": "Teacher",
+      "audio": "teacher",
+      "ipa": "/ˈtiːtʃər/",
+      "vi": "Giáo viên",
+      "emoji": "👩‍🏫",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "My mother is a teacher.",
+      "sentVi": "Mẹ con là giáo viên."
+    },
+    {
+      "id": "doctor",
+      "en": "Doctor",
+      "audio": "doctor",
+      "ipa": "/ˈdɑːktər/",
+      "vi": "Bác sĩ",
+      "emoji": "👨‍⚕️",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The doctor helps sick people.",
+      "sentVi": "Bác sĩ giúp người bị ốm."
+    },
+    {
+      "id": "nurse",
+      "en": "Nurse",
+      "audio": "nurse",
+      "ipa": "/nɜːrs/",
+      "vi": "Y tá",
+      "emoji": "👩‍⚕️",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The nurse is very kind.",
+      "sentVi": "Cô y tá rất tốt bụng."
+    },
+    {
+      "id": "driver",
+      "en": "Driver",
+      "audio": "driver",
+      "ipa": "/ˈdraɪvər/",
+      "vi": "Tài xế / Lái xe",
+      "emoji": "🚕",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "He is a bus driver.",
+      "sentVi": "Chú ấy là tài xế xe buýt."
+    },
+    {
+      "id": "farmer",
+      "en": "Farmer",
+      "audio": "farmer",
+      "ipa": "/ˈfɑːrmər/",
+      "vi": "Nông dân",
+      "emoji": "👨‍🌾",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The farmer grows rice.",
+      "sentVi": "Bác nông dân trồng lúa."
+    },
+    {
+      "id": "worker",
+      "en": "Worker",
+      "audio": "worker",
+      "ipa": "/ˈwɜːrkər/",
+      "vi": "Công nhân",
+      "emoji": "👷",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "The worker builds houses.",
+      "sentVi": "Chú công nhân xây nhà."
+    },
+    {
+      "id": "cook",
+      "en": "Cook",
+      "audio": "cook",
+      "ipa": "/kʊk/",
+      "vi": "Đầu bếp",
+      "emoji": "👨‍🍳",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The cook makes yummy food.",
+      "sentVi": "Đầu bếp nấu đồ ăn ngon."
+    },
+    {
+      "id": "singer",
+      "en": "Singer",
+      "audio": "singer",
+      "ipa": "/ˈsɪŋər/",
+      "vi": "Ca sĩ",
+      "emoji": "🎤",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "She is a great singer.",
+      "sentVi": "Cô ấy là một ca sĩ tuyệt vời."
+    },
+    {
+      "id": "firefighter",
+      "en": "Firefighter",
+      "audio": "firefighter",
+      "ipa": "/ˈfaɪərfaɪtər/",
+      "vi": "Lính cứu hỏa",
+      "emoji": "👨‍🚒",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Firefighters are brave.",
+      "sentVi": "Các chú lính cứu hỏa rất dũng cảm."
+    },
+    {
+      "id": "police",
+      "en": "Police Officer",
+      "audio": "police",
+      "ipa": "/pəˈliːs ˈɔːfɪsər/",
+      "vi": "Cảnh sát",
+      "emoji": "👮",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The police officer keeps us safe.",
+      "sentVi": "Chú cảnh sát bảo vệ chúng ta."
+    },
+    {
+      "id": "pilot",
+      "en": "Pilot",
+      "audio": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "vi": "Phi công",
+      "emoji": "👨‍✈️",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "A pilot flies a plane.",
+      "sentVi": "Phi công lái máy bay."
+    },
+    {
+      "id": "artist",
+      "en": "Artist",
+      "audio": "artist",
+      "ipa": "/ˈɑːrtɪst/",
+      "vi": "Họa sĩ",
+      "emoji": "👩‍🎨",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The artist paints pictures.",
+      "sentVi": "Họa sĩ vẽ những bức tranh."
+    }
+  ],
+  "song": {
+    "title": "When I Grow Up & Jobs Song",
+    "videos": [
+      {
+        "id": "5rdlXji2jR0",
+        "label": "🌟 When I Grow Up"
+      },
+      {
+        "id": "ckKQclquAXU",
+        "label": "🎶 Jobs Song (Fun Kids)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "When I grow up, I want to be a "
+          },
+          {
+            "text": "teacher",
+            "part": "teacher"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "doctor",
+            "part": "doctor"
+          },
+          {
+            "text": ", or a "
+          },
+          {
+            "text": "pilot",
+            "part": "pilot"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Khi lớn lên, mình muốn làm giáo viên, bác sĩ, hoặc phi công!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Maybe a "
+          },
+          {
+            "text": "firefighter",
+            "part": "firefighter"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "cook",
+            "part": "cook"
+          },
+          {
+            "text": ", or an "
+          },
+          {
+            "text": "artist",
+            "part": "artist"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Có thể là lính cứu hỏa, đầu bếp, hoặc họa sĩ!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Nghề Nghiệp"
+}

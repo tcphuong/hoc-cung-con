@@ -1,0 +1,141 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../layouts/AppLayout.astro';
+import { GRADES, getSubject } from '../lib/curriculum';
+
+const [lessons, reinforcements, workbooks, examSets] = await Promise.all([
+  getCollection('lessons'),
+  getCollection('reinforcements'),
+  getCollection('workbooks'),
+  getCollection('exams'),
+]);
+
+const gradeSummaries = GRADES.map((g) => {
+  const gLessons = lessons.filter((x) => x.data.grade === g.slug);
+  const gReinf = reinforcements.filter((x) => x.data.grade === g.slug);
+  const gWorkbooks = workbooks.filter((x) => x.data.grade === g.slug);
+  const gExams = examSets.filter((x) => x.data.grade === g.slug);
+
+  const subjectSet = new Set<string>([
+    ...gLessons.map((x) => x.data.subject),
+    ...gReinf.map((x) => x.data.subject),
+    ...gWorkbooks.map((x) => x.data.subject),
+    ...gExams.map((x) => x.data.subject),
+  ]);
+  const subjects = [...subjectSet]
+    .map((slug) => getSubject(slug))
+    .sort((a, b) => a.order - b.order);
+
+  const totalExamCount = gExams.reduce((sum, s) => sum + s.data.exams.length, 0);
+
+  return {
+    ...g,
+    subjects,
+    lessonCount: gLessons.length,
+    reinfCount: gReinf.length,
+    workbookCount: gWorkbooks.length,
+    examCount: totalExamCount,
+  };
+});
+
+const lop3Exams = examSets
+  .filter((x) => x.data.grade === 'lop-3')
+  .sort((a, b) => a.data.order - b.data.order);
+---
+
+<AppLayout title="Học Cùng Con">
+  <!-- Hero -->
+  <section class="bg-white/95 border border-sky-100 rounded-3xl shadow-sm p-5 sm:p-8 mb-6 relative overflow-hidden">
+    <div class="relative z-10 max-w-2xl">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-700 text-xs font-extrabold mb-3">
+        ✨ Nền tảng học tập tiểu học • Cài PWA dùng Offline
+      </span>
+      <h1 class="font-display text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+        Hôm nay bé muốn học môn gì nào?
+      </h1>
+      <p class="text-sm sm:text-base text-slate-600 mt-2">
+        Chọn đúng lớp của bé để học từ vựng Tiếng Anh chuẩn giọng Mỹ (Nữ &amp; Nam), luyện viết 4-trong-1, làm sách bài tập và ôn thi các môn Kết nối tri thức.
+      </p>
+    </div>
+  </section>
+
+  <!-- Grade Cards -->
+  <section aria-labelledby="chon-lop" class="mb-8">
+    <h2 id="chon-lop" class="font-display text-xl font-black text-slate-900 mb-3">
+      🎒 Chọn lớp học
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {gradeSummaries.map((g) => (
+        <a
+          href={`/${g.slug}/`}
+          class="group bg-white/95 border-2 border-sky-100 hover:border-sky-400 rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4"
+        >
+          <div class="flex items-start gap-4">
+            <div class={`w-14 h-14 rounded-2xl bg-gradient-to-br ${g.accentFrom} ${g.accentTo} text-white flex items-center justify-center text-3xl shadow-sm shrink-0 group-hover:scale-105 transition`}>
+              {g.emoji}
+            </div>
+            <div>
+              <h3 class="font-display text-2xl font-black text-slate-900 group-hover:text-sky-600 transition">
+                {g.label}
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">{g.tagline}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            {g.subjects.map((sub) => (
+              <span class="px-2.5 py-1 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-700">
+                {sub.emoji} {sub.name}
+              </span>
+            ))}
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-500">
+            <div class="flex flex-wrap gap-3">
+              {g.lessonCount > 0 && <span>📚 {g.lessonCount} bài học</span>}
+              {g.reinfCount > 0 && <span>🚀 {g.reinfCount} tăng cường</span>}
+              {g.workbookCount > 0 && <span>📘 Sách bài tập</span>}
+              {g.examCount > 0 && <span>📝 {g.examCount} đề ôn thi</span>}
+            </div>
+            <span class="text-sky-600 font-extrabold group-hover:translate-x-0.5 transition">
+              Vào học →
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Quick Access: Grade 3 Semester 1 Exams -->
+  <section aria-labelledby="on-tap-nhanh" class="mb-6">
+    <div class="flex items-center justify-between gap-2 mb-3">
+      <h2 id="on-tap-nhanh" class="font-display text-xl font-black text-slate-900">
+        📝 Ôn thi Học kỳ 1 · Lớp 3 (Kết nối tri thức)
+      </h2>
+      <a href="/lop-3/" class="text-xs font-extrabold text-sky-600 hover:underline">
+        Xem tất cả Lớp 3 →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      {lop3Exams.map((ex) => (
+        <a
+          href={`/lop-3/${ex.data.subject}/on-tap/${ex.data.termSlug}/`}
+          class="bg-white/95 border border-slate-200 hover:border-sky-400 rounded-2xl p-4 shadow-2xs hover:shadow-sm transition flex items-start gap-3 group"
+        >
+          <span class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-2xl shrink-0">
+            {ex.data.emoji}
+          </span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-sky-600">{ex.data.badge}</div>
+            <div class="font-display text-base font-black text-slate-900 group-hover:text-sky-600 truncate">
+              {getSubject(ex.data.subject).name}
+            </div>
+            <div class="text-xs text-slate-500 mt-0.5">
+              {ex.data.exams.length} đề chấm điểm tự động
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</AppLayout>

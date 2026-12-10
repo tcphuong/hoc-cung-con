@@ -1,0 +1,1240 @@
+{
+  "grade": "lop-3",
+  "subject": "tu-nhien-xa-hoi",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tự nhiên & Xã hội Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Chủ đề 1–3 · KNTT",
+  "description": "Gia đình, phòng cháy 114, trường học, cộng đồng địa phương",
+  "emoji": "🌿",
+  "theme": "emerald",
+  "order": 4,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Chủ đề Gia đình & Phòng tránh hỏa hoạn",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Chủ đề 1 TNXH 3 KNTT",
+      "questions": [
+        {
+          "id": "tn1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Những người họ hàng thuộc bên nội là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ông bà sinh ra mẹ, anh chị em ruột của mẹ."
+            },
+            {
+              "key": "B",
+              "text": "Ông bà sinh ra bố, anh chị em ruột của bố và con của họ."
+            },
+            {
+              "key": "C",
+              "text": "Bạn bè thân thiết của bố mẹ."
+            },
+            {
+              "key": "D",
+              "text": "Hàng xóm sống cạnh nhà."
+            }
+          ],
+          "answer": "B",
+          "explain": "Họ nội gồm ông bà sinh ra bố và anh chị em ruột của bố cùng các con của họ."
+        },
+        {
+          "id": "tn1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi phát hiện xảy ra hỏa hoạn (cháy) ở nhà, số điện thoại khẩn cấp cần gọi ngay là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "113"
+            },
+            {
+              "key": "B",
+              "text": "114"
+            },
+            {
+              "key": "C",
+              "text": "115"
+            },
+            {
+              "key": "D",
+              "text": "111"
+            }
+          ],
+          "answer": "B",
+          "explain": "114 là số điện thoại Cảnh sát Phòng cháy chữa cháy và Cứu nạn cứu hộ (113: Công an, 115: Cấp cứu, 111: Bảo vệ trẻ em)."
+        },
+        {
+          "id": "tn1_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về cách giữ vệ sinh xung quanh nhà:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quét dọn sân, khơi thông cống rãnh để muỗi không sinh sản.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Đổ rác thải sinh hoạt bừa bãi ra bụi cây gần nhà.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Phân loại rác và bỏ rác đúng nơi quy định.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Dọn dẹp chuồng trại vật nuôi sạch sẽ, cách xa nơi ở.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Giữ vệ sinh xung quanh nhà giúp phòng tránh dịch bệnh, không xả rác bừa bãi."
+        },
+        {
+          "id": "tn1_q4",
+          "num": 4,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp trình tự các bước xử lí an toàn khi nhà bị cháy có nhiều khói (1 → 4):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gọi to báo người lớn xung quanh hoặc gọi 114 khi ra nơi an toàn.",
+              "answer": "4"
+            },
+            {
+              "id": "b",
+              "text": "Bình tĩnh, không trốn trong gầm giường hay tủ quần áo.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Cúi thấp người hoặc bò sát mặt sàn theo lối thoát hiểm ra ngoài.",
+              "answer": "3"
+            },
+            {
+              "id": "d",
+              "text": "Dùng khăn ẩm che mũi, miệng để hạn chế hít phải khói độc.",
+              "answer": "2"
+            }
+          ],
+          "explain": "Bình tĩnh (1) → Che mũi miệng bằng khăn ẩm (2) → Cúi thấp theo lối thoát hiểm (3) → Báo người lớn / gọi 114 (4)."
+        },
+        {
+          "id": "tn1_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối các cách gọi người thân trong gia đình cho đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Anh trai của bố"
+            },
+            {
+              "id": "2",
+              "label": "2. Em trai của bố"
+            },
+            {
+              "id": "3",
+              "label": "3. Anh/em trai của mẹ"
+            },
+            {
+              "id": "4",
+              "label": "4. Chị/em gái của mẹ"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Cậu"
+            },
+            {
+              "id": "b",
+              "label": "b. Bác"
+            },
+            {
+              "id": "c",
+              "label": "c. Dì"
+            },
+            {
+              "id": "d",
+              "label": "d. Chú"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "d",
+            "3": "a",
+            "4": "c"
+          },
+          "explain": "Miền Bắc thường gọi: anh trai bố là bác, em trai bố là chú, anh/em trai mẹ là cậu, chị/em gái mẹ là dì."
+        },
+        {
+          "id": "tn1_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền từ thích hợp về phòng tránh hỏa hoạn khi ở nhà:",
+          "wordBank": [
+            "bật lửa",
+            "thang máy",
+            "ngắt",
+            "dễ cháy"
+          ],
+          "parts": [
+            "Không chơi nghịch diêm, ",
+            {
+              "blankIndex": 0,
+              "answer": "bật lửa"
+            },
+            ". Không để các đồ vật ",
+            {
+              "blankIndex": 1,
+              "answer": "dễ cháy"
+            },
+            " gần bếp ga, ổ điện. Khi thoát hiểm ở nhà cao tầng có cháy, tuyệt đối không đi ",
+            {
+              "blankIndex": 2,
+              "answer": "thang máy"
+            },
+            " mà đi cầu thang bộ."
+          ],
+          "explain": "Không nghịch bật lửa, để vật dễ cháy xa nguồn nhiệt, không dùng thang máy khi có cháy."
+        },
+        {
+          "id": "tn1_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những việc làm thể hiện tình cảm, sự gắn bó với họ hàng và gia đình:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Ghi nhớ và chúc mừng ngày sinh nhật, ngày kỉ niệm của ông bà, bố mẹ.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Thăm hỏi, giúp đỡ ông bà và họ hàng khi có việc hoặc lúc ốm đau.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Cãi lời ông bà và không chào hỏi cô bác khi đến chơi.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Chụp ảnh, lưu giữ kỉ niệm đẹp trong những ngày họp mặt gia đình.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Chỉ quan tâm đến người bên nội, không thân thiết với người bên ngoại.",
+              "correct": false
+            },
+            {
+              "id": "6",
+              "text": "Cùng bố mẹ dọn dẹp nhà cửa sạch sẽ đón Tết, ngày giỗ.",
+              "correct": true
+            }
+          ],
+          "explain": "Cả họ nội và họ ngoại đều là người thân ruột thịt, cần lễ phép, yêu thương và quan tâm lẫn nhau."
+        },
+        {
+          "id": "tn1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Xử lí tình huống:",
+          "subPrompt": "Nếu ở nhà em nhìn thấy em nhỏ đang định nghịch hộp diêm và giấy gần bếp ga, em sẽ làm gì? Vì sao?",
+          "sampleAnswer": "• Em sẽ nhanh chóng ngăn em nhỏ lại, cất hộp diêm lên chỗ cao ngoài tầm với của em.\n• Giải thích nhẹ nhàng cho em hiểu nghịch lửa rất nguy hiểm, dễ gây bỏng và cháy nhà.\n• Báo lại với bố mẹ hoặc người lớn trong nhà để nhắc nhở và bảo quản diêm, bật lửa an toàn.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Chủ đề Trường học",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Chủ đề 2 TNXH 3 KNTT",
+      "questions": [
+        {
+          "id": "tn2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Hoạt động nào dưới đây là hoạt động KẾT NỐI VỚI CỘNG ĐỒNG của nhà trường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quyên góp sách vở, áo ấm ủng hộ học sinh vùng lũ lụt."
+            },
+            {
+              "key": "B",
+              "text": "Chép bài của bạn trong giờ kiểm tra."
+            },
+            {
+              "key": "C",
+              "text": "Chạy nhảy trên bàn học."
+            },
+            {
+              "key": "D",
+              "text": "Xả rác ra sân trường."
+            }
+          ],
+          "answer": "A",
+          "explain": "Quyên góp sách vở, áo ấm ủng hộ đồng bào/học sinh vùng khó khăn là hoạt động kết nối nhà trường với cộng đồng."
+        },
+        {
+          "id": "tn2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Để tìm hiểu về truyền thống nhà trường, em có thể hỏi hoặc xem ở đâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phòng truyền thống của trường, thầy cô giáo, bảng tin nhà trường."
+            },
+            {
+              "key": "B",
+              "text": "Xem các video trò chơi điện tử."
+            },
+            {
+              "key": "C",
+              "text": "Hỏi người đi đường không quen biết."
+            },
+            {
+              "key": "D",
+              "text": "Xem thực đơn ở căng-tin."
+            }
+          ],
+          "answer": "A",
+          "explain": "Phòng truyền thống, thư viện, website nhà trường và thầy cô là nguồn chính xác về truyền thống trường em."
+        },
+        {
+          "id": "tn2_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về giữ an toàn và vệ sinh ở trường:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trượt theo tay vịn cầu thang để xuống sân nhanh hơn.",
+              "answer": "S"
+            },
+            {
+              "id": "b",
+              "text": "Không trèo cây, leo lan can tầng cao.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Đi vệ sinh đúng nơi quy định và xả nước, rửa tay sạch sau khi đi.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Chơi ném đá, đẩy bạn ở sân trường.",
+              "answer": "S"
+            }
+          ],
+          "explain": "Trượt tay vịn cầu thang và ném đá rất nguy hiểm dễ gây tai nạn; giữ vệ sinh chung là việc nên làm."
+        },
+        {
+          "id": "tn2_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối khu vực ở trường với việc cần làm để giữ sạch đẹp và an toàn:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Lớp học"
+            },
+            {
+              "id": "2",
+              "label": "2. Sân trường, vườn trường"
+            },
+            {
+              "id": "3",
+              "label": "3. Nhà vệ sinh"
+            },
+            {
+              "id": "4",
+              "label": "4. Cầu thang, hành lang"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Không chạy xô đẩy, đi nhẹ nói khẽ"
+            },
+            {
+              "id": "b",
+              "label": "b. Giữ bồn rửa sạch, xả nước đúng quy định"
+            },
+            {
+              "id": "c",
+              "label": "c. Lau bảng, kê bàn ghế thẳng hàng, không vẽ bậy"
+            },
+            {
+              "id": "d",
+              "label": "d. Tưới cây, không bẻ cành, bỏ rác vào thùng"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "b",
+            "4": "a"
+          },
+          "explain": "Mỗi khu vực có quy tắc giữ vệ sinh và an toàn riêng: 1-c, 2-d, 3-b, 4-a."
+        },
+        {
+          "id": "tn2_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1,
+          "text": "Hoàn thành câu nói về truyền thống trường em:",
+          "wordBank": [
+            "tự hào",
+            "cố gắng",
+            "truyền thống",
+            "thầy cô"
+          ],
+          "parts": [
+            "Mỗi ngôi trường đều có những ",
+            {
+              "blankIndex": 0,
+              "answer": "truyền thống"
+            },
+            " tốt đẹp như hiếu học, kính trọng ",
+            {
+              "blankIndex": 1,
+              "answer": "thầy cô"
+            },
+            ", đoàn kết giúp đỡ bạn bè. Chúng em luôn ",
+            {
+              "blankIndex": 2,
+              "answer": "tự hào"
+            },
+            " và ",
+            {
+              "blankIndex": 3,
+              "answer": "cố gắng"
+            },
+            " rèn luyện để tiếp nối truyền thống đó."
+          ],
+          "explain": "Thứ tự: truyền thống, thầy cô, tự hào, cố gắng."
+        },
+        {
+          "id": "tn2_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi làm vệ sinh lớp học, bạn học sinh cần lưu ý điều gì để an toàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trèo lên bệ cửa sổ cao một mình để lau kính bên ngoài."
+            },
+            {
+              "key": "B",
+              "text": "Đeo khẩu trang khi quét bụi, không đùa nghịch bằng cán chổi."
+            },
+            {
+              "key": "C",
+              "text": "Dùng tay ướt rút dây cắm quạt trần."
+            },
+            {
+              "key": "D",
+              "text": "Đổ nước lênh láng khắp sàn lớp học."
+            }
+          ],
+          "answer": "B",
+          "explain": "Đeo khẩu trang tránh hít bụi và không nghịch chổi là cách giữ an toàn khi trực nhật."
+        },
+        {
+          "id": "tn2_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn các hoạt động kết nối với cộng đồng mà học sinh lớp 3 có thể tham gia:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Thăm hỏi các gia đình thương binh, liệt sĩ ở địa phương.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Trồng cây xanh, dọn vệ sinh đường phố cùng khu dân cư.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Vứt vỏ bánh kẹo ra công viên sau buổi dã ngoại.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Quyên góp truyện hay gửi tặng thư viện vùng cao.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Tham gia tuyên truyền bảo vệ môi trường bằng tranh vẽ.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "La hét ầm ĩ khi đi tham quan bảo tàng.",
+              "correct": false
+            }
+          ],
+          "explain": "Học sinh có thể thăm hỏi người có công, trồng cây, quyên góp sách, vẽ tranh tuyên truyền bảo vệ môi trường."
+        },
+        {
+          "id": "tn2_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi tự luận:",
+          "subPrompt": "Hãy nêu 2 việc em có thể làm để giữ an toàn và 2 việc để giữ vệ sinh ở trường học.",
+          "sampleAnswer": "• Giữ an toàn: (1) Không chạy nhảy xô đẩy nhau ở cầu thang, hành lang; (2) Không trèo cây hay leo lan can tầng cao.\n• Giữ vệ sinh: (1) Bỏ rác đúng nơi quy định, không xả rác ra sân trường; (2) Trực nhật quét lớp sạch sẽ, đi vệ sinh đúng chỗ và rửa tay bằng xà phòng.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Chủ đề Cộng đồng địa phương",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Sản xuất nông nghiệp, thủ công, công nghiệp",
+      "questions": [
+        {
+          "id": "tn3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Hoạt động nào sau đây thuộc sản xuất NÔNG NGHIỆP?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lắp ráp ô tô trong nhà máy"
+            },
+            {
+              "key": "B",
+              "text": "Trồng lúa, nuôi cá, chăn nuôi gia súc"
+            },
+            {
+              "key": "C",
+              "text": "Đan rổ rá bằng tre nứa"
+            },
+            {
+              "key": "D",
+              "text": "Sản xuất xi măng"
+            }
+          ],
+          "answer": "B",
+          "explain": "Trồng trọt, chăn nuôi, nuôi trồng thủy sản, trồng rừng là hoạt động sản xuất nông nghiệp."
+        },
+        {
+          "id": "tn3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nghề làm gốm Bát Tràng, dệt lụa Vạn Phúc, làm nón lá thuộc nhóm hoạt động nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sản xuất công nghiệp nặng"
+            },
+            {
+              "key": "B",
+              "text": "Sản xuất thủ công"
+            },
+            {
+              "key": "C",
+              "text": "Khai thác khoáng sản"
+            },
+            {
+              "key": "D",
+              "text": "Chăn nuôi gia cầm"
+            }
+          ],
+          "answer": "B",
+          "explain": "Làm gốm, dệt lụa, đan lát, làm nón là các nghề thủ công truyền thống."
+        },
+        {
+          "id": "tn3_q3",
+          "num": 3,
+          "type": "match",
+          "points": 1,
+          "text": "Nối sản phẩm với hoạt động sản xuất tương ứng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Gạo, rau xanh, thịt, trứng"
+            },
+            {
+              "id": "2",
+              "label": "2. Bình gốm sứ vẽ tay, rổ tre"
+            },
+            {
+              "id": "3",
+              "label": "3. Xe máy, ti-vi, thép xây dựng"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Sản xuất công nghiệp"
+            },
+            {
+              "id": "b",
+              "label": "b. Sản xuất nông nghiệp"
+            },
+            {
+              "id": "c",
+              "label": "c. Sản xuất thủ công"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "c",
+            "3": "a"
+          },
+          "explain": "1-b (nông nghiệp); 2-c (thủ công); 3-a (công nghiệp)."
+        },
+        {
+          "id": "tn3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đâu là CẢNH QUAN THIÊN NHIÊN nổi tiếng của nước ta?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vịnh Hạ Long (Quảng Ninh)"
+            },
+            {
+              "key": "B",
+              "text": "Văn Miếu – Quốc Tử Giám"
+            },
+            {
+              "key": "C",
+              "text": "Nhà máy thủy điện Hòa Bình"
+            },
+            {
+              "key": "D",
+              "text": "Bến Nhà Rồng"
+            }
+          ],
+          "answer": "A",
+          "explain": "Vịnh Hạ Long là cảnh quan thiên nhiên; Văn Miếu và Bến Nhà Rồng là di tích lịch sử – văn hóa."
+        },
+        {
+          "id": "tn3_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) khi đi tham quan di tích lịch sử – văn hóa:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ăn mặc lịch sự, đi nhẹ nói khẽ ở nơi tôn nghiêm.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Khắc tên mình lên tường hoặc bia đá cổ để làm kỉ niệm.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Không tự ý chạm tay vào các hiện vật trưng bày.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Nghe lời hướng dẫn viên và giữ vệ sinh chung.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Không vẽ bậy, khắc tên hay chạm vào hiện vật để bảo vệ di tích lịch sử – văn hóa."
+        },
+        {
+          "id": "tn3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn từ thích hợp để hoàn thành đoạn thông tin:",
+          "wordBank": [
+            "lương thực",
+            "máy móc",
+            "lịch sử",
+            "tiết kiệm"
+          ],
+          "parts": [
+            "Sản xuất nông nghiệp cung cấp ",
+            {
+              "blankIndex": 0,
+              "answer": "lương thực"
+            },
+            ", thực phẩm cho cuộc sống hằng ngày. Sản xuất công nghiệp dùng ",
+            {
+              "blankIndex": 1,
+              "answer": "máy móc"
+            },
+            " hiện đại tạo ra nhiều sản phẩm phục vụ đời sống. Chúng ta cần sử dụng ",
+            {
+              "blankIndex": 2,
+              "answer": "tiết kiệm"
+            },
+            " các sản phẩm và biết ơn người lao động."
+          ],
+          "explain": "Thứ tự: lương thực, máy móc, tiết kiệm."
+        },
+        {
+          "id": "tn3_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những việc làm góp phần bảo vệ di tích lịch sử – văn hóa và cảnh quan thiên nhiên:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Không vứt rác xuống sông, hồ, bãi biển hay khu di tích.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Nhắc nhở bạn bè không giẫm lên thảm cỏ, bẻ hoa trong công viên.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Bẻ nhũ đá trong hang động đem về làm đồ chơi.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Tham gia ngày hội dọn rác làm sạch cảnh quan địa phương.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Giới thiệu vẻ đẹp quê hương với bạn bè gần xa.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Nô đùa, trèo lên tượng đài trong khu tưởng niệm.",
+              "correct": false
+            }
+          ],
+          "explain": "Bảo vệ di tích và cảnh quan bằng cách giữ vệ sinh, không phá hoại hiện vật, cây cối và quảng bá nét đẹp địa phương."
+        },
+        {
+          "id": "tn3_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi tự luận:",
+          "subPrompt": "Kể tên 1 hoạt động sản xuất (nông nghiệp, thủ công hoặc công nghiệp) ở địa phương em hoặc em biết, và cho biết ích lợi của sản phẩm đó.",
+          "sampleAnswer": "• Hoạt động sản xuất: Trồng lúa nước (sản xuất nông nghiệp) ở quê em.\n• Sản phẩm: Hạt thóc, gạo.\n• Ích lợi: Cung cấp lương thực hằng ngày cho gia đình và mọi người, góp phần xuất khẩu gạo.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Tổng hợp Kiến thức & Kỹ năng An toàn",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Ôn tập Gia đình – Trường học – Địa phương",
+      "questions": [
+        {
+          "id": "tn4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Chất nào sau đây có thể gây cháy nổ cao nếu để gần nguồn lửa?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xăng, dầu, khí ga"
+            },
+            {
+              "key": "B",
+              "text": "Nước lọc"
+            },
+            {
+              "key": "C",
+              "text": "Cát sạch"
+            },
+            {
+              "key": "D",
+              "text": "Đất sét ẩm"
+            }
+          ],
+          "answer": "A",
+          "explain": "Xăng, dầu, khí ga là các chất rất dễ cháy nổ khi gặp tia lửa hoặc nhiệt độ cao."
+        },
+        {
+          "id": "tn4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nếu chẳng may bị bén lửa vào quần áo, việc ĐẦU TIÊN em cần làm là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chạy thật nhanh ra ngoài gió"
+            },
+            {
+              "key": "B",
+              "text": "Dừng lại, nằm xuống đất, dùng tay che mặt và lăn qua lăn lại để dập lửa"
+            },
+            {
+              "key": "C",
+              "text": "Chui vào trong tủ quần áo"
+            },
+            {
+              "key": "D",
+              "text": "Đứng yên không cử động"
+            }
+          ],
+          "answer": "B",
+          "explain": "Chạy trong gió làm lửa bùng to hơn; cần dừng lại, nằm xuống che mặt và lăn qua lăn lại (Stop, Drop, and Roll)."
+        },
+        {
+          "id": "tn4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Môi trường xung quanh nhà ô nhiễm (nước đọng, rác thải, bụi bẩn) dễ gây ra bệnh gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sốt xuất huyết, tiêu chảy, các bệnh đường hô hấp"
+            },
+            {
+              "key": "B",
+              "text": "Cận thị do đọc thiếu sáng"
+            },
+            {
+              "key": "C",
+              "text": "Gãy tay chân"
+            },
+            {
+              "key": "D",
+              "text": "Không ảnh hưởng gì"
+            }
+          ],
+          "answer": "A",
+          "explain": "Nước đọng sinh muỗi gây sốt xuất huyết; rác thải và bụi bẩn gây tiêu chảy, viêm họng, hô hấp."
+        },
+        {
+          "id": "tn4_q4",
+          "num": 4,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Họ ngoại gồm ông bà ngoại, bác, cậu, dì là anh chị em ruột của mẹ.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Trẻ em lớp 3 còn nhỏ nên không cần biết số điện thoại người thân.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Phân loại rác giúp tái chế nhựa, giấy và giảm ô nhiễm môi trường.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Nhà máy sản xuất sữa là hoạt động sản xuất công nghiệp.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Học sinh lớp 3 cần nhớ số điện thoại bố mẹ và các số khẩn cấp 113, 114, 115."
+        },
+        {
+          "id": "tn4_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối tên di tích/cảnh quan với địa phương tương ứng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Hồ Hoàn Kiếm, Văn Miếu"
+            },
+            {
+              "id": "2",
+              "label": "2. Vịnh Hạ Long"
+            },
+            {
+              "id": "3",
+              "label": "3. Cố đô Huế"
+            },
+            {
+              "id": "4",
+              "label": "4. Địa đạo Củ Chi, Bến Nhà Rồng"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Quảng Ninh"
+            },
+            {
+              "id": "b",
+              "label": "b. Thành phố Hồ Chí Minh"
+            },
+            {
+              "id": "c",
+              "label": "c. Thủ đô Hà Nội"
+            },
+            {
+              "id": "d",
+              "label": "d. Thừa Thiên Huế"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "a",
+            "3": "d",
+            "4": "b"
+          },
+          "explain": "1-c (Hà Nội), 2-a (Quảng Ninh), 3-d (Huế), 4-b (TP.HCM)."
+        },
+        {
+          "id": "tn4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn từ điền vào quy tắc tiết kiệm và giữ sạch:",
+          "wordBank": [
+            "thức ăn",
+            "đồ chơi",
+            "sách vở",
+            "xà phòng"
+          ],
+          "parts": [
+            "Khi ăn cơm, không lấy thừa làm lãng phí ",
+            {
+              "blankIndex": 0,
+              "answer": "thức ăn"
+            },
+            ". Sau khi học xong, giữ gìn ",
+            {
+              "blankIndex": 1,
+              "answer": "sách vở"
+            },
+            " cẩn thận để tái sử dụng hoặc tặng bạn. Luôn rửa tay bằng ",
+            {
+              "blankIndex": 2,
+              "answer": "xà phòng"
+            },
+            " trước khi ăn và sau khi đi vệ sinh."
+          ],
+          "explain": "Thứ tự: thức ăn, sách vở, xà phòng."
+        },
+        {
+          "id": "tn4_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Xử lí tình huống ở trường:",
+          "subPrompt": "Giờ ra chơi, em thấy hai bạn lớp khác đang trèo lên lan can ban công tầng 2 để nhìn xuống sân. Em sẽ làm gì?",
+          "sampleAnswer": "• Em sẽ lập tức nhắc nhở nhẹ nhàng nhưng dứt khoát hai bạn xuống ngay vì đứng trên lan can tầng 2 rất dễ trượt chân ngã nguy hiểm.\n• Nếu các bạn không nghe, em chạy ngay đi báo cô giáo hoặc bác bảo vệ gần nhất để can ngăn kịp thời.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "tn4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Kể tên và nêu ý nghĩa:",
+          "subPrompt": "Hãy kể tên 2 ngày kỉ niệm quan trọng của gia đình em và cho biết gia đình em thường làm gì vào những ngày đó.",
+          "sampleAnswer": "• Ngày Tết Nguyên đán: Cả gia đình dọn dẹp nhà cửa, sum họp chúc Tết ông bà, bố mẹ.\n• Ngày sinh nhật của ông/bà hoặc ngày cưới bố mẹ: Mọi người cùng ăn bữa cơm ấm cúng, tặng hoa, lời chúc và chụp ảnh lưu niệm.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đề thi thử Cuối Học Kì 1",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Ôn tập toàn diện Học kì 1",
+      "questions": [
+        {
+          "id": "tn5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Trong gia đình, ai là người đứng đầu hàng thứ nhất theo sơ đồ họ hàng 3 thế hệ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ông bà"
+            },
+            {
+              "key": "B",
+              "text": "Bố mẹ"
+            },
+            {
+              "key": "C",
+              "text": "Các con"
+            },
+            {
+              "key": "D",
+              "text": "Các cháu"
+            }
+          ],
+          "answer": "A",
+          "explain": "Trong gia đình 3 thế hệ: Thế hệ 1 là ông bà, thế hệ 2 là bố mẹ (cô, chú, bác, cậu, dì), thế hệ 3 là con cháu."
+        },
+        {
+          "id": "tn5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Ngửi thấy mùi ga nồng nặc trong bếp, hành động NGUY HIỂM tuyệt đối KHÔNG ĐƯỢC làm là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mở hết các cửa sổ, cửa ra vào cho thoáng khí"
+            },
+            {
+              "key": "B",
+              "text": "Bật công tắc đèn điện hoặc bật bếp thử xem có cháy không"
+            },
+            {
+              "key": "C",
+              "text": "Khóa van bình ga và chạy ra ngoài gọi người lớn"
+            },
+            {
+              "key": "D",
+              "text": "Báo ngay cho bố mẹ"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bật công tắc điện hay bật lửa khi rò rỉ ga tạo ra tia lửa điện, gây nổ rất nguy hiểm!"
+        },
+        {
+          "id": "tn5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Việc làm nào thể hiện lòng biết ơn đối với các thầy cô giáo nhân ngày 20/11?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chăm ngoan học giỏi, lễ phép, làm thiệp chúc mừng thầy cô"
+            },
+            {
+              "key": "B",
+              "text": "Nói chuyện riêng trong giờ học"
+            },
+            {
+              "key": "C",
+              "text": "Không làm bài tập về nhà"
+            },
+            {
+              "key": "D",
+              "text": "Đi học muộn"
+            }
+          ],
+          "answer": "A",
+          "explain": "Học tập tốt, lễ phép và gửi lời chúc tốt đẹp là món quà ý nghĩa nhất tặng thầy cô."
+        },
+        {
+          "id": "tn5_q4",
+          "num": 4,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn các hoạt động thuộc sản xuất CÔNG NGHIỆP:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Sản xuất ô tô, xe máy",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Dệt vải bằng máy trong nhà máy",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Cấy lúa trên đồng ruộng",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Chế biến thủy hải sản đóng hộp trong xí nghiệp",
+              "correct": true
+            }
+          ],
+          "explain": "Cấy lúa là sản xuất nông nghiệp; 3 hoạt động còn lại sử dụng dây chuyền nhà máy công nghiệp."
+        },
+        {
+          "id": "tn5_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Nghề đan mây tre thủ công góp phần bảo tồn nét văn hóa truyền thống.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Khi ở trường, nếu thấy vòi nước chảy tràn mà chưa có ai khóa, em cứ bỏ đi vì không phải việc của mình.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Không ăn thức ăn ôi thiu hoặc các loại thuốc không rõ nguồn gốc để phòng tránh ngộ độc.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Mỗi học sinh đều có trách nhiệm giữ gìn truyền thống tốt đẹp của trường mình.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Thấy vòi nước đang chảy tràn cần khóa lại ngay để tiết kiệm nước và giữ khô ráo hành lang."
+        },
+        {
+          "id": "tn5_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền tên các số điện thoại khẩn cấp cho đúng:",
+          "wordBank": [
+            "113",
+            "114",
+            "115",
+            "111"
+          ],
+          "parts": [
+            "• Gọi Công an khi gặp nguy hiểm an ninh: ",
+            {
+              "blankIndex": 0,
+              "answer": "113"
+            },
+            "\n• Gọi Cứu hỏa khi có cháy nổ: ",
+            {
+              "blankIndex": 1,
+              "answer": "114"
+            },
+            "\n• Gọi Cấp cứu y tế khi có người bị nạn: ",
+            {
+              "blankIndex": 2,
+              "answer": "115"
+            },
+            "\n• Tổng đài Quốc gia Bảo vệ Trẻ em: ",
+            {
+              "blankIndex": 3,
+              "answer": "111"
+            }
+          ],
+          "explain": "113 (Công an), 114 (Cứu hỏa), 115 (Cấp cứu), 111 (Bảo vệ trẻ em)."
+        },
+        {
+          "id": "tn5_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Câu hỏi tự luận:",
+          "subPrompt": "Vì sao chúng ta cần phải vệ sinh xung quanh nhà ở sạch sẽ thường xuyên?",
+          "sampleAnswer": "• Giúp không khí xung quanh nhà thoáng mát, trong lành, thơm tho.\n• Ngăn chặn ruồi, muỗi, chuột, gián sinh sôi và trú ngụ.\n• Phòng tránh các bệnh truyền nhiễm (sốt xuất huyết, tiêu chảy, bệnh ngoài da...), bảo vệ sức khỏe cho cả gia đình.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "tn5_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Liên hệ thực tế:",
+          "subPrompt": "Hãy nêu 2 việc em làm để tiết kiệm điện, nước khi sử dụng đồ dùng trong gia đình và nhà trường.",
+          "sampleAnswer": "• Tắt đèn, tắt quạt, tắt ti-vi khi ra khỏi phòng hoặc khi không sử dụng.\n• Khóa chặt vòi nước sau khi rửa tay; không mở vòi nước quá to khi đánh răng, rửa mặt.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

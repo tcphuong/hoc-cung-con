@@ -1,0 +1,100 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../layouts/AppLayout.astro';
+import { GRADES, getSubject } from '../../lib/curriculum';
+
+export function getStaticPaths() {
+  return GRADES.map((g) => ({ params: { grade: g.slug }, props: { gradeInfo: g } }));
+}
+
+const { grade } = Astro.params;
+const { gradeInfo } = Astro.props;
+
+const [lessons, reinforcements, workbooks, examSets] = await Promise.all([
+  getCollection('lessons', (x) => x.data.grade === grade),
+  getCollection('reinforcements', (x) => x.data.grade === grade),
+  getCollection('workbooks', (x) => x.data.grade === grade),
+  getCollection('exams', (x) => x.data.grade === grade),
+]);
+
+const subjectSlugs = new Set<string>([
+  ...lessons.map((x) => x.data.subject),
+  ...reinforcements.map((x) => x.data.subject),
+  ...workbooks.map((x) => x.data.subject),
+  ...examSets.map((x) => x.data.subject),
+]);
+
+const subjects = [...subjectSlugs]
+  .map((slug) => {
+    const info = getSubject(slug);
+    const lCount = lessons.filter((x) => x.data.subject === slug).length;
+    const rCount = reinforcements.filter((x) => x.data.subject === slug).length;
+    const hasWb = workbooks.some((x) => x.data.subject === slug);
+    const eSets = examSets.filter((x) => x.data.subject === slug);
+    const eCount = eSets.reduce((sum, s) => sum + s.data.exams.length, 0);
+    return { info, lCount, rCount, hasWb, eCount };
+  })
+  .sort((a, b) => a.info.order - b.info.order);
+---
+
+<AppLayout title={gradeInfo.label} breadcrumbs={[{ label: gradeInfo.label }]}>
+  <section class="bg-white/95 border border-sky-100 rounded-3xl shadow-sm p-5 sm:p-6 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div class="flex items-center gap-4">
+      <div class={`w-14 h-14 rounded-2xl bg-gradient-to-br ${gradeInfo.accentFrom} ${gradeInfo.accentTo} text-white flex items-center justify-center text-3xl shadow-sm shrink-0`}>
+        {gradeInfo.emoji}
+      </div>
+      <div>
+        <h1 class="font-display text-2xl sm:text-3xl font-black text-slate-900">
+          Chương trình {gradeInfo.label}
+        </h1>
+        <p class="text-xs sm:text-sm text-slate-500 mt-0.5">{gradeInfo.tagline}</p>
+      </div>
+    </div>
+
+    <a
+      href="/offline/"
+      class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-50 border border-sky-200 hover:border-sky-400 text-sky-800 text-xs font-extrabold transition"
+    >
+      ⬇️ Tải offline {gradeInfo.label}
+    </a>
+  </section>
+
+  <section aria-labelledby="mon-hoc">
+    <h2 id="mon-hoc" class="font-display text-xl font-black text-slate-900 mb-3">
+      📚 {subjects.length} môn học
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {subjects.map(({ info, lCount, rCount, hasWb, eCount }) => (
+        <a
+          href={`/${grade}/${info.slug}/`}
+          class="group bg-white/95 border-2 border-slate-200/80 hover:border-sky-400 rounded-3xl p-5 shadow-2xs hover:shadow-md transition flex flex-col justify-between gap-4"
+        >
+          <div class="flex items-start gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+              {info.emoji}
+            </div>
+            <div>
+              <span class="inline-block text-[11px] font-bold text-sky-700 bg-sky-50 border border-sky-100 rounded-md px-2 py-0.5 mb-1">
+                {info.badge}
+              </span>
+              <h3 class="font-display text-xl font-black text-slate-900 group-hover:text-sky-600 transition">
+                {info.name}
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">{info.shortDesc}</p>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-600">
+            <div class="flex flex-wrap gap-2">
+              {lCount > 0 && <span class="px-2 py-0.5 rounded-lg bg-slate-100">📚 {lCount} bài</span>}
+              {rCount > 0 && <span class="px-2 py-0.5 rounded-lg bg-violet-50 text-violet-700">🚀 {rCount} tăng cường</span>}
+              {hasWb && <span class="px-2 py-0.5 rounded-lg bg-amber-50 text-amber-800">📘 Sách BT</span>}
+              {eCount > 0 && <span class="px-2 py-0.5 rounded-lg bg-emerald-50 text-emerald-700">📝 {eCount} đề thi</span>}
+            </div>
+            <span class="text-sky-600 font-extrabold">Mở →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</AppLayout>

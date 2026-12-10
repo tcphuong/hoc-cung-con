@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "break-time-activities",
+  "order": 10,
+  "unitLabel": "Unit 10",
+  "emoji": "⚽",
+  "title": "Break Time Activities",
+  "fullTitle": "Bé Học Hoạt Động Giờ Ra Chơi (Break Time Activities)",
+  "subtitle": "Hoạt động giờ ra chơi",
+  "items": [
+    {
+      "id": "breaktime",
+      "en": "Break time",
+      "audio": "break",
+      "ipa": "/breɪk taɪm/",
+      "vi": "Giờ ra chơi",
+      "emoji": "🔔",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "It's break time!",
+      "sentVi": "Đến giờ ra chơi rồi!"
+    },
+    {
+      "id": "football",
+      "en": "Football",
+      "audio": "football",
+      "ipa": "/ˈfʊtbɔːl/",
+      "vi": "Bóng đá",
+      "emoji": "⚽",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I play football at break time.",
+      "sentVi": "Con chơi đá bóng giờ ra chơi."
+    },
+    {
+      "id": "badminton",
+      "en": "Badminton",
+      "audio": "badminton",
+      "ipa": "/ˈbædmɪntən/",
+      "vi": "Cầu lông",
+      "emoji": "🏸",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I play badminton with Linh.",
+      "sentVi": "Con đánh cầu lông với Linh."
+    },
+    {
+      "id": "basketball",
+      "en": "Basketball",
+      "audio": "basketball",
+      "ipa": "/ˈbæskɪtbɔːl/",
+      "vi": "Bóng rổ",
+      "emoji": "🏀",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Let's play basketball!",
+      "sentVi": "Cùng chơi bóng rổ nào!"
+    },
+    {
+      "id": "volleyball",
+      "en": "Volleyball",
+      "audio": "volleyball",
+      "ipa": "/ˈvɑːlibɔːl/",
+      "vi": "Bóng chuyền",
+      "emoji": "🏐",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "They play volleyball.",
+      "sentVi": "Các bạn ấy chơi bóng chuyền."
+    },
+    {
+      "id": "tabletennis",
+      "en": "Table Tennis",
+      "audio": "tennis",
+      "ipa": "/ˈteɪbl ˈtenɪs/",
+      "vi": "Bóng bàn",
+      "emoji": "🏓",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I play table tennis.",
+      "sentVi": "Con chơi bóng bàn."
+    },
+    {
+      "id": "chess",
+      "en": "Chess",
+      "audio": "chess",
+      "ipa": "/tʃes/",
+      "vi": "Cờ vua",
+      "emoji": "♟️",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "I play chess with my friend.",
+      "sentVi": "Con chơi cờ vua với bạn."
+    },
+    {
+      "id": "puzzles",
+      "en": "Word Puzzles",
+      "audio": "puzzle",
+      "ipa": "/wɜːrd ˈpʌzlz/",
+      "vi": "Giải ô chữ",
+      "emoji": "🧩",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "I do word puzzles.",
+      "sentVi": "Con giải trò chơi ô chữ."
+    },
+    {
+      "id": "chat",
+      "en": "Chat",
+      "audio": "chat",
+      "ipa": "/tʃæt/",
+      "vi": "Trò chuyện",
+      "emoji": "💬",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "We chat with our friends.",
+      "sentVi": "Chúng mình trò chuyện với bạn bè."
+    },
+    {
+      "id": "skipping",
+      "en": "Skipping",
+      "audio": "skip",
+      "ipa": "/ˈskɪpɪŋ/",
+      "vi": "Nhảy dây",
+      "emoji": "➰",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I like skipping rope.",
+      "sentVi": "Con thích nhảy dây."
+    },
+    {
+      "id": "hideseek",
+      "en": "Hide-and-seek",
+      "audio": "hide",
+      "ipa": "/ˌhaɪd ən ˈsiːk/",
+      "vi": "Trốn tìm",
+      "emoji": "🙈",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Let's play hide-and-seek!",
+      "sentVi": "Cùng chơi trốn tìm nào!"
+    },
+    {
+      "id": "skating",
+      "en": "Skating",
+      "audio": "skating",
+      "ipa": "/ˈskeɪtɪŋ/",
+      "vi": "Trượt patin",
+      "emoji": "🛼",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I like roller skating.",
+      "sentVi": "Con thích trượt patin."
+    }
+  ],
+  "song": {
+    "title": "Sports! & Hey-O We Want To Play-O",
+    "videos": [
+      {
+        "id": "CXb9llX_LoU",
+        "label": "⚽ Sports! Kids Song"
+      },
+      {
+        "id": "f9vIk_DvljU",
+        "label": "🏃 We Want To Play-O"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "What do you do at "
+          },
+          {
+            "text": "break time",
+            "part": "breaktime"
+          },
+          {
+            "text": "? I play "
+          },
+          {
+            "text": "football",
+            "part": "football"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "basketball",
+            "part": "basketball"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Bạn làm gì vào giờ ra chơi? Mình chơi bóng đá và bóng rổ!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I play "
+          },
+          {
+            "text": "badminton",
+            "part": "badminton"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "table tennis",
+            "part": "tabletennis"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "chess",
+            "part": "chess"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình chơi cầu lông, bóng bàn và cờ vua!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Trò Chơi Ra Chơi"
+}

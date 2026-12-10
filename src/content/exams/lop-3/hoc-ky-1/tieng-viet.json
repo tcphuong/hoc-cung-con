@@ -1,0 +1,1198 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-viet",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tiếng Việt Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Tập 1 · KNTT",
+  "description": "Đọc hiểu văn bản, từ loại, mẫu câu, dấu câu & tập làm văn",
+  "emoji": "📖",
+  "theme": "rose",
+  "order": 2,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Chủ điểm Những trải nghiệm thú vị",
+      "subtitle": "Đọc hiểu (4 điểm), Luyện từ và câu (4 điểm) & Tập làm văn (2 điểm)",
+      "questions": [
+        {
+          "id": "tv1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN ĐỌC HIỂU VĂN BẢN (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/70 border border-amber-200 text-slate-800 leading-relaxed space-y-2\">\n                <div class=\"font-extrabold text-rose-900 text-base sm:text-lg text-center\">BUỔI SÁNG TRÊN ĐỒNG QUÊ</div>\n                <p>Mặt trời vừa nhô lên sau rặng tre xanh, cả cánh đồng quê như bừng tỉnh. Những giọt sương đêm long lanh như những hạt ngọc nhỏ xíu đọng trên ngọn cỏ. Gió thổi nhẹ làm sóng lúa xanh rì rào hát ca.</p>\n                <p>Ngoài đường làng, các bác nông dân dắt trâu ra đồng, tiếng trò chuyện râm ran. Từng đàn cò trắng chao liệng trên bầu trời trong vắt như dải lụa mềm. Em hít một hơi thật sâu, cảm nhận hương lúa non thơm ngát.</p>\n              </div>",
+          "text": "Trong bài đọc, những giọt sương đêm được so sánh với sự vật nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Những dải lụa mềm"
+            },
+            {
+              "key": "B",
+              "text": "Những hạt ngọc nhỏ xíu"
+            },
+            {
+              "key": "C",
+              "text": "Những ngôi sao lấp lánh"
+            },
+            {
+              "key": "D",
+              "text": "Những bông hoa trắng"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bài đọc viết: 'Những giọt sương đêm long lanh như những hạt ngọc nhỏ xíu đọng trên ngọn cỏ'."
+        },
+        {
+          "id": "tv1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tác giả cảm nhận được mùi hương gì khi hít một hơi thật sâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hương hoa sen thơm ngát"
+            },
+            {
+              "key": "B",
+              "text": "Hương khói bếp chiều"
+            },
+            {
+              "key": "C",
+              "text": "Hương lúa non thơm ngát"
+            },
+            {
+              "key": "D",
+              "text": "Hương trái cây chín ngọt"
+            }
+          ],
+          "answer": "C",
+          "explain": "Câu cuối bài đọc nêu rõ: 'Em hít một hơi thật sâu, cảm nhận hương lúa non thơm ngát'."
+        },
+        {
+          "id": "tv1_q3",
+          "num": 3,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn những từ chỉ ĐẶC ĐIỂM có trong bài đọc trên:",
+          "items": [
+            {
+              "id": "1",
+              "text": "long lanh",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "chao liệng",
+              "correct": false
+            },
+            {
+              "id": "3",
+              "text": "trong vắt",
+              "correct": true
+            },
+            {
+              "id": "4",
+              "text": "thơm ngát",
+              "correct": true
+            }
+          ],
+          "explain": "'long lanh', 'trong vắt', 'thơm ngát' là từ chỉ đặc điểm; còn 'chao liệng' là từ chỉ hoạt động."
+        },
+        {
+          "id": "tv1_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Câu 'Các bác nông dân dắt trâu ra đồng.' thuộc mẫu câu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ai là gì?"
+            },
+            {
+              "key": "B",
+              "text": "Ai làm gì?"
+            },
+            {
+              "key": "C",
+              "text": "Ai thế nào?"
+            },
+            {
+              "key": "D",
+              "text": "Câu hỏi"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bộ phận 'dắt trâu ra đồng' trả lời cho câu hỏi 'làm gì?', nêu hoạt động của các bác nông dân."
+        },
+        {
+          "id": "tv1_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. LUYỆN TỪ VÀ CÂU (4 điểm)",
+          "text": "Nối các từ ở cột trái với đúng nhóm từ loại ở cột phải:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. mặt trời, rặng tre, đàn cò"
+            },
+            {
+              "id": "2",
+              "label": "2. nhô lên, chao liệng, hít thở"
+            },
+            {
+              "id": "3",
+              "label": "3. xanh rì, nhỏ xíu, thơm ngát"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Từ chỉ đặc điểm"
+            },
+            {
+              "id": "b",
+              "label": "b. Từ chỉ sự vật"
+            },
+            {
+              "id": "c",
+              "label": "c. Từ chỉ hoạt động"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "c",
+            "3": "a"
+          },
+          "explain": "1-b (từ chỉ sự vật), 2-c (từ chỉ hoạt động), 3-a (từ chỉ đặc điểm)."
+        },
+        {
+          "id": "tv1_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn dấu câu thích hợp (. , ? !) điền vào đoạn hội thoại sau:",
+          "wordBank": [
+            ".",
+            ",",
+            "?",
+            "!"
+          ],
+          "parts": [
+            "Sáng Chủ nhật",
+            {
+              "blankIndex": 0,
+              "answer": ","
+            },
+            " Lan hỏi mẹ",
+            "\n– Mẹ ơi",
+            {
+              "blankIndex": 1,
+              "answer": ","
+            },
+            " hôm nay nhà mình có về thăm ông bà không ạ",
+            {
+              "blankIndex": 2,
+              "answer": "?"
+            },
+            "\n– Có chứ! Con chuẩn bị đồ nhanh lên nào",
+            {
+              "blankIndex": 3,
+              "answer": "!"
+            }
+          ],
+          "explain": "Dùng dấu phẩy tách trạng ngữ và lời gọi đáp; dấu chấm hỏi cuối câu hỏi; dấu chấm than cuối câu khiến/cảm."
+        },
+        {
+          "id": "tv1_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Từ nào có nghĩa trái ngược với từ 'siêng năng'?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chăm chỉ"
+            },
+            {
+              "key": "B",
+              "text": "Lười biếng"
+            },
+            {
+              "key": "C",
+              "text": "Cần cù"
+            },
+            {
+              "key": "D",
+              "text": "Nhanh nhẹn"
+            }
+          ],
+          "answer": "B",
+          "explain": "Chăm chỉ, cần cù có nghĩa giống 'siêng năng'; trái nghĩa với 'siêng năng' là 'lười biếng'."
+        },
+        {
+          "id": "tv1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "section": "III. TẬP LÀM VĂN (2 điểm)",
+          "text": "Viết đoạn văn ngắn (5–7 câu) kể về một ngày nghỉ cuối tuần vui vẻ của em cùng gia đình.",
+          "subPrompt": "Gợi ý: Cuối tuần em đi đâu hoặc làm gì cùng ai? Công việc/hoạt động diễn ra như thế nào? Cảm xúc của em ra sao?",
+          "sampleAnswer": "Cuối tuần vừa qua, em được bố mẹ cho về quê thăm ông bà ngoại. Sáng sớm, không khí ở quê thật trong lành và mát mẻ. Em theo ông ra vườn tưới cây và nhặt những quả cam chín vàng. Buổi trưa, cả nhà quây quần bên mâm cơm ấm áp với nhiều món ngon bà nấu. Em rất vui và mong tuần nào cũng được về thăm ông bà.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Chủ điểm Cổng trường rộng mở",
+      "subtitle": "Đọc hiểu (4 điểm), Luyện từ và câu (4 điểm) & Tập làm văn (2 điểm)",
+      "questions": [
+        {
+          "id": "tv2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN ĐỌC HIỂU VĂN BẢN (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-sky-50/80 border border-sky-200 text-slate-800 leading-relaxed space-y-2\">\n                <div class=\"font-extrabold text-rose-900 text-base sm:text-lg text-center\">THƯ VIỆN XANH CỦA TRƯỜNG EM</div>\n                <p>Ở góc sân trường, dưới tán cây bàng tỏa bóng mát rượi là Thư viện Xanh của chúng em. Những chiếc giá sách đầy ắp truyện tranh, sách khoa học và báo Nhi Đồng được sơn màu vàng tươi bắt mắt.</p>\n                <p>Giờ ra chơi nào, chúng em cũng rủ nhau ra đây đọc sách. Bạn Minh thích tìm hiểu về các hành tinh, còn bạn Hà lại say sưa đọc truyện cổ tích. Đọc sách giúp chúng em thêm hiểu biết và yêu mái trường hơn.</p>\n              </div>",
+          "text": "Thư viện Xanh của trường nằm ở đâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trong phòng học lớp 3A"
+            },
+            {
+              "key": "B",
+              "text": "Ở góc sân trường, dưới tán cây bàng"
+            },
+            {
+              "key": "C",
+              "text": "Trên tầng hai của trường"
+            },
+            {
+              "key": "D",
+              "text": "Ở ngoài cổng trường"
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu đầu tiên viết: 'Ở góc sân trường, dưới tán cây bàng tỏa bóng mát rượi là Thư viện Xanh của chúng em'."
+        },
+        {
+          "id": "tv2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Theo bài đọc, việc đọc sách mang lại lợi ích gì cho các bạn nhỏ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giúp chạy nhảy nhanh hơn"
+            },
+            {
+              "key": "B",
+              "text": "Giúp thêm hiểu biết và yêu mái trường hơn"
+            },
+            {
+              "key": "C",
+              "text": "Giúp vẽ tranh đẹp hơn"
+            },
+            {
+              "key": "D",
+              "text": "Giúp hát hay hơn"
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu cuối bài viết: 'Đọc sách giúp chúng em thêm hiểu biết và yêu mái trường hơn'."
+        },
+        {
+          "id": "tv2_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) theo nội dung bài đọc:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Những chiếc giá sách ở Thư viện Xanh được sơn màu vàng tươi.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Bạn Minh thích đọc truyện cổ tích.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Các bạn nhỏ thường ra Thư viện Xanh vào giờ ra chơi.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Tán cây bàng tỏa bóng mát rượi.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Bạn Minh thích tìm hiểu về các hành tinh, còn bạn Hà mới thích đọc truyện cổ tích."
+        },
+        {
+          "id": "tv2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trong câu 'Những chiếc giá sách được sơn màu vàng tươi.', từ nào là từ chỉ ĐẶC ĐIỂM?",
+          "options": [
+            {
+              "key": "A",
+              "text": "giá sách"
+            },
+            {
+              "key": "B",
+              "text": "được sơn"
+            },
+            {
+              "key": "C",
+              "text": "vàng tươi"
+            },
+            {
+              "key": "D",
+              "text": "những chiếc"
+            }
+          ],
+          "answer": "C",
+          "explain": "'vàng tươi' chỉ màu sắc, là từ chỉ đặc điểm."
+        },
+        {
+          "id": "tv2_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. LUYỆN TỪ VÀ CÂU (4 điểm)",
+          "text": "Nối mỗi câu với đúng kiểu câu:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Lan là học sinh lớp 3A."
+            },
+            {
+              "id": "2",
+              "label": "2. Các bạn đang đọc sách ở thư viện."
+            },
+            {
+              "id": "3",
+              "label": "3. Thư viện trường em thật rộng rãi và sạch đẹp."
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Ai làm gì?"
+            },
+            {
+              "id": "b",
+              "label": "b. Ai thế nào?"
+            },
+            {
+              "id": "c",
+              "label": "c. Ai là gì?"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "a",
+            "3": "b"
+          },
+          "explain": "1-c (có từ 'là'); 2-a (nêu hoạt động); 3-b (nêu đặc điểm)."
+        },
+        {
+          "id": "tv2_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Câu nào dưới đây dùng đúng dấu phẩy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Em thích đọc, truyện tranh sách khoa học và báo."
+            },
+            {
+              "key": "B",
+              "text": "Em thích đọc truyện tranh, sách khoa học và báo."
+            },
+            {
+              "key": "C",
+              "text": "Em thích, đọc truyện tranh sách khoa học và báo."
+            },
+            {
+              "key": "D",
+              "text": "Em, thích đọc truyện tranh sách khoa học, và báo."
+            }
+          ],
+          "answer": "B",
+          "explain": "Dấu phẩy dùng để ngăn cách các sự vật cùng loại được liệt kê: 'truyện tranh, sách khoa học'."
+        },
+        {
+          "id": "tv2_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn từ so sánh thích hợp điền vào chỗ trống:",
+          "wordBank": [
+            "trắng muốt",
+            "đỏ rực",
+            "tròn xoe",
+            "xanh biếc"
+          ],
+          "parts": [
+            "a) Mặt trời buổi sáng ",
+            {
+              "blankIndex": 0,
+              "answer": "đỏ rực"
+            },
+            " như hòn lửa.",
+            "\nb) Mái tóc bà ",
+            {
+              "blankIndex": 1,
+              "answer": "trắng muốt"
+            },
+            " như cước.",
+            "\nc) Đôi mắt chú mèo ",
+            {
+              "blankIndex": 2,
+              "answer": "tròn xoe"
+            },
+            " như hai hòn bi ve."
+          ],
+          "explain": "Mặt trời đỏ rực như hòn lửa; tóc bà trắng muốt như cước; mắt mèo tròn xoe như bi ve."
+        },
+        {
+          "id": "tv2_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "section": "III. TẬP LÀM VĂN (2 điểm)",
+          "text": "Viết đoạn văn ngắn (5–7 câu) tả một đồ dùng học tập mà em yêu thích.",
+          "subPrompt": "Gợi ý: Đó là đồ vật gì? Hình dáng, màu sắc, chất liệu như thế nào? Nó giúp ích gì cho em khi học tập?",
+          "sampleAnswer": "Đồ dùng học tập mà em yêu thích nhất là chiếc hộp bút màu xanh dương. Hộp bút hình chữ nhật, làm bằng vải cứng rất bền. Trên nắp hộp có in hình chú mèo máy thông minh đang mỉm cười. Bên trong hộp có hai ngăn để đựng bút chì, thước kẻ, cục tẩy và bút mực gọn gàng. Nhờ có chiếc hộp bút mà góc học tập của em lúc nào cũng ngăn nắp.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Chủ điểm Mái nhà yêu thương",
+      "subtitle": "Đọc hiểu (4 điểm), Luyện từ và câu (4 điểm) & Tập làm văn (2 điểm)",
+      "questions": [
+        {
+          "id": "tv3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN ĐỌC HIỂU VĂN BẢN (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-rose-50/70 border border-rose-200 text-slate-800 leading-relaxed space-y-2\">\n                <div class=\"font-extrabold text-rose-900 text-base sm:text-lg text-center\">CHIẾC KHĂN ẤM CỦA BÀ</div>\n                <p>Mùa đông năm nay gió lạnh ù ù thổi. Biết cháu hay bị ho, bà nội ngồi bên hiên nhà cặm cụi đan cho Na một chiếc khăn len màu hồng phấn. Đôi tay bà gầy gầy nhưng đưa que đan thoăn thoắt.</p>\n                <p>Hôm nhận chiếc khăn mềm mịn từ tay bà, Na quàng ngay vào cổ rồi ôm chầm lấy bà. Chiếc khăn vừa êm ái vừa thơm mùi nắng mới, khiến Na thấy ấm áp vô cùng.</p>\n              </div>",
+          "text": "Bà nội đã làm gì để giữ ấm cho bạn Na trong mùa đông?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mua một chiếc áo khoác mới"
+            },
+            {
+              "key": "B",
+              "text": "Đan cho Na một chiếc khăn len màu hồng phấn"
+            },
+            {
+              "key": "C",
+              "text": "May cho Na một đôi găng tay"
+            },
+            {
+              "key": "D",
+              "text": "Pha cho Na một cốc sữa nóng"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bài đọc viết: 'bà nội ngồi bên hiên nhà cặm cụi đan cho Na một chiếc khăn len màu hồng phấn'."
+        },
+        {
+          "id": "tv3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi nhận được chiếc khăn từ tay bà, bạn Na cảm thấy thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thấy chiếc khăn hơi rộng"
+            },
+            {
+              "key": "B",
+              "text": "Thấy ấm áp vô cùng"
+            },
+            {
+              "key": "C",
+              "text": "Thấy hơi buồn vì trời lạnh"
+            },
+            {
+              "key": "D",
+              "text": "Thấy chiếc khăn có màu đỏ"
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu cuối viết: 'khiến Na thấy ấm áp vô cùng'."
+        },
+        {
+          "id": "tv3_q3",
+          "num": 3,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn những từ ngữ chỉ HOẠT ĐỘNG có trong bài đọc:",
+          "items": [
+            {
+              "id": "1",
+              "text": "đan",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "quàng",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "mềm mịn",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "ôm chầm",
+              "correct": true
+            }
+          ],
+          "explain": "'đan', 'quàng', 'ôm chầm' là từ chỉ hoạt động; 'mềm mịn' là từ chỉ đặc điểm."
+        },
+        {
+          "id": "tv3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Từ 'thoăn thoắt' trong câu 'Đôi tay bà gầy gầy nhưng đưa que đan thoăn thoắt' cho thấy điều gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bà đan rất chậm chạp"
+            },
+            {
+              "key": "B",
+              "text": "Bà đan rất nhanh nhẹn, khéo léo"
+            },
+            {
+              "key": "C",
+              "text": "Bà vừa đan vừa nghỉ ngơi"
+            },
+            {
+              "key": "D",
+              "text": "Bà mới tập đan lần đầu"
+            }
+          ],
+          "answer": "B",
+          "explain": "'Thoăn thoắt' miêu tả động tác nhanh nhẹn, thuần thục và khéo léo."
+        },
+        {
+          "id": "tv3_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1.5,
+          "section": "II. LUYỆN TỪ VÀ CÂU (4 điểm)",
+          "text": "Câu nào dưới đây là CÂU CẢM (bộc lộ cảm xúc)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chiếc khăn len này của ai?"
+            },
+            {
+              "key": "B",
+              "text": "Ôi, chiếc khăn bà đan đẹp và ấm quá!"
+            },
+            {
+              "key": "C",
+              "text": "Bà đang ngồi đan khăn bên hiên nhà."
+            },
+            {
+              "key": "D",
+              "text": "Cháu hãy quàng khăn vào cho ấm nhé."
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu có từ cảm thán 'Ôi', 'quá' và dấu chấm than ở cuối để bộc lộ cảm xúc khen ngợi."
+        },
+        {
+          "id": "tv3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn từ chỉ gia đình/tình cảm phù hợp điền vào chỗ trống:",
+          "wordBank": [
+            "yêu thương",
+            "chăm sóc",
+            "hiếu thảo",
+            "chia sẻ"
+          ],
+          "parts": [
+            "Trong gia đình, ông bà luôn ",
+            {
+              "blankIndex": 0,
+              "answer": "yêu thương"
+            },
+            " các cháu. Bố mẹ hết lòng ",
+            {
+              "blankIndex": 1,
+              "answer": "chăm sóc"
+            },
+            " con cái. Con cháu phải biết lễ phép, ",
+            {
+              "blankIndex": 2,
+              "answer": "hiếu thảo"
+            },
+            " với ông bà, cha mẹ và biết ",
+            {
+              "blankIndex": 3,
+              "answer": "chia sẻ"
+            },
+            " cùng anh chị em."
+          ],
+          "explain": "Thứ tự: yêu thương, chăm sóc, hiếu thảo, chia sẻ."
+        },
+        {
+          "id": "tv3_q7",
+          "num": 7,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bộ phận in đậm trong câu 'Bố em **đang sửa lại chiếc xe đạp**.' trả lời cho câu hỏi nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Là gì?"
+            },
+            {
+              "key": "B",
+              "text": "Thế nào?"
+            },
+            {
+              "key": "C",
+              "text": "Làm gì?"
+            },
+            {
+              "key": "D",
+              "text": "Ở đâu?"
+            }
+          ],
+          "answer": "C",
+          "explain": "'đang sửa lại chiếc xe đạp' là hoạt động nên trả lời cho câu hỏi 'Làm gì?'."
+        },
+        {
+          "id": "tv3_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "section": "III. TẬP LÀM VĂN (2 điểm)",
+          "text": "Viết đoạn văn ngắn (5–7 câu) kể về một việc em đã làm để giúp đỡ người thân trong gia đình.",
+          "subPrompt": "Gợi ý: Em đã làm việc gì (quét nhà, gấp quần áo, nhặt rau...)? Em làm việc đó như thế nào? Người thân nói gì với em?",
+          "sampleAnswer": "Hôm qua, thấy mẹ đi làm về mệt, em đã tự giác quét dọn nhà cửa sạch sẽ. Em lấy chổi quét nhẹ nhàng từ trong phòng ra đến ngoài hiên để bụi không bay vào nhà. Sau đó, em lau bàn học và xếp lại dép ngay ngắn lên kệ. Nhìn ngôi nhà gọn gàng, mẹ mỉm cười xoa đầu và khen em ngoan. Em thấy rất vui vì đã giúp được mẹ một việc có ích.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Chủ điểm Cộng đồng gắn bó",
+      "subtitle": "Đọc hiểu (4 điểm), Luyện từ và câu (4 điểm) & Tập làm văn (2 điểm)",
+      "questions": [
+        {
+          "id": "tv4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN ĐỌC HIỂU VĂN BẢN (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 text-slate-800 leading-relaxed space-y-2\">\n                <div class=\"font-extrabold text-rose-900 text-base sm:text-lg text-center\">NGƯỜI THỢ NẶN TÒ HE</div>\n                <p>Cứ mỗi dịp trung thu hay lễ hội, bác Tư lại mang gánh hàng tò he đến đầu ngõ. Từ những nắm bột gạo dẻo mịn đủ màu xanh, đỏ, vàng, tím, đôi bàn tay khéo léo của bác nặn ra biết bao hình thù ngộ nghĩnh.</p>\n                <p>Nào là chú Tễu cười tươi, nào là bông hoa sen hồng, lại có cả những chú gà trống mào đỏ chót. Đám trẻ nhỏ đứng vây quanh trầm trồ thán phục. Bác Tư luôn mỉm cười hiền hậu và dạy các em cách nặn những hình đơn giản.</p>\n              </div>",
+          "text": "Bác Tư nặn tò he từ nguyên liệu gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đất sét màu"
+            },
+            {
+              "key": "B",
+              "text": "Những nắm bột gạo dẻo mịn đủ màu"
+            },
+            {
+              "key": "C",
+              "text": "Giấy màu thủ công"
+            },
+            {
+              "key": "D",
+              "text": "Nhựa dẻo"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bài đọc nêu: 'Từ những nắm bột gạo dẻo mịn đủ màu xanh, đỏ, vàng, tím...'."
+        },
+        {
+          "id": "tv4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Từ 'trầm trồ' trong bài đọc thể hiện thái độ gì của đám trẻ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khen ngợi, thán phục trước tài năng của bác Tư"
+            },
+            {
+              "key": "B",
+              "text": "Lo lắng khi trời tối"
+            },
+            {
+              "key": "C",
+              "text": "Chán nản vì phải chờ lâu"
+            },
+            {
+              "key": "D",
+              "text": "Giận dỗi nhau"
+            }
+          ],
+          "answer": "A",
+          "explain": "Đám trẻ đứng vây quanh 'trầm trồ thán phục' nghĩa là rất thích thú và khen ngợi."
+        },
+        {
+          "id": "tv4_q3",
+          "num": 3,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Bác Tư mang hàng tò he đến vào dịp trung thu hay lễ hội.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Bác Tư chỉ nặn được duy nhất hình bông hoa sen.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Bác Tư có nụ cười hiền hậu và dạy các em nặn hình đơn giản.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Tác giả gọi những hình tò he là 'ngộ nghĩnh'.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Bác Tư nặn rất nhiều hình: chú Tễu, hoa sen, chú gà trống..."
+        },
+        {
+          "id": "tv4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Câu 'Đôi bàn tay bác Tư thật khéo léo!' là loại câu gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Câu kể"
+            },
+            {
+              "key": "B",
+              "text": "Câu hỏi"
+            },
+            {
+              "key": "C",
+              "text": "Câu cảm"
+            },
+            {
+              "key": "D",
+              "text": "Câu khiến"
+            }
+          ],
+          "answer": "C",
+          "explain": "Câu dùng từ 'thật' kết hợp dấu chấm than để bộc lộ cảm xúc khen ngợi → Câu cảm."
+        },
+        {
+          "id": "tv4_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. LUYỆN TỪ VÀ CÂU (4 điểm)",
+          "text": "Nối các cặp từ có nghĩa TRÁI NGƯỢC nhau:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. khéo léo"
+            },
+            {
+              "id": "2",
+              "label": "2. hiền hậu"
+            },
+            {
+              "id": "3",
+              "label": "3. đơn giản"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. phức tạp"
+            },
+            {
+              "id": "b",
+              "label": "b. vụng về"
+            },
+            {
+              "id": "c",
+              "label": "c. hung dữ"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "c",
+            "3": "a"
+          },
+          "explain": "khéo léo ↔ vụng về; hiền hậu ↔ hung dữ; đơn giản ↔ phức tạp."
+        },
+        {
+          "id": "tv4_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Cách viết đúng chính tả là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "chong chóng, trống trải, chung thủy"
+            },
+            {
+              "key": "B",
+              "text": "trong chóng, chống trải, trung thủy"
+            },
+            {
+              "key": "C",
+              "text": "chong chóng, trống chải, chung thủy"
+            },
+            {
+              "key": "D",
+              "text": "chong chóng, trống trải, trung thành"
+            }
+          ],
+          "answer": "D",
+          "explain": "Trong phương án D: 'chong chóng', 'trống trải', 'trung thành' đều viết đúng chính tả ('chung thủy' đúng, còn 'chống trải', 'trong chóng' sai)."
+        },
+        {
+          "id": "tv4_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền từ có nghĩa GIỐNG nhau vào cặp câu:",
+          "wordBank": [
+            "dũng cảm",
+            "chăm chỉ",
+            "trung thực",
+            "nhân hậu"
+          ],
+          "parts": [
+            "a) Gan dạ — ",
+            {
+              "blankIndex": 0,
+              "answer": "dũng cảm"
+            },
+            "\nb) Siêng năng — ",
+            {
+              "blankIndex": 1,
+              "answer": "chăm chỉ"
+            },
+            "\nc) Hiền lành, tốt bụng — ",
+            {
+              "blankIndex": 2,
+              "answer": "nhân hậu"
+            },
+            "\nd) Thật thà — ",
+            {
+              "blankIndex": 3,
+              "answer": "trung thực"
+            }
+          ],
+          "explain": "Gan dạ = dũng cảm; siêng năng = chăm chỉ; hiền lành tốt bụng = nhân hậu; thật thà = trung thực."
+        },
+        {
+          "id": "tv4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "section": "III. TẬP LÀM VĂN (2 điểm)",
+          "text": "Viết đoạn văn ngắn (5–7 câu) kể về một người hàng xóm hoặc người lao động mà em quý mến.",
+          "subPrompt": "Gợi ý: Người đó là ai, làm nghề gì? Tính tình hoặc công việc của bác/cô/chú ấy có gì đáng quý? Tình cảm của em đối với người đó?",
+          "sampleAnswer": "Ở cạnh nhà em có bác Hùng là bác sĩ ở bệnh viện huyện. Dù công việc rất bận rộn, bác lúc nào cũng vui vẻ và sẵn sàng giúp đỡ mọi người trong xóm. Mỗi lần ông em bị đau chân, bác lại sang thăm khám và dặn dò cách uống thuốc rất cẩn thận. Giọng nói của bác ấm áp và nụ cười luôn rạng rỡ. Em rất quý mến bác Hùng và mong lớn lên cũng trở thành bác sĩ giỏi như bác.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đề ôn tổng hợp Cuối Học Kì 1",
+      "subtitle": "Đọc hiểu (4 điểm), Luyện từ và câu (4 điểm) & Tập làm văn (2 điểm)",
+      "questions": [
+        {
+          "id": "tv5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN ĐỌC HIỂU VĂN BẢN (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-violet-50/70 border border-violet-200 text-slate-800 leading-relaxed space-y-2\">\n                <div class=\"font-extrabold text-rose-900 text-base sm:text-lg text-center\">NGỌN HẢI ĐĂNG TRÊN ĐẢO</div>\n                <p>Đứng sừng sững trên mỏm đá cao giữa biển khơi là ngọn hải đăng trắng muốt. Ban ngày, hải đăng đón nắng gió biển rì rào. Khi màn đêm buông xuống, ngọn đèn trên đỉnh tháp bật sáng rực rỡ, quét từng vệt sáng dài trên mặt biển tối đen.</p>\n                <p>Nhờ có ánh đèn ấy, những con tàu đánh cá ngoài khơi xa biết hướng để cập bến an toàn. Ngọn hải đăng như người bạn thủy chung thầm lặng bảo vệ ngư dân suốt bốn mùa.</p>\n              </div>",
+          "text": "Ngọn hải đăng nằm ở vị trí nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trên bãi cát trắng ven bờ"
+            },
+            {
+              "key": "B",
+              "text": "Trên mỏm đá cao giữa biển khơi"
+            },
+            {
+              "key": "C",
+              "text": "Trong một khu rừng thông"
+            },
+            {
+              "key": "D",
+              "text": "Giữa quảng trường thành phố"
+            }
+          ],
+          "answer": "B",
+          "explain": "Bài đọc viết: 'Đứng sừng sững trên mỏm đá cao giữa biển khơi là ngọn hải đăng trắng muốt'."
+        },
+        {
+          "id": "tv5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Ánh đèn của ngọn hải đăng giúp ích gì cho những con tàu ngoài khơi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giúp bắt được nhiều cá hơn"
+            },
+            {
+              "key": "B",
+              "text": "Giúp tàu chạy nhanh hơn"
+            },
+            {
+              "key": "C",
+              "text": "Giúp tàu biết hướng để cập bến an toàn"
+            },
+            {
+              "key": "D",
+              "text": "Giúp làm tan sương mù"
+            }
+          ],
+          "answer": "C",
+          "explain": "Bài viết: 'Nhờ có ánh đèn ấy, những con tàu đánh cá ngoài khơi xa biết hướng để cập bến an toàn'."
+        },
+        {
+          "id": "tv5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trong bài đọc, ngọn hải đăng được so sánh với hình ảnh nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngôi sao sáng trên trời"
+            },
+            {
+              "key": "B",
+              "text": "Người bạn thủy chung thầm lặng"
+            },
+            {
+              "key": "C",
+              "text": "Cánh buồm trắng khổng lồ"
+            },
+            {
+              "key": "D",
+              "text": "Chiếc đèn lồng rực rỡ"
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu cuối viết: 'Ngọn hải đăng như người bạn thủy chung thầm lặng bảo vệ ngư dân suốt bốn mùa'."
+        },
+        {
+          "id": "tv5_q4",
+          "num": 4,
+          "type": "checkbox",
+          "points": 1,
+          "text": "Chọn những từ chỉ SỰ VẬT có trong bài đọc:",
+          "items": [
+            {
+              "id": "1",
+              "text": "mỏm đá",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "sừng sững",
+              "correct": false
+            },
+            {
+              "id": "3",
+              "text": "con tàu",
+              "correct": true
+            },
+            {
+              "id": "4",
+              "text": "ngư dân",
+              "correct": true
+            }
+          ],
+          "explain": "'mỏm đá', 'con tàu', 'ngư dân' là từ chỉ sự vật; 'sừng sững' là từ chỉ đặc điểm."
+        },
+        {
+          "id": "tv5_q5",
+          "num": 5,
+          "type": "order",
+          "points": 1.5,
+          "section": "II. LUYỆN TỪ VÀ CÂU (4 điểm)",
+          "text": "Sắp xếp các câu sau thành một đoạn văn kể lại buổi chào cờ đầu tuần (1 → 4):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Cả trường đứng nghiêm trang hướng về lá cờ Tổ quốc và hát vang bài Quốc ca.",
+              "answer": "2"
+            },
+            {
+              "id": "b",
+              "text": "Sáng thứ Hai, chúng em mặc đồng phục chỉnh tề, xếp hàng ngay ngắn dưới sân trường.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Cuối buổi, chúng em hào hứng trở về lớp bắt đầu tuần học mới.",
+              "answer": "4"
+            },
+            {
+              "id": "d",
+              "text": "Sau nghi lễ chào cờ, cô Hiệu trưởng nhận xét thi đua và dặn dò học sinh toàn trường.",
+              "answer": "3"
+            }
+          ],
+          "explain": "Trình tự: Xếp hàng (1) → Chào cờ, hát Quốc ca (2) → Cô Hiệu trưởng dặn dò (3) → Trở về lớp (4)."
+        },
+        {
+          "id": "tv5_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 1,
+          "text": "Câu nào dưới đây là CÂU KHIẾN (nêu yêu cầu, đề nghị)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cậu có thích đi thư viện cùng mình không?"
+            },
+            {
+              "key": "B",
+              "text": "Hãy giữ gìn trường lớp sạch đẹp nhé!"
+            },
+            {
+              "key": "C",
+              "text": "Sân trường buổi sáng mát mẻ quá!"
+            },
+            {
+              "key": "D",
+              "text": "Chúng em đang tập thể dục giữa giờ."
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu 'Hãy giữ gìn trường lớp sạch đẹp nhé!' có từ cầu khiến 'Hãy... nhé!' nên là câu khiến."
+        },
+        {
+          "id": "tv5_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn từ điền đúng để hoàn thành các hình ảnh so sánh:",
+          "wordBank": [
+            "mặt gương",
+            "những chiếc ô",
+            "tiếng sáo",
+            "dải lụa"
+          ],
+          "parts": [
+            "a) Mặt hồ phẳng lặng như ",
+            {
+              "blankIndex": 0,
+              "answer": "mặt gương"
+            },
+            ".",
+            "\nb) Dòng sông uốn lượn như ",
+            {
+              "blankIndex": 1,
+              "answer": "dải lụa"
+            },
+            " đào.",
+            "\nc) Tán cây xòe rộng như ",
+            {
+              "blankIndex": 2,
+              "answer": "những chiếc ô"
+            },
+            " xanh khổng lồ."
+          ],
+          "explain": "Mặt hồ như mặt gương; dòng sông như dải lụa; tán cây như những chiếc ô."
+        },
+        {
+          "id": "tv5_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "section": "III. TẬP LÀM VĂN (2 điểm)",
+          "text": "Viết đoạn văn ngắn (5–7 câu) kể lại một kỉ niệm đáng nhớ của em ở trường học trong học kì 1 vừa qua.",
+          "subPrompt": "Gợi ý: Kỉ niệm đó diễn ra khi nào (ngày khai giảng, ngày 20/11, buổi lễ kết nạp Đội...)? Có điều gì làm em nhớ mãi? Cảm xúc của em?",
+          "sampleAnswer": "Kỉ niệm đáng nhớ nhất của em trong học kì 1 là ngày được kết nạp vào Đội Thiếu niên Tiền phong Hồ Chí Minh. Sáng hôm ấy, sân trường rợp cờ hoa rực rỡ. Khi được cô Tổng phụ trách trao chiếc khăn quàng đỏ thắm lên vai, tim em đập rộn ràng vì xúc động và tự hào. Từ hôm đó, em tự nhủ sẽ chăm chỉ học tập, rèn luyện thật tốt để xứng đáng là đội viên gương mẫu.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

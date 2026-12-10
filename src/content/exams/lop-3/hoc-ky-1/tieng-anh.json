@@ -1,0 +1,1145 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tiếng Anh Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Global Success",
+  "description": "Từ vựng, ngữ pháp & đọc hiểu Unit 1–10 (bộ KNTT)",
+  "emoji": "🇬🇧",
+  "theme": "sky",
+  "order": 3,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Unit 1–3: Hello, Our Names & Our Friends",
+      "subtitle": "Từ vựng, Ngữ pháp & Đọc hiểu (10 điểm) • Global Success 3",
+      "questions": [
+        {
+          "id": "ta1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & GRAMMAR (6 điểm)",
+          "text": "Odd one out (Chọn từ khác loại):",
+          "options": [
+            {
+              "key": "A",
+              "text": "hello"
+            },
+            {
+              "key": "B",
+              "text": "hi"
+            },
+            {
+              "key": "C",
+              "text": "goodbye"
+            },
+            {
+              "key": "D",
+              "text": "teacher"
+            }
+          ],
+          "answer": "D",
+          "explain": "hello, hi, goodbye là lời chào; teacher (giáo viên) là danh từ chỉ người."
+        },
+        {
+          "id": "ta1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Choose the correct answer: '_______ your name?' — 'My name's Linh.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "How's"
+            },
+            {
+              "key": "B",
+              "text": "What's"
+            },
+            {
+              "key": "C",
+              "text": "Who's"
+            },
+            {
+              "key": "D",
+              "text": "Where's"
+            }
+          ],
+          "answer": "B",
+          "explain": "Hỏi tên dùng mẫu câu: 'What's your name?' (Tên của bạn là gì?)."
+        },
+        {
+          "id": "ta1_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Choose the correct answer: 'How old are you?' — 'I'm _______ years old.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "fine"
+            },
+            {
+              "key": "B",
+              "text": "eight"
+            },
+            {
+              "key": "C",
+              "text": "Nam"
+            },
+            {
+              "key": "D",
+              "text": "school"
+            }
+          ],
+          "answer": "B",
+          "explain": "'How old are you?' hỏi tuổi → trả lời bằng số tuổi: 'I'm eight years old.' (Mình 8 tuổi)."
+        },
+        {
+          "id": "ta1_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1.5,
+          "text": "Match each question with the correct answer (Nối câu hỏi và câu trả lời):",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. How are you?"
+            },
+            {
+              "id": "2",
+              "label": "2. What's your name?"
+            },
+            {
+              "id": "3",
+              "label": "3. Is that Mary?"
+            },
+            {
+              "id": "4",
+              "label": "4. How old are you?"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. My name's Ben."
+            },
+            {
+              "id": "b",
+              "label": "b. I'm nine years old."
+            },
+            {
+              "id": "c",
+              "label": "c. Fine, thank you."
+            },
+            {
+              "id": "d",
+              "label": "d. Yes, it is."
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "a",
+            "3": "d",
+            "4": "b"
+          },
+          "explain": "1-c, 2-a, 3-d, 4-b."
+        },
+        {
+          "id": "ta1_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Complete the dialogue (Điền từ thích hợp vào hội thoại):",
+          "wordBank": [
+            "Hello",
+            "name",
+            "meet",
+            "old",
+            "friend"
+          ],
+          "parts": [
+            "Mai: ",
+            {
+              "blankIndex": 0,
+              "answer": "Hello"
+            },
+            ", I'm Mai. What's your ",
+            {
+              "blankIndex": 1,
+              "answer": "name"
+            },
+            "?",
+            "\nLucy: My name's Lucy. Nice to ",
+            {
+              "blankIndex": 2,
+              "answer": "meet"
+            },
+            " you!",
+            "\nMai: Look! That's my ",
+            {
+              "blankIndex": 3,
+              "answer": "friend"
+            },
+            ", Minh. He's eight years old."
+          ],
+          "explain": "Thứ tự: Hello, name, meet, friend."
+        },
+        {
+          "id": "ta1_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 2,
+          "section": "II. READING & WRITING (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-sky-50 border border-sky-200 text-slate-800 space-y-1.5\">\n                <div class=\"font-extrabold text-sky-900\">Read the passage (Đọc đoạn văn):</div>\n                <p>Hello! My name is Hoa. I'm eight years old. This is my friend, Nam. He is eight years old, too. That is Miss Hien. She is my teacher. We are at school now.</p>\n              </div>",
+          "text": "Read and choose True (Đ) or False (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hoa is eight years old.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Nam is nine years old.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Miss Hien is Hoa's teacher.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "They are at home now.",
+              "answer": "S"
+            }
+          ],
+          "explain": "Nam is eight years old too (not nine); they are at school (not at home)."
+        },
+        {
+          "id": "ta1_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "text": "Write 3–4 short sentences in English to introduce yourself (Viết 3–4 câu giới thiệu tên, tuổi và một người bạn của em):",
+          "subPrompt": "Gợi ý: Hello! My name is... / I'm ... years old. / This is my friend, ...",
+          "sampleAnswer": "Hello! My name is Minh.\nI'm eight years old.\nThis is my friend, Lan.\nNice to meet you!",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Unit 4–5: Our Bodies & My Hobbies",
+      "subtitle": "Từ vựng, Ngữ pháp & Đọc hiểu (10 điểm) • Global Success 3",
+      "questions": [
+        {
+          "id": "ta2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & GRAMMAR (6 điểm)",
+          "text": "Odd one out (Chọn từ khác loại):",
+          "options": [
+            {
+              "key": "A",
+              "text": "nose"
+            },
+            {
+              "key": "B",
+              "text": "mouth"
+            },
+            {
+              "key": "C",
+              "text": "swimming"
+            },
+            {
+              "key": "D",
+              "text": "ears"
+            }
+          ],
+          "answer": "C",
+          "explain": "nose, mouth, ears là bộ phận cơ thể; swimming (bơi lội) là sở thích/hoạt động."
+        },
+        {
+          "id": "ta2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Choose the correct answer: 'What's your hobby?' — 'I like _______.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "draw"
+            },
+            {
+              "key": "B",
+              "text": "drawing"
+            },
+            {
+              "key": "C",
+              "text": "draws"
+            },
+            {
+              "key": "D",
+              "text": "drew"
+            }
+          ],
+          "answer": "B",
+          "explain": "Sau 'I like ...' dùng động từ thêm '-ing': I like drawing / singing / cooking."
+        },
+        {
+          "id": "ta2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "'Touch your _______!' (Hãy chạm vào mái tóc của con!)",
+          "options": [
+            {
+              "key": "A",
+              "text": "hand"
+            },
+            {
+              "key": "B",
+              "text": "hair"
+            },
+            {
+              "key": "C",
+              "text": "eye"
+            },
+            {
+              "key": "D",
+              "text": "face"
+            }
+          ],
+          "answer": "B",
+          "explain": "hair = mái tóc (hand = bàn tay, eye = mắt, face = khuôn mặt)."
+        },
+        {
+          "id": "ta2_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1.5,
+          "text": "Match the English phrases with Vietnamese meanings:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Open your mouth!"
+            },
+            {
+              "id": "2",
+              "label": "2. I like singing."
+            },
+            {
+              "id": "3",
+              "label": "3. Touch your nose!"
+            },
+            {
+              "id": "4",
+              "label": "4. I like running."
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Mình thích chạy bộ."
+            },
+            {
+              "id": "b",
+              "label": "b. Hãy chạm vào mũi!"
+            },
+            {
+              "id": "c",
+              "label": "c. Há miệng ra nào!"
+            },
+            {
+              "id": "d",
+              "label": "d. Mình thích ca hát."
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "b",
+            "4": "a"
+          },
+          "explain": "1-c, 2-d, 3-b, 4-a."
+        },
+        {
+          "id": "ta2_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Complete the sentences with the given words:",
+          "wordBank": [
+            "hobby",
+            "painting",
+            "eyes",
+            "ears",
+            "swimming"
+          ],
+          "parts": [
+            "1. We see with our ",
+            {
+              "blankIndex": 0,
+              "answer": "eyes"
+            },
+            ".",
+            "\n2. We listen with our ",
+            {
+              "blankIndex": 1,
+              "answer": "ears"
+            },
+            ".",
+            "\n3. A: What's your ",
+            {
+              "blankIndex": 2,
+              "answer": "hobby"
+            },
+            "? — B: It's ",
+            {
+              "blankIndex": 3,
+              "answer": "swimming"
+            },
+            "."
+          ],
+          "explain": "eyes (mắt để nhìn), ears (tai để nghe), hobby (sở thích), swimming (bơi lội)."
+        },
+        {
+          "id": "ta2_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 2,
+          "section": "II. READING & WRITING (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-rose-50 border border-rose-200 text-slate-800 space-y-1.5\">\n                <div class=\"font-extrabold text-rose-900\">Read the text:</div>\n                <p>Hi, I'm Bill. I have many hobbies. I like painting and swimming. My sister Mary likes singing and dancing. We don't like cooking.</p>\n              </div>",
+          "text": "What does Mary like doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Painting and swimming"
+            },
+            {
+              "key": "B",
+              "text": "Singing and dancing"
+            },
+            {
+              "key": "C",
+              "text": "Cooking and running"
+            },
+            {
+              "key": "D",
+              "text": "Walking and swimming"
+            }
+          ],
+          "answer": "B",
+          "explain": "Đoạn văn viết: 'My sister Mary likes singing and dancing'."
+        },
+        {
+          "id": "ta2_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "text": "Reorder the words & write about your hobby (Sắp xếp từ thành câu và viết 1 câu về sở thích của em):",
+          "subPrompt": "a) your / What's / hobby / ?\nb) like / I / books / reading / .\nc) Write 1 sentence about what you like doing:",
+          "sampleAnswer": "a) What's your hobby?\nb) I like reading books.\nc) I like drawing and swimming.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Unit 6–7: Our School & Classroom Instructions",
+      "subtitle": "Từ vựng, Ngữ pháp & Đọc hiểu (10 điểm) • Global Success 3",
+      "questions": [
+        {
+          "id": "ta3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & GRAMMAR (6 điểm)",
+          "text": "Choose the correct answer: 'Is this our library?' — 'Yes, _______.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "it is"
+            },
+            {
+              "key": "B",
+              "text": "it isn't"
+            },
+            {
+              "key": "C",
+              "text": "they are"
+            },
+            {
+              "key": "D",
+              "text": "I am"
+            }
+          ],
+          "answer": "A",
+          "explain": "Câu hỏi 'Is this ...?' trả lời khẳng định là 'Yes, it is.'."
+        },
+        {
+          "id": "ta3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Choose the correct answer: 'May I _______?' — 'Yes, you can.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "come in"
+            },
+            {
+              "key": "B",
+              "text": "comes in"
+            },
+            {
+              "key": "C",
+              "text": "coming in"
+            },
+            {
+              "key": "D",
+              "text": "came in"
+            }
+          ],
+          "answer": "A",
+          "explain": "Sau 'May I ...?' dùng động từ nguyên thể: 'May I come in?' / 'May I go out?'."
+        },
+        {
+          "id": "ta3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Where do students read books at school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the playground"
+            },
+            {
+              "key": "B",
+              "text": "In the library"
+            },
+            {
+              "key": "C",
+              "text": "In the art room"
+            },
+            {
+              "key": "D",
+              "text": "In the music room"
+            }
+          ],
+          "answer": "B",
+          "explain": "Students read books in the library (thư viện)."
+        },
+        {
+          "id": "ta3_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1.5,
+          "text": "Match the classroom instructions (Nối mệnh lệnh lớp học):",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Stand up, please!"
+            },
+            {
+              "id": "2",
+              "label": "2. Sit down, please!"
+            },
+            {
+              "id": "3",
+              "label": "3. Open your book!"
+            },
+            {
+              "id": "4",
+              "label": "4. Be quiet, please!"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Hãy giữ trật tự nhé!"
+            },
+            {
+              "id": "b",
+              "label": "b. Mời các em ngồi xuống!"
+            },
+            {
+              "id": "c",
+              "label": "c. Hãy mở sách ra nào!"
+            },
+            {
+              "id": "d",
+              "label": "d. Mời cả lớp đứng lên!"
+            }
+          ],
+          "answer": {
+            "1": "d",
+            "2": "b",
+            "3": "c",
+            "4": "a"
+          },
+          "explain": "1-d, 2-b, 3-c, 4-a."
+        },
+        {
+          "id": "ta3_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Complete the sentences:",
+          "wordBank": [
+            "go",
+            "classroom",
+            "computer",
+            "speak",
+            "close"
+          ],
+          "parts": [
+            "1. Let's ",
+            {
+              "blankIndex": 0,
+              "answer": "go"
+            },
+            " to the art room.",
+            "\n2. This is our ",
+            {
+              "blankIndex": 1,
+              "answer": "computer"
+            },
+            " room.",
+            "\n3. Please ",
+            {
+              "blankIndex": 2,
+              "answer": "close"
+            },
+            " your book and listen.",
+            "\n4. May I ",
+            {
+              "blankIndex": 3,
+              "answer": "speak"
+            },
+            " Vietnamese?"
+          ],
+          "explain": "Thứ tự: go, computer, close, speak."
+        },
+        {
+          "id": "ta3_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 2,
+          "section": "II. READING & WRITING (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-slate-800 space-y-1.5\">\n                <div class=\"font-extrabold text-emerald-900\">Read the passage:</div>\n                <p>Welcome to our school! It is big and beautiful. This is our classroom. It is clean. That is the music room. We sing songs there. Let's go to the playground at break time!</p>\n              </div>",
+          "text": "True (Đ) or False (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "The school is small.",
+              "answer": "S"
+            },
+            {
+              "id": "b",
+              "text": "The classroom is clean.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Students sing songs in the music room.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "They go to the library at break time.",
+              "answer": "S"
+            }
+          ],
+          "explain": "The school is big and beautiful; at break time they go to the playground."
+        },
+        {
+          "id": "ta3_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "text": "Reorder the words to make correct sentences (Sắp xếp từ thành câu hoàn chỉnh):",
+          "subPrompt": "a) to / Let's / library / go / the / .\nb) our / Is / that / school / ?\nc) I / May / out / go / ?",
+          "sampleAnswer": "a) Let's go to the library.\nb) Is that our school?\nc) May I go out?",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Unit 8–9: School Things & Colours",
+      "subtitle": "Từ vựng, Ngữ pháp & Đọc hiểu (10 điểm) • Global Success 3",
+      "questions": [
+        {
+          "id": "ta4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & GRAMMAR (6 điểm)",
+          "text": "Choose the correct article: 'I have _______ eraser and _______ ruler.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "a / an"
+            },
+            {
+              "key": "B",
+              "text": "an / a"
+            },
+            {
+              "key": "C",
+              "text": "a / a"
+            },
+            {
+              "key": "D",
+              "text": "an / an"
+            }
+          ],
+          "answer": "B",
+          "explain": "'eraser' bắt đầu bằng nguyên âm 'e' → dùng 'an eraser'; 'ruler' dùng 'a ruler'."
+        },
+        {
+          "id": "ta4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "'Do you have a school bag?' — 'No, I _______.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "do"
+            },
+            {
+              "key": "B",
+              "text": "don't"
+            },
+            {
+              "key": "C",
+              "text": "am not"
+            },
+            {
+              "key": "D",
+              "text": "isn't"
+            }
+          ],
+          "answer": "B",
+          "explain": "Câu hỏi 'Do you have ...?' trả lời phủ định là 'No, I don't.'."
+        },
+        {
+          "id": "ta4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "'What colour _______ your pens?' — 'They are blue.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "is"
+            },
+            {
+              "key": "B",
+              "text": "am"
+            },
+            {
+              "key": "C",
+              "text": "are"
+            },
+            {
+              "key": "D",
+              "text": "do"
+            }
+          ],
+          "answer": "C",
+          "explain": "'your pens' là danh từ số nhiều → dùng 'are': 'What colour are your pens?'."
+        },
+        {
+          "id": "ta4_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1.5,
+          "text": "Match the school things with their common colours/descriptions:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. What colour is the leaf?"
+            },
+            {
+              "id": "2",
+              "label": "2. What colour is the sky?"
+            },
+            {
+              "id": "3",
+              "label": "3. What colour is the sun?"
+            },
+            {
+              "id": "4",
+              "label": "4. What colour are the clouds?"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. It is yellow."
+            },
+            {
+              "id": "b",
+              "label": "b. They are white."
+            },
+            {
+              "id": "c",
+              "label": "c. It is green."
+            },
+            {
+              "id": "d",
+              "label": "d. It is blue."
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "a",
+            "4": "b"
+          },
+          "explain": "1-c (leaf: green), 2-d (sky: blue), 3-a (sun: yellow), 4-b (clouds: white)."
+        },
+        {
+          "id": "ta4_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Fill in the missing words:",
+          "wordBank": [
+            "pencil case",
+            "have",
+            "orange",
+            "notebooks",
+            "red"
+          ],
+          "parts": [
+            "1. Do you ",
+            {
+              "blankIndex": 0,
+              "answer": "have"
+            },
+            " a pen? — Yes, I do.",
+            "\n2. Put your pencils in the ",
+            {
+              "blankIndex": 1,
+              "answer": "pencil case"
+            },
+            ".",
+            "\n3. I have two ",
+            {
+              "blankIndex": 2,
+              "answer": "notebooks"
+            },
+            ". They are ",
+            {
+              "blankIndex": 3,
+              "answer": "orange"
+            },
+            "."
+          ],
+          "explain": "Thứ tự: have, pencil case, notebooks, orange."
+        },
+        {
+          "id": "ta4_q6",
+          "num": 6,
+          "type": "mcq",
+          "points": 2,
+          "section": "II. READING & WRITING (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-amber-50 border border-amber-200 text-slate-800 space-y-1.5\">\n                <div class=\"font-extrabold text-amber-900\">Read the passage:</div>\n                <p>This is my school bag. It is brown. Inside my school bag, I have a red pencil case, a blue ruler, an eraser and three notebooks. I like my school things very much.</p>\n              </div>",
+          "text": "What colour is the ruler?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Brown"
+            },
+            {
+              "key": "B",
+              "text": "Red"
+            },
+            {
+              "key": "C",
+              "text": "Blue"
+            },
+            {
+              "key": "D",
+              "text": "Yellow"
+            }
+          ],
+          "answer": "C",
+          "explain": "Đoạn văn viết: 'a red pencil case, a blue ruler'."
+        },
+        {
+          "id": "ta4_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "text": "Write 3 sentences about your school things and their colours (Viết 3 câu kể đồ dùng học tập và màu sắc của chúng):",
+          "subPrompt": "Gợi ý: I have a/an... / It is... / They are...",
+          "sampleAnswer": "I have a blue school bag.\nI have a yellow ruler and an eraser.\nMy pens are black.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Unit 10 & Tổng Ôn Học Kì 1 (Unit 1–10)",
+      "subtitle": "Break Time Activities + Tổng hợp Unit 1–10 (10 điểm) • Global Success 3",
+      "questions": [
+        {
+          "id": "ta5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & GRAMMAR (6 điểm)",
+          "text": "Choose the correct answer: 'What do you do at break time?' — 'I _______ badminton.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "do"
+            },
+            {
+              "key": "B",
+              "text": "play"
+            },
+            {
+              "key": "C",
+              "text": "chat"
+            },
+            {
+              "key": "D",
+              "text": "sing"
+            }
+          ],
+          "answer": "B",
+          "explain": "Các môn thể thao/trò chơi như football, badminton, basketball, chess dùng với động từ 'play'."
+        },
+        {
+          "id": "ta5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Choose the correct verb: 'I _______ word puzzles at break time.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "play"
+            },
+            {
+              "key": "B",
+              "text": "do"
+            },
+            {
+              "key": "C",
+              "text": "chat"
+            },
+            {
+              "key": "D",
+              "text": "open"
+            }
+          ],
+          "answer": "B",
+          "explain": "Mẫu câu chuẩn Unit 10: 'I do word puzzles.' (Mình giải trò chơi ô chữ)."
+        },
+        {
+          "id": "ta5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Odd one out (Chọn từ khác loại):",
+          "options": [
+            {
+              "key": "A",
+              "text": "chess"
+            },
+            {
+              "key": "B",
+              "text": "table tennis"
+            },
+            {
+              "key": "C",
+              "text": "basketball"
+            },
+            {
+              "key": "D",
+              "text": "eraser"
+            }
+          ],
+          "answer": "D",
+          "explain": "chess, table tennis, basketball là môn thể thao/trò chơi; eraser là đồ dùng học tập."
+        },
+        {
+          "id": "ta5_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1.5,
+          "text": "Match each question (Unit 1–10) with the best response:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. What do you do at break time?"
+            },
+            {
+              "id": "2",
+              "label": "2. Do you have a pencil?"
+            },
+            {
+              "id": "3",
+              "label": "3. What colour is it?"
+            },
+            {
+              "id": "4",
+              "label": "4. May I sit down?"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. It's purple."
+            },
+            {
+              "id": "b",
+              "label": "b. Yes, you can."
+            },
+            {
+              "id": "c",
+              "label": "c. I play chess."
+            },
+            {
+              "id": "d",
+              "label": "d. Yes, I do."
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "a",
+            "4": "b"
+          },
+          "explain": "1-c, 2-d, 3-a, 4-b."
+        },
+        {
+          "id": "ta5_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Complete the sentences:",
+          "wordBank": [
+            "chat",
+            "football",
+            "break time",
+            "volleyball",
+            "friends"
+          ],
+          "parts": [
+            "1. What do you do at ",
+            {
+              "blankIndex": 0,
+              "answer": "break time"
+            },
+            "?",
+            "\n2. I play ",
+            {
+              "blankIndex": 1,
+              "answer": "football"
+            },
+            " with my classmates.",
+            "\n3. Lucy and Mai ",
+            {
+              "blankIndex": 2,
+              "answer": "chat"
+            },
+            " with their ",
+            {
+              "blankIndex": 3,
+              "answer": "friends"
+            },
+            "."
+          ],
+          "explain": "Thứ tự: break time, football, chat, friends."
+        },
+        {
+          "id": "ta5_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 2,
+          "section": "II. READING & WRITING (4 điểm)",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-violet-50 border border-violet-200 text-slate-800 space-y-1.5\">\n                <div class=\"font-extrabold text-violet-900\">Read the passage:</div>\n                <p>Hello, I'm Quan. At break time, my friends and I go to the playground. Nam and Phong play football. Mai and Linh play badminton. I like playing chess with Minh. We are very happy.</p>\n              </div>",
+          "text": "Read and choose True (Đ) or False (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Quan and his friends go to the playground at break time.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Nam and Phong play basketball.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Mai and Linh play badminton.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Quan plays chess with Minh.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Nam and Phong play football (not basketball)."
+        },
+        {
+          "id": "ta5_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "text": "Write 3 sentences about what you and your friends do at break time:",
+          "subPrompt": "Gợi ý: At break time, I play... / My friend ... plays... / We like...",
+          "sampleAnswer": "At break time, I go to the playground.\nI play badminton with Hoa.\nNam and Binh play football. We are happy!",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

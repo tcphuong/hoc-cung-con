@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "our-school",
+  "order": 6,
+  "unitLabel": "Unit 6",
+  "emoji": "🏫",
+  "title": "Our School",
+  "fullTitle": "Bé Học Về Trường Học (Our School)",
+  "subtitle": "Trường học",
+  "items": [
+    {
+      "id": "school",
+      "en": "School",
+      "audio": "school",
+      "ipa": "/skuːl/",
+      "vi": "Trường học",
+      "emoji": "🏫",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "This is our school.",
+      "sentVi": "Đây là trường học của chúng mình."
+    },
+    {
+      "id": "classroom",
+      "en": "Classroom",
+      "audio": "classroom",
+      "ipa": "/ˈklæsruːm/",
+      "vi": "Phòng học",
+      "emoji": "🪑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Our classroom is clean.",
+      "sentVi": "Phòng học của chúng mình thật sạch."
+    },
+    {
+      "id": "library",
+      "en": "Library",
+      "audio": "library",
+      "ipa": "/ˈlaɪbreri/",
+      "vi": "Thư viện",
+      "emoji": "📚",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Let's go to the library.",
+      "sentVi": "Cùng đi thư viện đọc sách nhé."
+    },
+    {
+      "id": "playground",
+      "en": "Playground",
+      "audio": "playground",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "vi": "Sân chơi",
+      "emoji": "🛝",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "We play in the playground.",
+      "sentVi": "Chúng mình chơi ở sân trường."
+    },
+    {
+      "id": "computer",
+      "en": "Computer Room",
+      "audio": "computer",
+      "ipa": "/kəmˈpjuːtər ruːm/",
+      "vi": "Phòng máy tính",
+      "emoji": "💻",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I like the computer room.",
+      "sentVi": "Con thích phòng máy tính."
+    },
+    {
+      "id": "music",
+      "en": "Music Room",
+      "audio": "music",
+      "ipa": "/ˈmjuːzɪk ruːm/",
+      "vi": "Phòng âm nhạc",
+      "emoji": "🎵",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "We sing in the music room.",
+      "sentVi": "Chúng mình hát ở phòng âm nhạc."
+    },
+    {
+      "id": "art",
+      "en": "Art Room",
+      "audio": "art",
+      "ipa": "/ɑːrt ruːm/",
+      "vi": "Phòng mỹ thuật",
+      "emoji": "🎨",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Let's draw in the art room.",
+      "sentVi": "Cùng vẽ ở phòng mỹ thuật nhé."
+    },
+    {
+      "id": "gym",
+      "en": "Gym",
+      "audio": "gym",
+      "ipa": "/dʒɪm/",
+      "vi": "Phòng thể dục",
+      "emoji": "🏀",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The gym is very big.",
+      "sentVi": "Phòng thể dục rất rộng."
+    },
+    {
+      "id": "canteen",
+      "en": "Canteen",
+      "audio": "canteen",
+      "ipa": "/kænˈtiːn/",
+      "vi": "Nhà ăn / Căn-tin",
+      "emoji": "🍱",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "We eat lunch in the canteen.",
+      "sentVi": "Chúng mình ăn trưa ở nhà ăn."
+    },
+    {
+      "id": "garden",
+      "en": "School Garden",
+      "audio": "garden",
+      "ipa": "/ˈɡɑːrdn/",
+      "vi": "Vườn trường",
+      "emoji": "🌻",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Look at the school garden!",
+      "sentVi": "Nhìn khu vườn trường kìa!"
+    },
+    {
+      "id": "gate",
+      "en": "School Gate",
+      "audio": "gate",
+      "ipa": "/ɡeɪt/",
+      "vi": "Cổng trường",
+      "emoji": "🚪",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Meet me at the school gate.",
+      "sentVi": "Gặp mình ở cổng trường nhé."
+    },
+    {
+      "id": "board",
+      "en": "Blackboard",
+      "audio": "blackboard",
+      "ipa": "/ˈblækbɔːrd/",
+      "vi": "Bảng đen",
+      "emoji": "🟩",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Look at the blackboard.",
+      "sentVi": "Hãy nhìn lên bảng nhé."
+    }
+  ],
+  "song": {
+    "title": "My Classroom & Mr. Blackboard",
+    "videos": [
+      {
+        "id": "AKnUdOnsMWs",
+        "label": "🍎 My Classroom"
+      },
+      {
+        "id": "0DqkEfKXT5Y",
+        "label": "🏫 Mr. Blackboard"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Welcome to my "
+          },
+          {
+            "text": "school",
+            "part": "school"
+          },
+          {
+            "text": ", my "
+          },
+          {
+            "text": "classroom",
+            "part": "classroom"
+          },
+          {
+            "text": ", and my "
+          },
+          {
+            "text": "library",
+            "part": "library"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Chào mừng đến trường học, lớp học và thư viện của mình!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Let's go to the "
+          },
+          {
+            "text": "art room",
+            "part": "art"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "music room",
+            "part": "music"
+          },
+          {
+            "text": ", and the "
+          },
+          {
+            "text": "playground",
+            "part": "playground"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Cùng đi đến phòng mỹ thuật, phòng âm nhạc và sân chơi nào!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Phòng Ở Trường"
+}

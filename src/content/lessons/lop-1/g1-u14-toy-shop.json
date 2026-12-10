@@ -1,0 +1,238 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u14-toy-shop",
+  "order": 14,
+  "unitLabel": "Unit 14",
+  "emoji": "🧸",
+  "title": "In the Toy Shop",
+  "fullTitle": "Lớp 1 • Unit 14: In the Toy Shop",
+  "subtitle": "Cửa hàng đồ chơi",
+  "items": [
+    {
+      "id": "teddy",
+      "en": "Teddy Bear",
+      "audio": "teddy",
+      "ipa": "/ˈtedi ber/",
+      "vi": "Gấu bông",
+      "emoji": "🧸",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I can see a teddy bear.",
+      "sentVi": "Con thấy một chú gấu bông."
+    },
+    {
+      "id": "tiger",
+      "en": "Tiger",
+      "audio": "tiger",
+      "ipa": "/ˈtaɪɡər/",
+      "vi": "Hổ đồ chơi",
+      "emoji": "🐯",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I can see a tiger.",
+      "sentVi": "Con thấy một chú hổ."
+    },
+    {
+      "id": "top",
+      "en": "Top",
+      "audio": "top",
+      "ipa": "/tɑːp/",
+      "vi": "Con quay",
+      "emoji": "🪀",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Spin the top!",
+      "sentVi": "Xoay con quay nào!"
+    },
+    {
+      "id": "turtle",
+      "en": "Turtle",
+      "audio": "turtle",
+      "ipa": "/ˈtɜːrtl/",
+      "vi": "Rùa đồ chơi",
+      "emoji": "🐢",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A cute green turtle.",
+      "sentVi": "Chú rùa xanh dễ thương."
+    },
+    {
+      "id": "train",
+      "en": "Train",
+      "audio": "train",
+      "ipa": "/treɪn/",
+      "vi": "Tàu hỏa",
+      "emoji": "🚂",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Choo-choo train!",
+      "sentVi": "Tàu hỏa xình xịch!"
+    },
+    {
+      "id": "truck",
+      "en": "Truck",
+      "audio": "truck",
+      "ipa": "/trʌk/",
+      "vi": "Xe tải",
+      "emoji": "🚚",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A yellow truck.",
+      "sentVi": "Chiếc xe tải màu vàng."
+    },
+    {
+      "id": "robot",
+      "en": "Robot",
+      "audio": "robot",
+      "ipa": "/ˈroʊbɑːt/",
+      "vi": "Rô-bốt",
+      "emoji": "🤖",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A cool robot!",
+      "sentVi": "Chú rô-bốt thật ngầu!"
+    },
+    {
+      "id": "doll",
+      "en": "Doll",
+      "audio": "doll",
+      "ipa": "/dɑːl/",
+      "vi": "Búp bê",
+      "emoji": "🪆",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "A pretty doll.",
+      "sentVi": "Búp bê xinh xắn."
+    },
+    {
+      "id": "puzzle",
+      "en": "Puzzle",
+      "audio": "puzzle",
+      "ipa": "/ˈpʌzl/",
+      "vi": "Xếp hình",
+      "emoji": "🧩",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Let's do a puzzle.",
+      "sentVi": "Cùng chơi xếp hình nhé."
+    },
+    {
+      "id": "blocks",
+      "en": "Blocks",
+      "audio": "block",
+      "ipa": "/blɑːks/",
+      "vi": "Khối gỗ",
+      "emoji": "🧱",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Colorful blocks.",
+      "sentVi": "Những khối gỗ nhiều màu."
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "audio": "kite",
+      "ipa": "/kaɪt/",
+      "vi": "Cánh diều",
+      "emoji": "🪁",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Fly a kite!",
+      "sentVi": "Thả diều nào!"
+    },
+    {
+      "id": "drum",
+      "en": "Drum",
+      "audio": "drum",
+      "ipa": "/drʌm/",
+      "vi": "Cái trống",
+      "emoji": "🥁",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "Play the drum!",
+      "sentVi": "Đánh trống nào!"
+    }
+  ],
+  "song": {
+    "title": "I Have A Toy & What's Inside The Toy Box?",
+    "videos": [
+      {
+        "id": "KkB3jcqyQ5g",
+        "label": "🎁 I Have A Toy"
+      },
+      {
+        "id": "GGbm73UAfUs",
+        "label": "🧸 Inside The Toy Box"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I can see a "
+          },
+          {
+            "text": "teddy bear",
+            "part": "teddy"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "tiger",
+            "part": "tiger"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "top",
+            "part": "top"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "turtle",
+            "part": "turtle"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thấy gấu bông, chú hổ, con quay và chú rùa!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look inside the toy shop: a "
+          },
+          {
+            "text": "train",
+            "part": "train"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "robot",
+            "part": "robot"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "doll",
+            "part": "doll"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn vào tiệm đồ chơi: tàu hỏa, rô-bốt và búp bê!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Chơi"
+}

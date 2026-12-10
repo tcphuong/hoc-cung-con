@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u03-street-market",
+  "order": 3,
+  "unitLabel": "Unit 3",
+  "emoji": "🛒",
+  "title": "At the Street Market",
+  "fullTitle": "Lớp 1 • Unit 3: At the Street Market",
+  "subtitle": "Chợ đường phố",
+  "items": [
+    {
+      "id": "apple",
+      "en": "Apple",
+      "audio": "apple",
+      "ipa": "/ˈæpl/",
+      "vi": "Quả táo",
+      "emoji": "🍎",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "An apple, please!",
+      "sentVi": "Cho con một quả táo ạ!"
+    },
+    {
+      "id": "bag",
+      "en": "Bag",
+      "audio": "bag",
+      "ipa": "/bæɡ/",
+      "vi": "Cái túi",
+      "emoji": "👜",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Put apples in the bag.",
+      "sentVi": "Bỏ táo vào túi nhé."
+    },
+    {
+      "id": "can",
+      "en": "Can",
+      "audio": "can",
+      "ipa": "/kæn/",
+      "vi": "Lon nước",
+      "emoji": "🥫",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A can of juice.",
+      "sentVi": "Một lon nước ép."
+    },
+    {
+      "id": "hat",
+      "en": "Hat",
+      "audio": "hat",
+      "ipa": "/hæt/",
+      "vi": "Cái mũ / Nón",
+      "emoji": "👒",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I wear a hat.",
+      "sentVi": "Con đội mũ."
+    },
+    {
+      "id": "banana",
+      "en": "Banana",
+      "audio": "banana",
+      "ipa": "/bəˈnænə/",
+      "vi": "Quả chuối",
+      "emoji": "🍌",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "A yellow banana.",
+      "sentVi": "Quả chuối màu vàng."
+    },
+    {
+      "id": "orange",
+      "en": "Orange",
+      "audio": "orange",
+      "ipa": "/ˈɔːrɪndʒ/",
+      "vi": "Quả cam",
+      "emoji": "🍊",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Sweet orange!",
+      "sentVi": "Quả cam ngọt!"
+    },
+    {
+      "id": "mango",
+      "en": "Mango",
+      "audio": "mango",
+      "ipa": "/ˈmæŋɡoʊ/",
+      "vi": "Quả xoài",
+      "emoji": "🥭",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I love mango.",
+      "sentVi": "Con thích quả xoài."
+    },
+    {
+      "id": "pear",
+      "en": "Pear",
+      "audio": "pear",
+      "ipa": "/per/",
+      "vi": "Quả lê",
+      "emoji": "🍐",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A green pear.",
+      "sentVi": "Quả lê xanh."
+    },
+    {
+      "id": "carrot",
+      "en": "Carrot",
+      "audio": "carrot",
+      "ipa": "/ˈkærət/",
+      "vi": "Củ cà rốt",
+      "emoji": "🥕",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Fresh carrots!",
+      "sentVi": "Cà rốt tươi ngon!"
+    },
+    {
+      "id": "tomato",
+      "en": "Tomato",
+      "audio": "tomato",
+      "ipa": "/təˈmeɪtoʊ/",
+      "vi": "Quả cà chua",
+      "emoji": "🍅",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A red tomato.",
+      "sentVi": "Quả cà chua đỏ."
+    },
+    {
+      "id": "basket",
+      "en": "Basket",
+      "audio": "basket",
+      "ipa": "/ˈbæskɪt/",
+      "vi": "Cái giỏ",
+      "emoji": "🧺",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Carry the basket.",
+      "sentVi": "Xách cái giỏ nhé."
+    },
+    {
+      "id": "jam",
+      "en": "Jam",
+      "audio": "jam",
+      "ipa": "/dʒæm/",
+      "vi": "Mứt trái cây",
+      "emoji": "🍓",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Strawberry jam.",
+      "sentVi": "Mứt dâu tây."
+    }
+  ],
+  "song": {
+    "title": "Apples & Bananas",
+    "videos": [
+      {
+        "id": "r5WLXZspD1M",
+        "label": "🍎 Apples & Bananas"
+      },
+      {
+        "id": "frN3nvhIHUk",
+        "label": "🥦 Do You Like...?"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I like to eat "
+          },
+          {
+            "text": "apples",
+            "part": "apple"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "bananas",
+            "part": "banana"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích ăn táo và chuối!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Put the "
+          },
+          {
+            "text": "hat",
+            "part": "hat"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "can",
+            "part": "can"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "oranges",
+            "part": "orange"
+          },
+          {
+            "text": " in the "
+          },
+          {
+            "text": "bag",
+            "part": "bag"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Bỏ mũ, lon nước và cam vào trong túi nào!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Ở Chợ"
+}

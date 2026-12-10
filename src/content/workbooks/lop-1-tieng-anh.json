@@ -1,0 +1,1913 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "kind": "g1",
+  "title": "Sách Bài Tập Tiếng Anh Lớp 1",
+  "subtitle": "16 Unit • Nghe & Khoanh tròn • Nhìn & Nối từ • Điền chữ cái",
+  "units": [
+    {
+      "id": "1",
+      "name": "Unit 1: Playground",
+      "vi": "Sân chơi",
+      "words": [
+        {
+          "w": "Ball",
+          "a": "ball",
+          "e": "⚽",
+          "vi": "Quả bóng",
+          "miss": "B_LL",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "O",
+            "U"
+          ]
+        },
+        {
+          "w": "Bike",
+          "a": "bike",
+          "e": "🚲",
+          "vi": "Xe đạp",
+          "miss": "B_KE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Book",
+          "a": "book",
+          "e": "📖",
+          "vi": "Quyển sách",
+          "miss": "BO_K",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Slide",
+          "a": "slide",
+          "e": "🛝",
+          "vi": "Cầu trượt",
+          "miss": "SL_DE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "E",
+            "A",
+            "O"
+          ]
+        },
+        {
+          "w": "Swing",
+          "a": "swing",
+          "e": "🪁",
+          "vi": "Xích đu",
+          "miss": "SW_NG",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Bench",
+          "a": "bench",
+          "e": "🪑",
+          "vi": "Ghế dài",
+          "miss": "B_NCH",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Bell",
+          "a": "bell",
+          "e": "🔔",
+          "vi": "Cái chuông",
+          "miss": "B_LL",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Tree",
+          "a": "tree",
+          "e": "🌳",
+          "vi": "Cây xanh",
+          "miss": "TR_E",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Unit 2: Dining Room",
+      "vi": "Phòng ăn",
+      "words": [
+        {
+          "w": "Cake",
+          "a": "cake",
+          "e": "🎂",
+          "vi": "Bánh kem",
+          "miss": "C_KE",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Car",
+          "a": "car",
+          "e": "🚗",
+          "vi": "Ô tô",
+          "miss": "C_R",
+          "ans": "A",
+          "opts": [
+            "A",
+            "O",
+            "U",
+            "E"
+          ]
+        },
+        {
+          "w": "Cat",
+          "a": "cat",
+          "e": "🐱",
+          "vi": "Con mèo",
+          "miss": "C_T",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Cup",
+          "a": "cup",
+          "e": "☕",
+          "vi": "Cái cốc",
+          "miss": "C_P",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Spoon",
+          "a": "spoon",
+          "e": "🥄",
+          "vi": "Cái thìa",
+          "miss": "SP_ON",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Bowl",
+          "a": "bowl",
+          "e": "🥣",
+          "vi": "Cái bát",
+          "miss": "B_WL",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "I"
+          ]
+        },
+        {
+          "w": "Cookie",
+          "a": "cookie",
+          "e": "🍪",
+          "vi": "Bánh quy",
+          "miss": "C_OKIE",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Candle",
+          "a": "candle",
+          "e": "🕯️",
+          "vi": "Ngọn nến",
+          "miss": "C_NDLE",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Unit 3: Street Market",
+      "vi": "Ở chợ",
+      "words": [
+        {
+          "w": "Apple",
+          "a": "apple",
+          "e": "🍎",
+          "vi": "Quả táo",
+          "miss": "_PPLE",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Bag",
+          "a": "bag",
+          "e": "👜",
+          "vi": "Cái túi",
+          "miss": "B_G",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Can",
+          "a": "can",
+          "e": "🥫",
+          "vi": "Lon nước",
+          "miss": "C_N",
+          "ans": "A",
+          "opts": [
+            "A",
+            "O",
+            "E",
+            "I"
+          ]
+        },
+        {
+          "w": "Hat",
+          "a": "hat",
+          "e": "👒",
+          "vi": "Cái mũ",
+          "miss": "H_T",
+          "ans": "A",
+          "opts": [
+            "A",
+            "O",
+            "U",
+            "E"
+          ]
+        },
+        {
+          "w": "Banana",
+          "a": "banana",
+          "e": "🍌",
+          "vi": "Quả chuối",
+          "miss": "B_NANA",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Orange",
+          "a": "orange",
+          "e": "🍊",
+          "vi": "Quả cam",
+          "miss": "_RANGE",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Mango",
+          "a": "mango",
+          "e": "🥭",
+          "vi": "Quả xoài",
+          "miss": "M_NGO",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Pear",
+          "a": "pear",
+          "e": "🍐",
+          "vi": "Quả lê",
+          "miss": "P_AR",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Unit 4: Bedroom",
+      "vi": "Phòng ngủ",
+      "words": [
+        {
+          "w": "Desk",
+          "a": "desk",
+          "e": "🖥️",
+          "vi": "Bàn học",
+          "miss": "D_SK",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Dog",
+          "a": "dog",
+          "e": "🐶",
+          "vi": "Con chó",
+          "miss": "D_G",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "U",
+            "I"
+          ]
+        },
+        {
+          "w": "Door",
+          "a": "door",
+          "e": "🚪",
+          "vi": "Cửa ra vào",
+          "miss": "DO_R",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Duck",
+          "a": "duck",
+          "e": "🦆",
+          "vi": "Con vịt",
+          "miss": "D_CK",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Bed",
+          "a": "bed",
+          "e": "🛏️",
+          "vi": "Cái giường",
+          "miss": "B_D",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Doll",
+          "a": "doll",
+          "e": "🪆",
+          "vi": "Búp bê",
+          "miss": "D_LL",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Lamp",
+          "a": "lamp",
+          "e": "💡",
+          "vi": "Đèn ngủ",
+          "miss": "L_MP",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Clock",
+          "a": "clock",
+          "e": "⏰",
+          "vi": "Đồng hồ",
+          "miss": "CL_CK",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Unit 5: Fish & Chips",
+      "vi": "Cửa hàng ăn",
+      "words": [
+        {
+          "w": "Fish",
+          "a": "fish",
+          "e": "🐟",
+          "vi": "Con cá",
+          "miss": "F_SH",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Chips",
+          "a": "chips",
+          "e": "🍟",
+          "vi": "Khoai chiên",
+          "miss": "CH_PS",
+          "ans": "I",
+          "opts": [
+            "I",
+            "E",
+            "A",
+            "U"
+          ]
+        },
+        {
+          "w": "Chicken",
+          "a": "chicken",
+          "e": "🍗",
+          "vi": "Thịt gà",
+          "miss": "CH_CKEN",
+          "ans": "I",
+          "opts": [
+            "I",
+            "E",
+            "A",
+            "O"
+          ]
+        },
+        {
+          "w": "Milk",
+          "a": "milk",
+          "e": "🥛",
+          "vi": "Sữa",
+          "miss": "M_LK",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Pizza",
+          "a": "pizza",
+          "e": "🍕",
+          "vi": "Bánh Pizza",
+          "miss": "P_ZZA",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Rice",
+          "a": "rice",
+          "e": "🍚",
+          "vi": "Cơm",
+          "miss": "R_CE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Egg",
+          "a": "egg",
+          "e": "🥚",
+          "vi": "Trứng",
+          "miss": "_GG",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Juice",
+          "a": "juice",
+          "e": "🧃",
+          "vi": "Nước ép",
+          "miss": "J_ICE",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Unit 6: Classroom",
+      "vi": "Lớp học",
+      "words": [
+        {
+          "w": "Pen",
+          "a": "pen",
+          "e": "🖊️",
+          "vi": "Bút mực",
+          "miss": "P_N",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Pencil",
+          "a": "pencil",
+          "e": "✏️",
+          "vi": "Bút chì",
+          "miss": "P_NCIL",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Red",
+          "a": "red",
+          "e": "🔴",
+          "vi": "Màu đỏ",
+          "miss": "R_D",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Bell",
+          "a": "bell",
+          "e": "🔔",
+          "vi": "Chuông",
+          "miss": "B_LL",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Eraser",
+          "a": "eraser",
+          "e": "🧼",
+          "vi": "Cục tẩy",
+          "miss": "_RASER",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Ruler",
+          "a": "ruler",
+          "e": "📏",
+          "vi": "Thước kẻ",
+          "miss": "R_LER",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Chair",
+          "a": "chair",
+          "e": "🪑",
+          "vi": "Cái ghế",
+          "miss": "CH_IR",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Board",
+          "a": "board",
+          "e": "🟩",
+          "vi": "Bảng lớp",
+          "miss": "B_ARD",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Unit 7: Garden",
+      "vi": "Khu vườn",
+      "words": [
+        {
+          "w": "Garden",
+          "a": "garden",
+          "e": "🏡",
+          "vi": "Khu vườn",
+          "miss": "_ARDEN",
+          "ans": "G",
+          "opts": [
+            "G",
+            "C",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "w": "Gate",
+          "a": "gate",
+          "e": "⛩️",
+          "vi": "Cái cổng",
+          "miss": "_ATE",
+          "ans": "G",
+          "opts": [
+            "G",
+            "K",
+            "D",
+            "T"
+          ]
+        },
+        {
+          "w": "Girl",
+          "a": "girl",
+          "e": "👧",
+          "vi": "Bé gái",
+          "miss": "_IRL",
+          "ans": "G",
+          "opts": [
+            "G",
+            "B",
+            "P",
+            "M"
+          ]
+        },
+        {
+          "w": "Goat",
+          "a": "goat",
+          "e": "🐐",
+          "vi": "Con dê",
+          "miss": "_OAT",
+          "ans": "G",
+          "opts": [
+            "G",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "w": "Flower",
+          "a": "flower",
+          "e": "🌸",
+          "vi": "Bông hoa",
+          "miss": "FL_WER",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Grass",
+          "a": "grass",
+          "e": "🌱",
+          "vi": "Bãi cỏ",
+          "miss": "_RASS",
+          "ans": "G",
+          "opts": [
+            "G",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "w": "Bee",
+          "a": "bee",
+          "e": "🐝",
+          "vi": "Con ong",
+          "miss": "B_E",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Frog",
+          "a": "frog",
+          "e": "🐸",
+          "vi": "Con ếch",
+          "miss": "FR_G",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Unit 8: In the Park",
+      "vi": "Công viên",
+      "words": [
+        {
+          "w": "Hair",
+          "a": "hair",
+          "e": "💇‍♀️",
+          "vi": "Mái tóc",
+          "miss": "_AIR",
+          "ans": "H",
+          "opts": [
+            "H",
+            "B",
+            "C",
+            "M"
+          ]
+        },
+        {
+          "w": "Hand",
+          "a": "hand",
+          "e": "✋",
+          "vi": "Bàn tay",
+          "miss": "_AND",
+          "ans": "H",
+          "opts": [
+            "H",
+            "L",
+            "S",
+            "B"
+          ]
+        },
+        {
+          "w": "Head",
+          "a": "head",
+          "e": "🙂",
+          "vi": "Cái đầu",
+          "miss": "_EAD",
+          "ans": "H",
+          "opts": [
+            "H",
+            "R",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "w": "Horse",
+          "a": "horse",
+          "e": "🐴",
+          "vi": "Con ngựa",
+          "miss": "_ORSE",
+          "ans": "H",
+          "opts": [
+            "H",
+            "M",
+            "C",
+            "P"
+          ]
+        },
+        {
+          "w": "Hat",
+          "a": "hat",
+          "e": "🧢",
+          "vi": "Cái mũ",
+          "miss": "_AT",
+          "ans": "H",
+          "opts": [
+            "H",
+            "B",
+            "C",
+            "M"
+          ]
+        },
+        {
+          "w": "Hill",
+          "a": "hill",
+          "e": "⛰️",
+          "vi": "Ngọn đồi",
+          "miss": "_ILL",
+          "ans": "H",
+          "opts": [
+            "H",
+            "B",
+            "M",
+            "P"
+          ]
+        },
+        {
+          "w": "Kite",
+          "a": "kite",
+          "e": "🪁",
+          "vi": "Cánh diều",
+          "miss": "K_TE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Happy",
+          "a": "happy",
+          "e": "😄",
+          "vi": "Vui vẻ",
+          "miss": "_APPY",
+          "ans": "H",
+          "opts": [
+            "H",
+            "B",
+            "M",
+            "S"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Unit 9: In the Shop",
+      "vi": "Cửa hàng",
+      "words": [
+        {
+          "w": "Clock",
+          "a": "clock",
+          "e": "⏰",
+          "vi": "Đồng hồ",
+          "miss": "CL_CK",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Lock",
+          "a": "lock",
+          "e": "🔒",
+          "vi": "Ổ khóa",
+          "miss": "L_CK",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "I"
+          ]
+        },
+        {
+          "w": "Mop",
+          "a": "mop",
+          "e": "🧹",
+          "vi": "Cây lau",
+          "miss": "M_P",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "U",
+            "I"
+          ]
+        },
+        {
+          "w": "Pot",
+          "a": "pot",
+          "e": "🍲",
+          "vi": "Cái nồi",
+          "miss": "P_T",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Box",
+          "a": "box",
+          "e": "📦",
+          "vi": "Cái hộp",
+          "miss": "B_X",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Fox",
+          "a": "fox",
+          "e": "🦊",
+          "vi": "Chú cáo",
+          "miss": "F_X",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "I",
+            "U"
+          ]
+        },
+        {
+          "w": "Socks",
+          "a": "socks",
+          "e": "🧦",
+          "vi": "Đôi tất",
+          "miss": "S_CKS",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "I"
+          ]
+        },
+        {
+          "w": "Shop",
+          "a": "shop",
+          "e": "🏪",
+          "vi": "Cửa hàng",
+          "miss": "SH_P",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Unit 10: At the Zoo",
+      "vi": "Sở thú",
+      "words": [
+        {
+          "w": "Monkey",
+          "a": "monkey",
+          "e": "🐒",
+          "vi": "Con khỉ",
+          "miss": "_ONKEY",
+          "ans": "M",
+          "opts": [
+            "M",
+            "N",
+            "B",
+            "P"
+          ]
+        },
+        {
+          "w": "Mouse",
+          "a": "mouse",
+          "e": "🐭",
+          "vi": "Con chuột",
+          "miss": "_OUSE",
+          "ans": "M",
+          "opts": [
+            "M",
+            "H",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "w": "Mango",
+          "a": "mango",
+          "e": "🥭",
+          "vi": "Quả xoài",
+          "miss": "_ANGO",
+          "ans": "M",
+          "opts": [
+            "M",
+            "L",
+            "B",
+            "T"
+          ]
+        },
+        {
+          "w": "Mother",
+          "a": "mother",
+          "e": "👩",
+          "vi": "Mẹ",
+          "miss": "_OTHER",
+          "ans": "M",
+          "opts": [
+            "M",
+            "F",
+            "B",
+            "S"
+          ]
+        },
+        {
+          "w": "Lion",
+          "a": "lion",
+          "e": "🦁",
+          "vi": "Sư tử",
+          "miss": "L_ON",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Tiger",
+          "a": "tiger",
+          "e": "🐯",
+          "vi": "Con hổ",
+          "miss": "T_GER",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Bear",
+          "a": "bear",
+          "e": "🐻",
+          "vi": "Con gấu",
+          "miss": "B_AR",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Panda",
+          "a": "panda",
+          "e": "🐼",
+          "vi": "Gấu trúc",
+          "miss": "P_NDA",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Unit 11: Bus Stop",
+      "vi": "Trạm xe buýt",
+      "words": [
+        {
+          "w": "Bus",
+          "a": "bus",
+          "e": "🚌",
+          "vi": "Xe buýt",
+          "miss": "B_S",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Truck",
+          "a": "truck",
+          "e": "🚚",
+          "vi": "Xe tải",
+          "miss": "TR_CK",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "O",
+            "E"
+          ]
+        },
+        {
+          "w": "Sun",
+          "a": "sun",
+          "e": "☀️",
+          "vi": "Mặt trời",
+          "miss": "S_N",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "O",
+            "I"
+          ]
+        },
+        {
+          "w": "Running",
+          "a": "running",
+          "e": "🏃",
+          "vi": "Đang chạy",
+          "miss": "R_NNING",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Taxi",
+          "a": "taxi",
+          "e": "🚕",
+          "vi": "Xe taxi",
+          "miss": "T_XI",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Train",
+          "a": "train",
+          "e": "🚂",
+          "vi": "Tàu hỏa",
+          "miss": "TR_IN",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Road",
+          "a": "road",
+          "e": "🛣️",
+          "vi": "Con đường",
+          "miss": "R_AD",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Helmet",
+          "a": "helmet",
+          "e": "⛑️",
+          "vi": "Mũ bảo hiểm",
+          "miss": "H_LMET",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Unit 12: At the Lake",
+      "vi": "Bên hồ",
+      "words": [
+        {
+          "w": "Lake",
+          "a": "lake",
+          "e": "🏞️",
+          "vi": "Hồ nước",
+          "miss": "_AKE",
+          "ans": "L",
+          "opts": [
+            "L",
+            "B",
+            "C",
+            "M"
+          ]
+        },
+        {
+          "w": "Leaf",
+          "a": "leaf",
+          "e": "🍃",
+          "vi": "Chiếc lá",
+          "miss": "_EAF",
+          "ans": "L",
+          "opts": [
+            "L",
+            "T",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "w": "Lemon",
+          "a": "lemon",
+          "e": "🍋",
+          "vi": "Quả chanh",
+          "miss": "_EMON",
+          "ans": "L",
+          "opts": [
+            "L",
+            "M",
+            "N",
+            "R"
+          ]
+        },
+        {
+          "w": "Boat",
+          "a": "boat",
+          "e": "⛵",
+          "vi": "Con thuyền",
+          "miss": "B_AT",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Duck",
+          "a": "duck",
+          "e": "🦆",
+          "vi": "Con vịt",
+          "miss": "D_CK",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Lotus",
+          "a": "lotus",
+          "e": "🪷",
+          "vi": "Hoa sen",
+          "miss": "_OTUS",
+          "ans": "L",
+          "opts": [
+            "L",
+            "B",
+            "M",
+            "N"
+          ]
+        },
+        {
+          "w": "Bridge",
+          "a": "bridge",
+          "e": "🌉",
+          "vi": "Cây cầu",
+          "miss": "BR_DGE",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Swan",
+          "a": "swan",
+          "e": "🦢",
+          "vi": "Thiên nga",
+          "miss": "SW_N",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Unit 13: Canteen",
+      "vi": "Nhà ăn",
+      "words": [
+        {
+          "w": "Banana",
+          "a": "banana",
+          "e": "🍌",
+          "vi": "Quả chuối",
+          "miss": "BA_ANA",
+          "ans": "N",
+          "opts": [
+            "N",
+            "M",
+            "L",
+            "P"
+          ]
+        },
+        {
+          "w": "Noodles",
+          "a": "noodles",
+          "e": "🍜",
+          "vi": "Mì / Phở",
+          "miss": "_OODLES",
+          "ans": "N",
+          "opts": [
+            "N",
+            "M",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "w": "Nuts",
+          "a": "nut",
+          "e": "🥜",
+          "vi": "Hạt",
+          "miss": "_UTS",
+          "ans": "N",
+          "opts": [
+            "N",
+            "C",
+            "B",
+            "M"
+          ]
+        },
+        {
+          "w": "Napkin",
+          "a": "napkin",
+          "e": "🧻",
+          "vi": "Khăn giấy",
+          "miss": "_APKIN",
+          "ans": "N",
+          "opts": [
+            "N",
+            "M",
+            "P",
+            "B"
+          ]
+        },
+        {
+          "w": "Soup",
+          "a": "soup",
+          "e": "🍲",
+          "vi": "Món súp",
+          "miss": "S_UP",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "I"
+          ]
+        },
+        {
+          "w": "Bread",
+          "a": "bread",
+          "e": "🍞",
+          "vi": "Bánh mì",
+          "miss": "BR_AD",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Milk",
+          "a": "milk",
+          "e": "🥛",
+          "vi": "Sữa",
+          "miss": "_ILK",
+          "ans": "M",
+          "opts": [
+            "M",
+            "N",
+            "S",
+            "B"
+          ]
+        },
+        {
+          "w": "Snack",
+          "a": "snack",
+          "e": "🥨",
+          "vi": "Đồ ăn nhẹ",
+          "miss": "SN_CK",
+          "ans": "A",
+          "opts": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Unit 14: Toy Shop",
+      "vi": "Tiệm đồ chơi",
+      "words": [
+        {
+          "w": "Teddy",
+          "a": "teddy",
+          "e": "🧸",
+          "vi": "Gấu bông",
+          "miss": "_EDDY",
+          "ans": "T",
+          "opts": [
+            "T",
+            "D",
+            "B",
+            "P"
+          ]
+        },
+        {
+          "w": "Tiger",
+          "a": "tiger",
+          "e": "🐯",
+          "vi": "Con hổ",
+          "miss": "_IGER",
+          "ans": "T",
+          "opts": [
+            "T",
+            "L",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "w": "Top",
+          "a": "top",
+          "e": "🪀",
+          "vi": "Con quay",
+          "miss": "_OP",
+          "ans": "T",
+          "opts": [
+            "T",
+            "M",
+            "P",
+            "H"
+          ]
+        },
+        {
+          "w": "Turtle",
+          "a": "turtle",
+          "e": "🐢",
+          "vi": "Con rùa",
+          "miss": "_URTLE",
+          "ans": "T",
+          "opts": [
+            "T",
+            "D",
+            "B",
+            "G"
+          ]
+        },
+        {
+          "w": "Train",
+          "a": "train",
+          "e": "🚂",
+          "vi": "Tàu hỏa",
+          "miss": "_RAIN",
+          "ans": "T",
+          "opts": [
+            "T",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "w": "Robot",
+          "a": "robot",
+          "e": "🤖",
+          "vi": "Rô-bốt",
+          "miss": "R_BOT",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Puzzle",
+          "a": "puzzle",
+          "e": "🧩",
+          "vi": "Xếp hình",
+          "miss": "P_ZZLE",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Drum",
+          "a": "drum",
+          "e": "🥁",
+          "vi": "Cái trống",
+          "miss": "DR_M",
+          "ans": "U",
+          "opts": [
+            "U",
+            "A",
+            "E",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Unit 15: Football",
+      "vi": "Bóng đá",
+      "words": [
+        {
+          "w": "Football",
+          "a": "football",
+          "e": "⚽",
+          "vi": "Bóng đá",
+          "miss": "_OOTBALL",
+          "ans": "F",
+          "opts": [
+            "F",
+            "B",
+            "P",
+            "V"
+          ]
+        },
+        {
+          "w": "Father",
+          "a": "father",
+          "e": "👨",
+          "vi": "Bố",
+          "miss": "_ATHER",
+          "ans": "F",
+          "opts": [
+            "F",
+            "M",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "w": "Face",
+          "a": "face",
+          "e": "😊",
+          "vi": "Khuôn mặt",
+          "miss": "_ACE",
+          "ans": "F",
+          "opts": [
+            "F",
+            "R",
+            "P",
+            "L"
+          ]
+        },
+        {
+          "w": "Foot",
+          "a": "foot",
+          "e": "🦶",
+          "vi": "Bàn chân",
+          "miss": "_OOT",
+          "ans": "F",
+          "opts": [
+            "F",
+            "B",
+            "H",
+            "G"
+          ]
+        },
+        {
+          "w": "Kick",
+          "a": "kick",
+          "e": "🦵",
+          "vi": "Đá bóng",
+          "miss": "K_CK",
+          "ans": "I",
+          "opts": [
+            "I",
+            "A",
+            "E",
+            "O"
+          ]
+        },
+        {
+          "w": "Goal",
+          "a": "goal",
+          "e": "🥅",
+          "vi": "Bàn thắng",
+          "miss": "G_AL",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Team",
+          "a": "team",
+          "e": "🧑‍🤝‍🧑",
+          "vi": "Đội bóng",
+          "miss": "T_AM",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        },
+        {
+          "w": "Trophy",
+          "a": "trophy",
+          "e": "🏆",
+          "vi": "Cúp vô địch",
+          "miss": "TR_PHY",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Unit 16: At Home",
+      "vi": "Ở nhà",
+      "words": [
+        {
+          "w": "Window",
+          "a": "window",
+          "e": "🪟",
+          "vi": "Cửa sổ",
+          "miss": "_INDOW",
+          "ans": "W",
+          "opts": [
+            "W",
+            "V",
+            "M",
+            "H"
+          ]
+        },
+        {
+          "w": "Water",
+          "a": "water",
+          "e": "💧",
+          "vi": "Nước",
+          "miss": "_ATER",
+          "ans": "W",
+          "opts": [
+            "W",
+            "M",
+            "B",
+            "L"
+          ]
+        },
+        {
+          "w": "Washing",
+          "a": "wash",
+          "e": "🧼",
+          "vi": "Rửa tay",
+          "miss": "_ASHING",
+          "ans": "W",
+          "opts": [
+            "W",
+            "M",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "w": "Wall",
+          "a": "wall",
+          "e": "🧱",
+          "vi": "Bức tường",
+          "miss": "_ALL",
+          "ans": "W",
+          "opts": [
+            "W",
+            "B",
+            "C",
+            "T"
+          ]
+        },
+        {
+          "w": "Home",
+          "a": "home",
+          "e": "🏠",
+          "vi": "Ngôi nhà",
+          "miss": "H_ME",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Sofa",
+          "a": "sofa",
+          "e": "🛋️",
+          "vi": "Ghế sô-pha",
+          "miss": "S_FA",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Broom",
+          "a": "broom",
+          "e": "🧹",
+          "vi": "Cái chổi",
+          "miss": "BR_OM",
+          "ans": "O",
+          "opts": [
+            "O",
+            "A",
+            "E",
+            "U"
+          ]
+        },
+        {
+          "w": "Key",
+          "a": "key",
+          "e": "🔑",
+          "vi": "Chìa khóa",
+          "miss": "K_Y",
+          "ans": "E",
+          "opts": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ]
+        }
+      ]
+    }
+  ]
+}

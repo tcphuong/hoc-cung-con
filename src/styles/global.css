@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/nunito/600.css";
+@import "@fontsource/nunito/700.css";
+@import "@fontsource/nunito/800.css";
+@import "@fontsource/nunito/900.css";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Nunito", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: linear-gradient(160deg, #f0f9ff 0%, #fffdf5 52%, #fdf2f8 100%);
+    min-height: 100dvh;
+    color: #1e293b;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Interactive lesson SVG nodes */
+.item-node,
+.body-part,
+.hobby-part,
+.school-part {
+  cursor: pointer;
+  transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.item-node:hover,
+.body-part:hover,
+.hobby-part:hover,
+.school-part:hover {
+  filter: drop-shadow(0 6px 12px rgba(244, 63, 94, 0.35));
+  transform: scale(1.05);
+}
+
+.item-node.active-part {
+  filter: drop-shadow(0 10px 20px rgba(245, 158, 11, 0.65));
+  transform: scale(1.16);
+}
+
+.body-part.active-part,
+.hobby-part.active-part,
+.school-part.active-part {
+  filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.85));
+  transform: scale(1.08);
+}
+
+.item-node.active-part .card-bg {
+  stroke: #f59e0b;
+  stroke-width: 3.5;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.float-badge {
+  animation: floatSlow 2.8s ease-in-out infinite;
+}
+
+@keyframes pulseMic {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.5); }
+  50% { box-shadow: 0 0 0 14px rgba(244, 63, 94, 0); }
+}
+
+.mic-listening {
+  animation: pulseMic 1.2s infinite;
+}
+
+/* Large font mode for younger learners and exams */
+.text-large-mode .q-title {
+  font-size: 1.3rem;
+  line-height: 1.55;
+}
+.text-large-mode .opt-text {
+  font-size: 1.15rem;
+}
+.text-xl-mode .q-title {
+  font-size: 1.45rem;
+  line-height: 1.6;
+}
+.text-xl-mode .opt-text {
+  font-size: 1.25rem;
+}

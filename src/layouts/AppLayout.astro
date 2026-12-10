@@ -1,0 +1,99 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import TopBarControls from '../components/TopBarControls';
+import '../styles/global.css';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  title: string;
+  description?: string;
+  breadcrumbs?: Crumb[];
+}
+
+const {
+  title,
+  description = 'Ứng dụng học tập và ôn thi tiểu học tương tác, hỗ trợ học offline.',
+  breadcrumbs = [],
+} = Astro.props;
+
+const fullTitle = title === 'Học Cùng Con' ? title : `${title} · Học Cùng Con`;
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0ea5e9" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Học Cùng Con" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <ClientRouter />
+  </head>
+  <body class="text-slate-800 antialiased pb-12">
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-sky-100 shadow-2xs">
+      <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 via-indigo-500 to-rose-500 text-white flex items-center justify-center text-lg shadow-xs group-hover:scale-105 transition">
+            📚
+          </div>
+          <div class="leading-tight">
+            <div class="font-display text-base sm:text-lg font-black text-slate-900">Học Cùng Con</div>
+            <div class="text-[11px] font-semibold text-slate-400 hidden sm:block">Tiểu học • Học &amp; Ôn tập Offline</div>
+          </div>
+        </a>
+
+        <TopBarControls client:load transition:persist="top-bar-controls" />
+      </div>
+
+      {breadcrumbs.length > 0 && (
+        <div class="border-t border-slate-100 bg-slate-50/70">
+          <nav
+            aria-label="Điều hướng phân cấp"
+            class="max-w-6xl mx-auto px-3 sm:px-6 py-1.5 flex items-center gap-1.5 text-xs font-bold text-slate-500 overflow-x-auto whitespace-nowrap"
+          >
+            <a href="/" class="hover:text-sky-600 transition">🏠 Trang chủ</a>
+            {breadcrumbs.map((crumb) => (
+              <>
+                <span class="text-slate-300">/</span>
+                {crumb.href ? (
+                  <a href={crumb.href} class="hover:text-sky-600 transition">
+                    {crumb.label}
+                  </a>
+                ) : (
+                  <span class="text-slate-800">{crumb.label}</span>
+                )}
+              </>
+            ))}
+          </nav>
+        </div>
+      )}
+    </header>
+
+    <main class="max-w-6xl mx-auto px-3 sm:px-6 pt-5 sm:pt-6">
+      <slot />
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-3 sm:px-6 mt-12 pt-5 border-t border-sky-100 text-center text-xs text-slate-400 font-medium">
+      Học Cùng Con · Ứng dụng PWA học tập &amp; ôn thi tiểu học · Hỗ trợ chạy offline trên iPad, điện thoại &amp; máy tính.
+    </footer>
+
+    <script is:inline>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>

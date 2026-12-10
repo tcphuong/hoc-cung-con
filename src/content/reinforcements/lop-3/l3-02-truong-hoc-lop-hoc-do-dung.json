@@ -1,0 +1,1018 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "itemSlug": "l3-02-truong-hoc-lop-hoc-do-dung",
+  "order": 2,
+  "unitLabel": "Chủ đề 2",
+  "emoji": "🏫",
+  "title": "Trường học & Đồ dùng",
+  "subtitle": "30 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g3_m2",
+      "name": "🏫 Chủ đề 2: Trường học & Đồ dùng (30 từ)",
+      "days": [
+        [
+          {
+            "w": "School",
+            "chunks": [
+              "Sch",
+              "ool"
+            ],
+            "ipa": "/skuːl/",
+            "vi": "Trường học",
+            "e": "🏫",
+            "sent": "This is our school.",
+            "related": [
+              {
+                "w": "Learn",
+                "vi": "Học",
+                "e": "📚"
+              },
+              {
+                "w": "Flag",
+                "vi": "Cờ",
+                "e": "🚩"
+              },
+              {
+                "w": "Bell",
+                "vi": "Chuông",
+                "e": "🔔"
+              },
+              {
+                "w": "Friend",
+                "vi": "Bạn",
+                "e": "🧑‍🤝‍🧑"
+              }
+            ]
+          },
+          {
+            "w": "Classroom",
+            "chunks": [
+              "Class",
+              "room"
+            ],
+            "ipa": "/ˈklæsruːm/",
+            "vi": "Phòng học",
+            "e": "🪑",
+            "sent": "Our classroom is clean.",
+            "related": [
+              {
+                "w": "Desk",
+                "vi": "Bàn",
+                "e": "🖥️"
+              },
+              {
+                "w": "Board",
+                "vi": "Bảng",
+                "e": "🟩"
+              },
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Window",
+                "vi": "Cửa sổ",
+                "e": "🪟"
+              }
+            ]
+          },
+          {
+            "w": "Library",
+            "chunks": [
+              "Li",
+              "bra",
+              "ry"
+            ],
+            "ipa": "/ˈlaɪbreri/",
+            "vi": "Thư viện",
+            "e": "📚",
+            "sent": "Read in the library.",
+            "related": [
+              {
+                "w": "Book",
+                "vi": "Sách",
+                "e": "📖"
+              },
+              {
+                "w": "Quiet",
+                "vi": "Im lặng",
+                "e": "🤫"
+              },
+              {
+                "w": "Shelf",
+                "vi": "Kệ",
+                "e": "🗄️"
+              },
+              {
+                "w": "Read",
+                "vi": "Đọc",
+                "e": "👀"
+              }
+            ]
+          },
+          {
+            "w": "Playground",
+            "chunks": [
+              "Play",
+              "ground"
+            ],
+            "ipa": "/ˈpleɪɡraʊnd/",
+            "vi": "Sân chơi",
+            "e": "🛝",
+            "sent": "Play in the playground.",
+            "related": [
+              {
+                "w": "Run",
+                "vi": "Chạy",
+                "e": "🏃"
+              },
+              {
+                "w": "Slide",
+                "vi": "Cầu trượt",
+                "e": "🛝"
+              },
+              {
+                "w": "Ball",
+                "vi": "Bóng",
+                "e": "⚽"
+              },
+              {
+                "w": "Fun",
+                "vi": "Vui",
+                "e": "🎉"
+              }
+            ]
+          },
+          {
+            "w": "Computer",
+            "chunks": [
+              "Com",
+              "pu",
+              "ter"
+            ],
+            "ipa": "/kəmˈpjuːtər/",
+            "vi": "Máy tính",
+            "e": "💻",
+            "sent": "Use a computer.",
+            "related": [
+              {
+                "w": "Mouse",
+                "vi": "Chuột",
+                "e": "🖱️"
+              },
+              {
+                "w": "Screen",
+                "vi": "Màn hình",
+                "e": "🖥️"
+              },
+              {
+                "w": "Type",
+                "vi": "Gõ phím",
+                "e": "⌨️"
+              },
+              {
+                "w": "Room",
+                "vi": "Phòng",
+                "e": "🚪"
+              }
+            ]
+          },
+          {
+            "w": "Music",
+            "chunks": [
+              "Mu",
+              "sic"
+            ],
+            "ipa": "/ˈmjuːzɪk/",
+            "vi": "Âm nhạc",
+            "e": "🎵",
+            "sent": "Sing in the music room.",
+            "related": [
+              {
+                "w": "Sing",
+                "vi": "Hát",
+                "e": "🎤"
+              },
+              {
+                "w": "Piano",
+                "vi": "Đàn",
+                "e": "🎹"
+              },
+              {
+                "w": "Song",
+                "vi": "Bài hát",
+                "e": "🎶"
+              },
+              {
+                "w": "Listen",
+                "vi": "Nghe",
+                "e": "👂"
+              }
+            ]
+          },
+          {
+            "w": "Art",
+            "chunks": [
+              "A",
+              "rt"
+            ],
+            "ipa": "/ɑːrt/",
+            "vi": "Mỹ thuật",
+            "e": "🎨",
+            "sent": "Draw in the art room.",
+            "related": [
+              {
+                "w": "Paint",
+                "vi": "Tô màu",
+                "e": "🖌️"
+              },
+              {
+                "w": "Draw",
+                "vi": "Vẽ",
+                "e": "✏️"
+              },
+              {
+                "w": "Picture",
+                "vi": "Tranh",
+                "e": "🖼️"
+              },
+              {
+                "w": "Color",
+                "vi": "Màu sắc",
+                "e": "🌈"
+              }
+            ]
+          },
+          {
+            "w": "Gym",
+            "chunks": [
+              "G",
+              "ym"
+            ],
+            "ipa": "/dʒɪm/",
+            "vi": "Phòng thể dục",
+            "e": "🏀",
+            "sent": "The gym is big.",
+            "related": [
+              {
+                "w": "Sport",
+                "vi": "Thể thao",
+                "e": "🏅"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🤸"
+              },
+              {
+                "w": "Ball",
+                "vi": "Bóng",
+                "e": "🏀"
+              },
+              {
+                "w": "Big",
+                "vi": "Rộng",
+                "e": "🏟️"
+              }
+            ]
+          },
+          {
+            "w": "Garden",
+            "chunks": [
+              "Gar",
+              "den"
+            ],
+            "ipa": "/ˈɡɑːrdn/",
+            "vi": "Vườn trường",
+            "e": "🌻",
+            "sent": "Flowers in the garden.",
+            "related": [
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🌸"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              },
+              {
+                "w": "Water",
+                "vi": "Tưới",
+                "e": "🚿"
+              },
+              {
+                "w": "Green",
+                "vi": "Xanh",
+                "e": "🌿"
+              }
+            ]
+          },
+          {
+            "w": "Gate",
+            "chunks": [
+              "Ga",
+              "te"
+            ],
+            "ipa": "/ɡeɪt/",
+            "vi": "Cổng trường",
+            "e": "⛩️",
+            "sent": "Meet at the gate.",
+            "related": [
+              {
+                "w": "Enter",
+                "vi": "Đi vào",
+                "e": "➡️"
+              },
+              {
+                "w": "Open",
+                "vi": "Mở",
+                "e": "🔓"
+              },
+              {
+                "w": "Morning",
+                "vi": "Sáng",
+                "e": "🌅"
+              },
+              {
+                "w": "Guard",
+                "vi": "Bảo vệ",
+                "e": "🛡️"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Stand",
+            "chunks": [
+              "Sta",
+              "nd"
+            ],
+            "ipa": "/stænd/",
+            "vi": "Đứng lên",
+            "e": "🧍",
+            "sent": "Stand up, please!",
+            "related": [
+              {
+                "w": "Up",
+                "vi": "Lên",
+                "e": "⬆️"
+              },
+              {
+                "w": "Tall",
+                "vi": "Thẳng",
+                "e": "📏"
+              },
+              {
+                "w": "Start",
+                "vi": "Bắt đầu",
+                "e": "▶️"
+              },
+              {
+                "w": "Class",
+                "vi": "Lớp",
+                "e": "🏫"
+              }
+            ]
+          },
+          {
+            "w": "Sit",
+            "chunks": [
+              "S",
+              "it"
+            ],
+            "ipa": "/sɪt/",
+            "vi": "Ngồi xuống",
+            "e": "🪑",
+            "sent": "Sit down, please!",
+            "related": [
+              {
+                "w": "Down",
+                "vi": "Xuống",
+                "e": "⬇️"
+              },
+              {
+                "w": "Chair",
+                "vi": "Ghế",
+                "e": "🪑"
+              },
+              {
+                "w": "Quiet",
+                "vi": "Trật tự",
+                "e": "🤫"
+              },
+              {
+                "w": "Rest",
+                "vi": "Nghỉ",
+                "e": "😌"
+              }
+            ]
+          },
+          {
+            "w": "Open",
+            "chunks": [
+              "O",
+              "pen"
+            ],
+            "ipa": "/ˈoʊpən/",
+            "vi": "Mở ra",
+            "e": "📖",
+            "sent": "Open your book!",
+            "related": [
+              {
+                "w": "Book",
+                "vi": "Sách",
+                "e": "📕"
+              },
+              {
+                "w": "Door",
+                "vi": "Cửa",
+                "e": "🚪"
+              },
+              {
+                "w": "Window",
+                "vi": "Cửa sổ",
+                "e": "🪟"
+              },
+              {
+                "w": "See",
+                "vi": "Xem",
+                "e": "👀"
+              }
+            ]
+          },
+          {
+            "w": "Close",
+            "chunks": [
+              "Clo",
+              "se"
+            ],
+            "ipa": "/kloʊz/",
+            "vi": "Đóng lại",
+            "e": "📕",
+            "sent": "Close your book!",
+            "related": [
+              {
+                "w": "Shut",
+                "vi": "Khép",
+                "e": "🔒"
+              },
+              {
+                "w": "End",
+                "vi": "Kết thúc",
+                "e": "⏹️"
+              },
+              {
+                "w": "Door",
+                "vi": "Cửa",
+                "e": "🚪"
+              },
+              {
+                "w": "Bag",
+                "vi": "Cặp",
+                "e": "🎒"
+              }
+            ]
+          },
+          {
+            "w": "Speak",
+            "chunks": [
+              "Spe",
+              "ak"
+            ],
+            "ipa": "/spiːk/",
+            "vi": "Nói / Phát biểu",
+            "e": "🗣️",
+            "sent": "Speak English, please!",
+            "related": [
+              {
+                "w": "Talk",
+                "vi": "Nói chuyện",
+                "e": "💬"
+              },
+              {
+                "w": "Voice",
+                "vi": "Giọng",
+                "e": "🔊"
+              },
+              {
+                "w": "Word",
+                "vi": "Từ",
+                "e": "📝"
+              },
+              {
+                "w": "Clear",
+                "vi": "Rõ ràng",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Listen",
+            "chunks": [
+              "Lis",
+              "ten"
+            ],
+            "ipa": "/ˈlɪsn/",
+            "vi": "Lắng nghe",
+            "e": "👂",
+            "sent": "Listen to the teacher.",
+            "related": [
+              {
+                "w": "Ear",
+                "vi": "Tai",
+                "e": "👂"
+              },
+              {
+                "w": "Quiet",
+                "vi": "Yên lặng",
+                "e": "🤫"
+              },
+              {
+                "w": "Hear",
+                "vi": "Nghe",
+                "e": "🔊"
+              },
+              {
+                "w": "Song",
+                "vi": "Bài hát",
+                "e": "🎵"
+              }
+            ]
+          },
+          {
+            "w": "Write",
+            "chunks": [
+              "Wri",
+              "te"
+            ],
+            "ipa": "/raɪt/",
+            "vi": "Viết bài",
+            "e": "✍️",
+            "sent": "Write in your notebook.",
+            "related": [
+              {
+                "w": "Pen",
+                "vi": "Bút",
+                "e": "🖊️"
+              },
+              {
+                "w": "Word",
+                "vi": "Chữ",
+                "e": "🔤"
+              },
+              {
+                "w": "Paper",
+                "vi": "Giấy",
+                "e": "📄"
+              },
+              {
+                "w": "Hand",
+                "vi": "Tay",
+                "e": "✋"
+              }
+            ]
+          },
+          {
+            "w": "Look",
+            "chunks": [
+              "Lo",
+              "ok"
+            ],
+            "ipa": "/lʊk/",
+            "vi": "Nhìn",
+            "e": "👀",
+            "sent": "Look at the board!",
+            "related": [
+              {
+                "w": "Eye",
+                "vi": "Mắt",
+                "e": "👁️"
+              },
+              {
+                "w": "See",
+                "vi": "Thấy",
+                "e": "🔍"
+              },
+              {
+                "w": "Board",
+                "vi": "Bảng",
+                "e": "🟩"
+              },
+              {
+                "w": "Point",
+                "vi": "Chỉ",
+                "e": "👆"
+              }
+            ]
+          },
+          {
+            "w": "Quiet",
+            "chunks": [
+              "Qui",
+              "et"
+            ],
+            "ipa": "/ˈkwaɪət/",
+            "vi": "Im lặng",
+            "e": "🤫",
+            "sent": "Be quiet, please!",
+            "related": [
+              {
+                "w": "Silent",
+                "vi": "Êm ắng",
+                "e": "🔇"
+              },
+              {
+                "w": "Library",
+                "vi": "Thư viện",
+                "e": "📚"
+              },
+              {
+                "w": "Listen",
+                "vi": "Nghe",
+                "e": "👂"
+              },
+              {
+                "w": "Calm",
+                "vi": "Bình tĩnh",
+                "e": "😌"
+              }
+            ]
+          },
+          {
+            "w": "Raise",
+            "chunks": [
+              "Rai",
+              "se"
+            ],
+            "ipa": "/reɪz/",
+            "vi": "Giơ tay",
+            "e": "🙋",
+            "sent": "Raise your hand!",
+            "related": [
+              {
+                "w": "Hand",
+                "vi": "Tay",
+                "e": "✋"
+              },
+              {
+                "w": "Ask",
+                "vi": "Hỏi",
+                "e": "❓"
+              },
+              {
+                "w": "Answer",
+                "vi": "Trả lời",
+                "e": "💡"
+              },
+              {
+                "w": "Up",
+                "vi": "Lên",
+                "e": "⬆️"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Backpack",
+            "chunks": [
+              "Back",
+              "pack"
+            ],
+            "ipa": "/ˈbækpæk/",
+            "vi": "Ba lô",
+            "e": "🎒",
+            "sent": "I have a blue backpack.",
+            "related": [
+              {
+                "w": "Carry",
+                "vi": "Đeo",
+                "e": "🚶"
+              },
+              {
+                "w": "School",
+                "vi": "Trường",
+                "e": "🏫"
+              },
+              {
+                "w": "Zip",
+                "vi": "Khóa kéo",
+                "e": "🤐"
+              },
+              {
+                "w": "Books",
+                "vi": "Sách vở",
+                "e": "📚"
+              }
+            ]
+          },
+          {
+            "w": "Book",
+            "chunks": [
+              "Bo",
+              "ok"
+            ],
+            "ipa": "/bʊk/",
+            "vi": "Quyển sách",
+            "e": "📕",
+            "sent": "Read an English book.",
+            "related": [
+              {
+                "w": "Read",
+                "vi": "Đọc",
+                "e": "📖"
+              },
+              {
+                "w": "Story",
+                "vi": "Truyện",
+                "e": "✨"
+              },
+              {
+                "w": "Page",
+                "vi": "Trang",
+                "e": "📄"
+              },
+              {
+                "w": "Cover",
+                "vi": "Bìa",
+                "e": "📘"
+              }
+            ]
+          },
+          {
+            "w": "Notebook",
+            "chunks": [
+              "Note",
+              "book"
+            ],
+            "ipa": "/ˈnoʊtbʊk/",
+            "vi": "Quyển vở",
+            "e": "📒",
+            "sent": "Write in my notebook.",
+            "related": [
+              {
+                "w": "Paper",
+                "vi": "Giấy",
+                "e": "📄"
+              },
+              {
+                "w": "Line",
+                "vi": "Dòng kẻ",
+                "e": "➖"
+              },
+              {
+                "w": "Write",
+                "vi": "Viết",
+                "e": "✍️"
+              },
+              {
+                "w": "Pen",
+                "vi": "Bút",
+                "e": "🖊️"
+              }
+            ]
+          },
+          {
+            "w": "Pencil",
+            "chunks": [
+              "Pen",
+              "cil"
+            ],
+            "ipa": "/ˈpensl/",
+            "vi": "Bút chì",
+            "e": "✏️",
+            "sent": "My yellow pencil.",
+            "related": [
+              {
+                "w": "Wood",
+                "vi": "Gỗ",
+                "e": "🪵"
+              },
+              {
+                "w": "Lead",
+                "vi": "Ngòi chì",
+                "e": "⬛"
+              },
+              {
+                "w": "Draw",
+                "vi": "Vẽ",
+                "e": "🎨"
+              },
+              {
+                "w": "Sharp",
+                "vi": "Nhọn",
+                "e": "📐"
+              }
+            ]
+          },
+          {
+            "w": "Eraser",
+            "chunks": [
+              "E",
+              "ra",
+              "ser"
+            ],
+            "ipa": "/ɪˈreɪsər/",
+            "vi": "Cục tẩy",
+            "e": "🧼",
+            "sent": "Borrow your eraser.",
+            "related": [
+              {
+                "w": "Clean",
+                "vi": "Xóa",
+                "e": "✨"
+              },
+              {
+                "w": "Rubber",
+                "vi": "Cao su",
+                "e": "🧽"
+              },
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "White",
+                "vi": "Trắng",
+                "e": "⚪"
+              }
+            ]
+          },
+          {
+            "w": "Ruler",
+            "chunks": [
+              "Ru",
+              "ler"
+            ],
+            "ipa": "/ˈruːlər/",
+            "vi": "Thước kẻ",
+            "e": "📏",
+            "sent": "Draw a straight line.",
+            "related": [
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              },
+              {
+                "w": "Short",
+                "vi": "Ngắn",
+                "e": "🤏"
+              },
+              {
+                "w": "Line",
+                "vi": "Đường",
+                "e": "➖"
+              },
+              {
+                "w": "Math",
+                "vi": "Toán",
+                "e": "🔢"
+              }
+            ]
+          },
+          {
+            "w": "Crayon",
+            "chunks": [
+              "Cray",
+              "on"
+            ],
+            "ipa": "/ˈkreɪɑːn/",
+            "vi": "Bút sáp màu",
+            "e": "🖍️",
+            "sent": "Color with crayons.",
+            "related": [
+              {
+                "w": "Color",
+                "vi": "Màu",
+                "e": "🌈"
+              },
+              {
+                "w": "Wax",
+                "vi": "Sáp",
+                "e": "🕯️"
+              },
+              {
+                "w": "Draw",
+                "vi": "Vẽ",
+                "e": "🎨"
+              },
+              {
+                "w": "Box",
+                "vi": "Hộp",
+                "e": "📦"
+              }
+            ]
+          },
+          {
+            "w": "Scissors",
+            "chunks": [
+              "Scis",
+              "sors"
+            ],
+            "ipa": "/ˈsɪzərz/",
+            "vi": "Cái kéo",
+            "e": "✂️",
+            "sent": "Cut paper carefully.",
+            "related": [
+              {
+                "w": "Cut",
+                "vi": "Cắt",
+                "e": "✂️"
+              },
+              {
+                "w": "Paper",
+                "vi": "Giấy",
+                "e": "📄"
+              },
+              {
+                "w": "Craft",
+                "vi": "Thủ công",
+                "e": "🎨"
+              },
+              {
+                "w": "Safe",
+                "vi": "An toàn",
+                "e": "🛡️"
+              }
+            ]
+          },
+          {
+            "w": "Glue",
+            "chunks": [
+              "Gl",
+              "ue"
+            ],
+            "ipa": "/ɡluː/",
+            "vi": "Hồ dán",
+            "e": "🧴",
+            "sent": "Stick with glue.",
+            "related": [
+              {
+                "w": "Stick",
+                "vi": "Dán",
+                "e": "📌"
+              },
+              {
+                "w": "Paper",
+                "vi": "Giấy",
+                "e": "📄"
+              },
+              {
+                "w": "Bottle",
+                "vi": "Chai",
+                "e": "🍾"
+              },
+              {
+                "w": "Art",
+                "vi": "Mỹ thuật",
+                "e": "🎨"
+              }
+            ]
+          },
+          {
+            "w": "Sharpener",
+            "chunks": [
+              "Shar",
+              "pe",
+              "ner"
+            ],
+            "ipa": "/ˈʃɑːrpənər/",
+            "vi": "Gọt bút chì",
+            "e": "⚙️",
+            "sent": "Sharpen your pencil!",
+            "related": [
+              {
+                "w": "Sharp",
+                "vi": "Nhọn",
+                "e": "✏️"
+              },
+              {
+                "w": "Turn",
+                "vi": "Xoay",
+                "e": "🔄"
+              },
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              },
+              {
+                "w": "Case",
+                "vi": "Hộp bút",
+                "e": "👝"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

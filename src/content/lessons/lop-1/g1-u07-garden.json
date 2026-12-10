@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u07-garden",
+  "order": 7,
+  "unitLabel": "Unit 7",
+  "emoji": "🌸",
+  "title": "In the Garden",
+  "fullTitle": "Lớp 1 • Unit 7: In the Garden",
+  "subtitle": "Trong khu vườn",
+  "items": [
+    {
+      "id": "garden",
+      "en": "Garden",
+      "audio": "garden",
+      "ipa": "/ˈɡɑːrdn/",
+      "vi": "Khu vườn",
+      "emoji": "🏡",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "There's a garden.",
+      "sentVi": "Có một khu vườn."
+    },
+    {
+      "id": "gate",
+      "en": "Gate",
+      "audio": "gate",
+      "ipa": "/ɡeɪt/",
+      "vi": "Cái cổng",
+      "emoji": "⛩️",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Open the garden gate.",
+      "sentVi": "Mở cổng vườn ra nhé."
+    },
+    {
+      "id": "girl",
+      "en": "Girl",
+      "audio": "girl",
+      "ipa": "/ɡɜːrl/",
+      "vi": "Bé gái",
+      "emoji": "👧",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The girl is in the garden.",
+      "sentVi": "Cô bé đang ở trong vườn."
+    },
+    {
+      "id": "goat",
+      "en": "Goat",
+      "audio": "goat",
+      "ipa": "/ɡoʊt/",
+      "vi": "Con dê",
+      "emoji": "🐐",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "There's a white goat.",
+      "sentVi": "Có một chú dê trắng."
+    },
+    {
+      "id": "flower",
+      "en": "Flower",
+      "audio": "flower",
+      "ipa": "/ˈflaʊər/",
+      "vi": "Bông hoa",
+      "emoji": "🌸",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "A pretty pink flower.",
+      "sentVi": "Bông hoa hồng xinh xắn."
+    },
+    {
+      "id": "grass",
+      "en": "Grass",
+      "audio": "grass",
+      "ipa": "/ɡræs/",
+      "vi": "Bãi cỏ",
+      "emoji": "🌱",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Green grass.",
+      "sentVi": "Thảm cỏ xanh."
+    },
+    {
+      "id": "tree",
+      "en": "Tree",
+      "audio": "tree",
+      "ipa": "/triː/",
+      "vi": "Cây to",
+      "emoji": "🌳",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A tall green tree.",
+      "sentVi": "Cái cây xanh cao."
+    },
+    {
+      "id": "butterfly",
+      "en": "Butterfly",
+      "audio": "butterfly",
+      "ipa": "/ˈbʌtərflaɪ/",
+      "vi": "Con bướm",
+      "emoji": "🦋",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A colorful butterfly!",
+      "sentVi": "Chú bướm nhiều màu sắc!"
+    },
+    {
+      "id": "bee",
+      "en": "Bee",
+      "audio": "bee",
+      "ipa": "/biː/",
+      "vi": "Con ong",
+      "emoji": "🐝",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Buzz goes the bee.",
+      "sentVi": "Chú ong bay vo ve."
+    },
+    {
+      "id": "bird",
+      "en": "Bird",
+      "audio": "bird",
+      "ipa": "/bɜːrd/",
+      "vi": "Con chim",
+      "emoji": "🐦",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The bird is singing.",
+      "sentVi": "Chú chim đang hót."
+    },
+    {
+      "id": "sun",
+      "en": "Sun",
+      "audio": "sun",
+      "ipa": "/sʌn/",
+      "vi": "Mặt trời",
+      "emoji": "🌞",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The sun is shining.",
+      "sentVi": "Mặt trời đang chiếu sáng."
+    },
+    {
+      "id": "frog",
+      "en": "Frog",
+      "audio": "frog",
+      "ipa": "/frɑːɡ/",
+      "vi": "Con ếch",
+      "emoji": "🐸",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A green frog jumps.",
+      "sentVi": "Chú ếch xanh nhảy lên."
+    }
+  ],
+  "song": {
+    "title": "There's An Animal That I See",
+    "videos": [
+      {
+        "id": "PmpJzVCIisc",
+        "label": "🐾 Animal That I See"
+      },
+      {
+        "id": "GoSq-yZcJ-4",
+        "label": "🌿 Walking In The Jungle"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "There's a "
+          },
+          {
+            "text": "girl",
+            "part": "girl"
+          },
+          {
+            "text": " and a "
+          },
+          {
+            "text": "goat",
+            "part": "goat"
+          },
+          {
+            "text": " in the "
+          },
+          {
+            "text": "garden",
+            "part": "garden"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Có một cô bé và một chú dê ở trong khu vườn!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "flower",
+            "part": "flower"
+          },
+          {
+            "text": ", the "
+          },
+          {
+            "text": "butterfly",
+            "part": "butterfly"
+          },
+          {
+            "text": ", and the "
+          },
+          {
+            "text": "bee",
+            "part": "bee"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn bông hoa, chú bướm và chú ong kìa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Cảnh Vật Trong Vườn"
+}

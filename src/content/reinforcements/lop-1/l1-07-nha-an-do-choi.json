@@ -1,0 +1,520 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-07-nha-an-do-choi",
+  "order": 7,
+  "unitLabel": "Unit 13–14",
+  "emoji": "🧸",
+  "title": "Nhà ăn & Đồ chơi",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t7",
+      "name": "Lớp 1 • Unit 13–14: Nhà ăn & Đồ chơi (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Banana",
+            "chunks": [
+              "Ba",
+              "na",
+              "na"
+            ],
+            "ipa": "/bəˈnænə/",
+            "vi": "Quả chuối",
+            "e": "🍌",
+            "sent": "I like bananas.",
+            "related": [
+              {
+                "w": "Yellow",
+                "vi": "Vàng",
+                "e": "💛"
+              },
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Peel",
+                "vi": "Bóc",
+                "e": "🖐️"
+              },
+              {
+                "w": "Monkey",
+                "vi": "Khỉ",
+                "e": "🐒"
+              }
+            ]
+          },
+          {
+            "w": "Noodles",
+            "chunks": [
+              "Noo",
+              "dles"
+            ],
+            "ipa": "/ˈnuːdlz/",
+            "vi": "Mì / Phở",
+            "e": "🍜",
+            "sent": "She's having noodles.",
+            "related": [
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Tô",
+                "e": "🥣"
+              },
+              {
+                "w": "Soup",
+                "vi": "Nước dùng",
+                "e": "🍲"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          },
+          {
+            "w": "Nuts",
+            "chunks": [
+              "Nu",
+              "ts"
+            ],
+            "ipa": "/nʌts/",
+            "vi": "Các loại hạt",
+            "e": "🥜",
+            "sent": "Crunchy nuts!",
+            "related": [
+              {
+                "w": "Crunch",
+                "vi": "Giòn",
+                "e": "💥"
+              },
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              },
+              {
+                "w": "Snack",
+                "vi": "Ăn vặt",
+                "e": "🥨"
+              },
+              {
+                "w": "Brown",
+                "vi": "Nâu",
+                "e": "🟤"
+              }
+            ]
+          },
+          {
+            "w": "Soup",
+            "chunks": [
+              "So",
+              "up"
+            ],
+            "ipa": "/suːp/",
+            "vi": "Súp / Canh",
+            "e": "🍲",
+            "sent": "Warm soup.",
+            "related": [
+              {
+                "w": "Warm",
+                "vi": "Ấm",
+                "e": "♨️"
+              },
+              {
+                "w": "Spoon",
+                "vi": "Thìa",
+                "e": "🥄"
+              },
+              {
+                "w": "Carrot",
+                "vi": "Cà rốt",
+                "e": "🥕"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Bát",
+                "e": "🥣"
+              }
+            ]
+          },
+          {
+            "w": "Bread",
+            "chunks": [
+              "Br",
+              "ead"
+            ],
+            "ipa": "/bred/",
+            "vi": "Bánh mì",
+            "e": "🍞",
+            "sent": "Fresh bread.",
+            "related": [
+              {
+                "w": "Soft",
+                "vi": "Mềm",
+                "e": "☁️"
+              },
+              {
+                "w": "Butter",
+                "vi": "Bơ",
+                "e": "🧈"
+              },
+              {
+                "w": "Morning",
+                "vi": "Sáng",
+                "e": "🌅"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Teddy",
+            "chunks": [
+              "Ted",
+              "dy"
+            ],
+            "ipa": "/ˈtedi/",
+            "vi": "Gấu bông",
+            "e": "🧸",
+            "sent": "Hug my teddy.",
+            "related": [
+              {
+                "w": "Soft",
+                "vi": "Êm",
+                "e": "☁️"
+              },
+              {
+                "w": "Hug",
+                "vi": "Ôm",
+                "e": "🤗"
+              },
+              {
+                "w": "Brown",
+                "vi": "Nâu",
+                "e": "🟤"
+              },
+              {
+                "w": "Bed",
+                "vi": "Giường",
+                "e": "🛏️"
+              }
+            ]
+          },
+          {
+            "w": "Tiger",
+            "chunks": [
+              "Ti",
+              "ger"
+            ],
+            "ipa": "/ˈtaɪɡər/",
+            "vi": "Hổ đồ chơi",
+            "e": "🐯",
+            "sent": "I see a tiger.",
+            "related": [
+              {
+                "w": "Orange",
+                "vi": "Cam",
+                "e": "🟠"
+              },
+              {
+                "w": "Toy",
+                "vi": "Đồ chơi",
+                "e": "🧸"
+              },
+              {
+                "w": "Stripes",
+                "vi": "Vằn",
+                "e": "🦓"
+              },
+              {
+                "w": "Cute",
+                "vi": "Xinh",
+                "e": "💖"
+              }
+            ]
+          },
+          {
+            "w": "Top",
+            "chunks": [
+              "T",
+              "op"
+            ],
+            "ipa": "/tɑːp/",
+            "vi": "Con quay",
+            "e": "🪀",
+            "sent": "Spin the top!",
+            "related": [
+              {
+                "w": "Spin",
+                "vi": "Xoay",
+                "e": "🔄"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "🎮"
+              }
+            ]
+          },
+          {
+            "w": "Turtle",
+            "chunks": [
+              "Tur",
+              "tle"
+            ],
+            "ipa": "/ˈtɜːrtl/",
+            "vi": "Rùa đồ chơi",
+            "e": "🐢",
+            "sent": "Green turtle.",
+            "related": [
+              {
+                "w": "Green",
+                "vi": "Xanh",
+                "e": "🟢"
+              },
+              {
+                "w": "Slow",
+                "vi": "Chậm",
+                "e": "⏳"
+              },
+              {
+                "w": "Shell",
+                "vi": "Mai",
+                "e": "🛡️"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              }
+            ]
+          },
+          {
+            "w": "Robot",
+            "chunks": [
+              "Ro",
+              "bot"
+            ],
+            "ipa": "/ˈroʊbɑːt/",
+            "vi": "Rô-bốt",
+            "e": "🤖",
+            "sent": "A cool robot!",
+            "related": [
+              {
+                "w": "Walk",
+                "vi": "Đi",
+                "e": "🚶"
+              },
+              {
+                "w": "Metal",
+                "vi": "Kim loại",
+                "e": "⚙️"
+              },
+              {
+                "w": "Smart",
+                "vi": "Thông minh",
+                "e": "🧠"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "🎮"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Train",
+            "chunks": [
+              "Tra",
+              "in"
+            ],
+            "ipa": "/treɪn/",
+            "vi": "Tàu hỏa đồ chơi",
+            "e": "🚂",
+            "sent": "Play with a train.",
+            "related": [
+              {
+                "w": "Track",
+                "vi": "Ray",
+                "e": "🛤️"
+              },
+              {
+                "w": "Long",
+                "vi": "Dài",
+                "e": "↔️"
+              },
+              {
+                "w": "Toy",
+                "vi": "Đồ chơi",
+                "e": "🧸"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              }
+            ]
+          },
+          {
+            "w": "Puzzle",
+            "chunks": [
+              "Puz",
+              "zle"
+            ],
+            "ipa": "/ˈpʌzl/",
+            "vi": "Xếp hình",
+            "e": "🧩",
+            "sent": "Do a puzzle.",
+            "related": [
+              {
+                "w": "Think",
+                "vi": "Nghĩ",
+                "e": "💭"
+              },
+              {
+                "w": "Match",
+                "vi": "Ghép",
+                "e": "🔗"
+              },
+              {
+                "w": "Fun",
+                "vi": "Vui",
+                "e": "😄"
+              },
+              {
+                "w": "Picture",
+                "vi": "Tranh",
+                "e": "🖼️"
+              }
+            ]
+          },
+          {
+            "w": "Blocks",
+            "chunks": [
+              "Blo",
+              "cks"
+            ],
+            "ipa": "/blɑːks/",
+            "vi": "Khối gỗ",
+            "e": "🧱",
+            "sent": "Build with blocks.",
+            "related": [
+              {
+                "w": "Build",
+                "vi": "Xây",
+                "e": "🏗️"
+              },
+              {
+                "w": "Tower",
+                "vi": "Tháp",
+                "e": "🗼"
+              },
+              {
+                "w": "Color",
+                "vi": "Màu",
+                "e": "🌈"
+              },
+              {
+                "w": "Stack",
+                "vi": "Xếp chồng",
+                "e": "📚"
+              }
+            ]
+          },
+          {
+            "w": "Drum",
+            "chunks": [
+              "Dr",
+              "um"
+            ],
+            "ipa": "/drʌm/",
+            "vi": "Cái trống",
+            "e": "🥁",
+            "sent": "Play the drum!",
+            "related": [
+              {
+                "w": "Beat",
+                "vi": "Gõ",
+                "e": "🥁"
+              },
+              {
+                "w": "Loud",
+                "vi": "To",
+                "e": "🔊"
+              },
+              {
+                "w": "Music",
+                "vi": "Nhạc",
+                "e": "🎵"
+              },
+              {
+                "w": "Fun",
+                "vi": "Vui",
+                "e": "🎉"
+              }
+            ]
+          },
+          {
+            "w": "Yogurt",
+            "chunks": [
+              "Yo",
+              "gurt"
+            ],
+            "ipa": "/ˈjoʊɡərt/",
+            "vi": "Sữa chua",
+            "e": "🍨",
+            "sent": "Yummy yogurt.",
+            "related": [
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Cold",
+                "vi": "Mát",
+                "e": "🧊"
+              },
+              {
+                "w": "Spoon",
+                "vi": "Thìa",
+                "e": "🥄"
+              },
+              {
+                "w": "Healthy",
+                "vi": "Khỏe",
+                "e": "💪"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

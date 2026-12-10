@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "our-toys",
+  "order": 17,
+  "unitLabel": "Unit 17",
+  "emoji": "🧸",
+  "title": "Our Toys",
+  "fullTitle": "Bé Học Đồ Chơi (Our Toys)",
+  "subtitle": "Đồ chơi",
+  "items": [
+    {
+      "id": "doll",
+      "en": "Doll",
+      "audio": "doll",
+      "ipa": "/dɑːl/",
+      "vi": "Búp bê",
+      "emoji": "🪆",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I have a pretty doll.",
+      "sentVi": "Con có một cô búp bê xinh."
+    },
+    {
+      "id": "teddy",
+      "en": "Teddy Bear",
+      "audio": "teddy",
+      "ipa": "/ˈtedi ber/",
+      "vi": "Gấu bông",
+      "emoji": "🧸",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I hug my teddy bear.",
+      "sentVi": "Con ôm chú gấu bông."
+    },
+    {
+      "id": "robot",
+      "en": "Robot",
+      "audio": "robot",
+      "ipa": "/ˈroʊbɑːt/",
+      "vi": "Rô-bốt",
+      "emoji": "🤖",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The robot can walk.",
+      "sentVi": "Chú rô-bốt biết đi."
+    },
+    {
+      "id": "car",
+      "en": "Toy Car",
+      "audio": "car",
+      "ipa": "/kɑːr/",
+      "vi": "Xe ô tô đồ chơi",
+      "emoji": "🚗",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "I have a red car.",
+      "sentVi": "Con có chiếc ô tô màu đỏ."
+    },
+    {
+      "id": "train",
+      "en": "Train",
+      "audio": "train",
+      "ipa": "/treɪn/",
+      "vi": "Tàu hỏa đồ chơi",
+      "emoji": "🚂",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Choo-choo goes the train!",
+      "sentVi": "Tàu hỏa chạy xình xịch!"
+    },
+    {
+      "id": "plane",
+      "en": "Plane",
+      "audio": "plane",
+      "ipa": "/pleɪn/",
+      "vi": "Máy bay đồ chơi",
+      "emoji": "✈️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The plane flies high.",
+      "sentVi": "Máy bay bay thật cao."
+    },
+    {
+      "id": "kite",
+      "en": "Kite",
+      "audio": "kite",
+      "ipa": "/kaɪt/",
+      "vi": "Cánh diều",
+      "emoji": "🪁",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Let's fly a kite!",
+      "sentVi": "Cùng đi thả diều nào!"
+    },
+    {
+      "id": "ball",
+      "en": "Ball",
+      "audio": "ball",
+      "ipa": "/bɔːl/",
+      "vi": "Quả bóng",
+      "emoji": "⚽",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Kick the ball!",
+      "sentVi": "Đá quả bóng nào!"
+    },
+    {
+      "id": "puzzle",
+      "en": "Puzzle",
+      "audio": "puzzle",
+      "ipa": "/ˈpʌzl/",
+      "vi": "Trò xếp hình",
+      "emoji": "🧩",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "I love doing puzzles.",
+      "sentVi": "Con thích chơi xếp hình."
+    },
+    {
+      "id": "blocks",
+      "en": "Blocks",
+      "audio": "block",
+      "ipa": "/blɑːks/",
+      "vi": "Khối xếp hình",
+      "emoji": "🧱",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Build a tower with blocks.",
+      "sentVi": "Xây tháp bằng các khối gỗ."
+    },
+    {
+      "id": "truck",
+      "en": "Truck",
+      "audio": "truck",
+      "ipa": "/trʌk/",
+      "vi": "Xe tải đồ chơi",
+      "emoji": "🚚",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A big yellow truck.",
+      "sentVi": "Một chiếc xe tải vàng to."
+    },
+    {
+      "id": "yoyo",
+      "en": "Yo-yo",
+      "audio": "yoyo",
+      "ipa": "/ˈjoʊjoʊ/",
+      "vi": "Con quay Yo-yo",
+      "emoji": "🪀",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Play with my yo-yo.",
+      "sentVi": "Chơi yo-yo cùng mình nhé."
+    }
+  ],
+  "song": {
+    "title": "I Have A Toy & What's Inside The Toy Box?",
+    "videos": [
+      {
+        "id": "KkB3jcqyQ5g",
+        "label": "🎁 I Have A Toy"
+      },
+      {
+        "id": "GGbm73UAfUs",
+        "label": "🧸 Inside The Toy Box"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "ball",
+            "part": "ball"
+          },
+          {
+            "text": ", I have a "
+          },
+          {
+            "text": "car",
+            "part": "car"
+          },
+          {
+            "text": ", I have a "
+          },
+          {
+            "text": "teddy bear",
+            "part": "teddy"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có quả bóng, có ô tô, có chú gấu bông!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look in my toy box: a "
+          },
+          {
+            "text": "doll",
+            "part": "doll"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "robot",
+            "part": "robot"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "train",
+            "part": "train"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn vào hộp đồ chơi nè: búp bê, rô-bốt và tàu hỏa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Chơi"
+}

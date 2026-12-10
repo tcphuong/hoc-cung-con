@@ -1,0 +1,225 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "classroom-instructions",
+  "order": 7,
+  "unitLabel": "Unit 7",
+  "emoji": "📢",
+  "title": "Classroom Instructions",
+  "fullTitle": "Bé Học Mệnh Lệnh Lớp Học (Classroom Instructions)",
+  "subtitle": "Mệnh lệnh lớp học",
+  "items": [
+    {
+      "id": "standup",
+      "en": "Stand up",
+      "audio": "stand",
+      "ipa": "/stænd ʌp/",
+      "vi": "Đứng lên",
+      "emoji": "🧍",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Stand up, please!",
+      "sentVi": "Mời cả lớp đứng lên!"
+    },
+    {
+      "id": "sitdown",
+      "en": "Sit down",
+      "audio": "sit",
+      "ipa": "/sɪt daʊn/",
+      "vi": "Ngồi xuống",
+      "emoji": "🪑",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Sit down, please!",
+      "sentVi": "Mời các con ngồi xuống!"
+    },
+    {
+      "id": "open",
+      "en": "Open your book",
+      "audio": "open",
+      "ipa": "/ˈoʊpən jʊr bʊk/",
+      "vi": "Mở sách ra",
+      "emoji": "📖",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Open your book, please!",
+      "sentVi": "Mở sách ra nào!"
+    },
+    {
+      "id": "close",
+      "en": "Close your book",
+      "audio": "close",
+      "ipa": "/kloʊz jʊr bʊk/",
+      "vi": "Đóng sách lại",
+      "emoji": "📕",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Close your book, please!",
+      "sentVi": "Đóng sách lại nhé!"
+    },
+    {
+      "id": "comein",
+      "en": "Come in",
+      "audio": "come",
+      "ipa": "/kʌm ɪn/",
+      "vi": "Mời vào lớp",
+      "emoji": "🚪",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "May I come in? — Yes, you can.",
+      "sentVi": "Em vào lớp được không? — Được em."
+    },
+    {
+      "id": "goout",
+      "en": "Go out",
+      "audio": "out",
+      "ipa": "/ɡoʊ aʊt/",
+      "vi": "Đi ra ngoài",
+      "emoji": "🚶",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "May I go out?",
+      "sentVi": "Em xin phép ra ngoài được không?"
+    },
+    {
+      "id": "speak",
+      "en": "Speak",
+      "audio": "speak",
+      "ipa": "/spiːk/",
+      "vi": "Nói / Phát biểu",
+      "emoji": "🗣️",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Speak English, please!",
+      "sentVi": "Hãy nói tiếng Anh nhé!"
+    },
+    {
+      "id": "quiet",
+      "en": "Be quiet",
+      "audio": "quiet",
+      "ipa": "/bi ˈkwaɪət/",
+      "vi": "Giữ trật tự",
+      "emoji": "🤫",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Be quiet, please!",
+      "sentVi": "Giữ im lặng nào!"
+    },
+    {
+      "id": "listen",
+      "en": "Listen",
+      "audio": "listen",
+      "ipa": "/ˈlɪsn/",
+      "vi": "Lắng nghe",
+      "emoji": "👂",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Listen to the teacher.",
+      "sentVi": "Hãy lắng nghe cô giáo."
+    },
+    {
+      "id": "raise",
+      "en": "Raise your hand",
+      "audio": "hand",
+      "ipa": "/reɪz jʊr hænd/",
+      "vi": "Giơ tay lên",
+      "emoji": "🙋",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Raise your hand to answer.",
+      "sentVi": "Giơ tay để trả lời nhé."
+    },
+    {
+      "id": "look",
+      "en": "Look at the board",
+      "audio": "look",
+      "ipa": "/lʊk æt ðə bɔːrd/",
+      "vi": "Nhìn lên bảng",
+      "emoji": "👀",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Look at the board!",
+      "sentVi": "Hãy nhìn lên bảng!"
+    },
+    {
+      "id": "write",
+      "en": "Write",
+      "audio": "write",
+      "ipa": "/raɪt/",
+      "vi": "Viết bài",
+      "emoji": "✍️",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Write in your notebook.",
+      "sentVi": "Viết vào vở nhé."
+    }
+  ],
+  "song": {
+    "title": "Stand Up Sit Down",
+    "videos": [
+      {
+        "id": "-iMGSD_35pM",
+        "label": "🧍 Stand Up Sit Down"
+      },
+      {
+        "id": "JRMAptlBgTk",
+        "label": "🤸 We All Fall Down"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Stand up",
+            "part": "standup"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "sit down",
+            "part": "sitdown"
+          },
+          {
+            "text": ", clap your hands!"
+          }
+        ],
+        "vi": "Đứng lên, ngồi xuống, vỗ tay nào!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Open your book",
+            "part": "open"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "close your book",
+            "part": "close"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "listen",
+            "part": "listen"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "speak",
+            "part": "speak"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mở sách ra, đóng sách lại, lắng nghe và nói theo nhé!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Hành Động Lớp Học"
+}

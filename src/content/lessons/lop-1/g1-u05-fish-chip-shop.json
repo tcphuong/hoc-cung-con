@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u05-fish-chip-shop",
+  "order": 5,
+  "unitLabel": "Unit 5",
+  "emoji": "🐟",
+  "title": "At the Fish & Chip Shop",
+  "fullTitle": "Lớp 1 • Unit 5: At the Fish and Chip Shop",
+  "subtitle": "Quán cá & khoai chiên",
+  "items": [
+    {
+      "id": "fish",
+      "en": "Fish",
+      "audio": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "Cá",
+      "emoji": "🐟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "I like fish.",
+      "sentVi": "Con thích ăn cá."
+    },
+    {
+      "id": "chips",
+      "en": "Chips",
+      "audio": "chips",
+      "ipa": "/tʃɪps/",
+      "vi": "Khoai tây chiên",
+      "emoji": "🍟",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Crispy chips!",
+      "sentVi": "Khoai tây chiên giòn!"
+    },
+    {
+      "id": "chicken",
+      "en": "Chicken",
+      "audio": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "vi": "Thịt gà",
+      "emoji": "🍗",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Yummy chicken!",
+      "sentVi": "Gà rán ngon quá!"
+    },
+    {
+      "id": "milk",
+      "en": "Milk",
+      "audio": "milk",
+      "ipa": "/mɪlk/",
+      "vi": "Sữa",
+      "emoji": "🥛",
+      "bg": "#f0f9ff",
+      "border": "#bae6fd",
+      "sentEn": "Drink your milk!",
+      "sentVi": "Uống sữa nào!"
+    },
+    {
+      "id": "pizza",
+      "en": "Pizza",
+      "audio": "pizza",
+      "ipa": "/ˈpiːtsə/",
+      "vi": "Bánh Pizza",
+      "emoji": "🍕",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A slice of pizza.",
+      "sentVi": "Một miếng bánh pizza."
+    },
+    {
+      "id": "burger",
+      "en": "Burger",
+      "audio": "burger",
+      "ipa": "/ˈbɜːrɡər/",
+      "vi": "Bánh mì kẹp",
+      "emoji": "🍔",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "A big burger.",
+      "sentVi": "Một chiếc burger lớn."
+    },
+    {
+      "id": "sandwich",
+      "en": "Sandwich",
+      "audio": "sandwich",
+      "ipa": "/ˈsænwɪtʃ/",
+      "vi": "Bánh kẹp",
+      "emoji": "🥪",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I eat a sandwich.",
+      "sentVi": "Con ăn bánh kẹp."
+    },
+    {
+      "id": "rice",
+      "en": "Rice",
+      "audio": "rice",
+      "ipa": "/raɪs/",
+      "vi": "Cơm",
+      "emoji": "🍚",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "A bowl of rice.",
+      "sentVi": "Một bát cơm."
+    },
+    {
+      "id": "egg",
+      "en": "Egg",
+      "audio": "egg",
+      "ipa": "/eɡ/",
+      "vi": "Trứng",
+      "emoji": "🥚",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "An egg, please.",
+      "sentVi": "Cho con một quả trứng."
+    },
+    {
+      "id": "juice",
+      "en": "Juice",
+      "audio": "juice",
+      "ipa": "/dʒuːs/",
+      "vi": "Nước ép",
+      "emoji": "🧃",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Apple juice.",
+      "sentVi": "Nước ép táo."
+    },
+    {
+      "id": "water",
+      "en": "Water",
+      "audio": "water",
+      "ipa": "/ˈwɔːtər/",
+      "vi": "Nước lọc",
+      "emoji": "💧",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A glass of water.",
+      "sentVi": "Một ly nước lọc."
+    },
+    {
+      "id": "icecream",
+      "en": "Ice Cream",
+      "audio": "cream",
+      "ipa": "/ˈaɪs kriːm/",
+      "vi": "Kem",
+      "emoji": "🍦",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Cold ice cream!",
+      "sentVi": "Kem mát lạnh!"
+    }
+  ],
+  "song": {
+    "title": "Do You Like Broccoli Ice Cream?",
+    "videos": [
+      {
+        "id": "frN3nvhIHUk",
+        "label": "🍟 Do You Like...?"
+      },
+      {
+        "id": "YCf-PGu55Nc",
+        "label": "🧸 Phiên bản Rối tay"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I like "
+          },
+          {
+            "text": "fish",
+            "part": "fish"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "chips",
+            "part": "chips"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "chicken",
+            "part": "chicken"
+          },
+          {
+            "text": ", and "
+          },
+          {
+            "text": "milk",
+            "part": "milk"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình thích cá, khoai tây chiên, thịt gà và sữa!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Do you like "
+          },
+          {
+            "text": "pizza",
+            "part": "pizza"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "ice cream",
+            "part": "icecream"
+          },
+          {
+            "text": "?"
+          }
+        ],
+        "vi": "Bạn có thích pizza hay kem không?"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Món Ăn"
+}

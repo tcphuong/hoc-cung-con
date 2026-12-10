@@ -1,0 +1,232 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "greetings-and-names",
+  "order": 1,
+  "unitLabel": "Unit 1–2",
+  "emoji": "👋",
+  "title": "Hello & Our Names",
+  "fullTitle": "Bé Học Chào Hỏi & Giới Thiệu Tên (Hello & Our Names)",
+  "subtitle": "Chào hỏi & Tên",
+  "items": [
+    {
+      "id": "hello",
+      "en": "Hello",
+      "audio": "hello",
+      "ipa": "/həˈloʊ/",
+      "vi": "Xin chào",
+      "emoji": "👋",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Hello, I am Mai.",
+      "sentVi": "Xin chào, mình là Mai."
+    },
+    {
+      "id": "hi",
+      "en": "Hi",
+      "audio": "hi",
+      "ipa": "/haɪ/",
+      "vi": "Chào bạn",
+      "emoji": "😊",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Hi, Ben!",
+      "sentVi": "Chào Ben nhé!"
+    },
+    {
+      "id": "morning",
+      "en": "Good morning",
+      "audio": "morning",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "vi": "Chào buổi sáng",
+      "emoji": "🌅",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Good morning, teacher!",
+      "sentVi": "Em chào cô buổi sáng ạ!"
+    },
+    {
+      "id": "afternoon",
+      "en": "Good afternoon",
+      "audio": "afternoon",
+      "ipa": "/ɡʊd ˌæftərˈnuːn/",
+      "vi": "Chào buổi chiều",
+      "emoji": "☀️",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Good afternoon, friends!",
+      "sentVi": "Chào các bạn buổi chiều!"
+    },
+    {
+      "id": "howareyou",
+      "en": "How are you?",
+      "audio": "how",
+      "ipa": "/haʊ ɑːr juː/",
+      "vi": "Bạn có khỏe không?",
+      "emoji": "🤗",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Hi! How are you?",
+      "sentVi": "Chào bạn! Bạn có khỏe không?"
+    },
+    {
+      "id": "fine",
+      "en": "Fine, thank you",
+      "audio": "fine",
+      "ipa": "/faɪn θæŋk juː/",
+      "vi": "Mình khỏe, cảm ơn",
+      "emoji": "👍",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I'm fine, thank you!",
+      "sentVi": "Mình khỏe, cảm ơn bạn!"
+    },
+    {
+      "id": "goodbye",
+      "en": "Goodbye",
+      "audio": "goodbye",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "vi": "Tạm biệt",
+      "emoji": "🖐️",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Goodbye, see you soon!",
+      "sentVi": "Tạm biệt, hẹn gặp lại!"
+    },
+    {
+      "id": "bye",
+      "en": "Bye",
+      "audio": "bye",
+      "ipa": "/baɪ/",
+      "vi": "Tạm biệt (ngắn)",
+      "emoji": "✋",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Bye, Lucy!",
+      "sentVi": "Tạm biệt Lucy nhé!"
+    },
+    {
+      "id": "whatsname",
+      "en": "What's your name?",
+      "audio": "name",
+      "ipa": "/wʌts jʊr neɪm/",
+      "vi": "Tên bạn là gì?",
+      "emoji": "🏷️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "What's your name?",
+      "sentVi": "Tên bạn là gì thế?"
+    },
+    {
+      "id": "myname",
+      "en": "My name's...",
+      "audio": "name",
+      "ipa": "/maɪ neɪmz/",
+      "vi": "Tên mình là...",
+      "emoji": "📛",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "My name's Linh.",
+      "sentVi": "Tên mình là Linh."
+    },
+    {
+      "id": "howold",
+      "en": "How old are you?",
+      "audio": "old",
+      "ipa": "/haʊ oʊld ɑːr juː/",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "emoji": "🎂",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "How old are you?",
+      "sentVi": "Bạn mấy tuổi rồi?"
+    },
+    {
+      "id": "yearsold",
+      "en": "I'm eight years old",
+      "audio": "eight",
+      "ipa": "/aɪm eɪt jɪrz oʊld/",
+      "vi": "Mình tám tuổi",
+      "emoji": "8️⃣",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "I'm eight years old.",
+      "sentVi": "Mình tám tuổi."
+    }
+  ],
+  "song": {
+    "title": "Hello! & What's Your Name?",
+    "videos": [
+      {
+        "id": "tVlcKp3bWH8",
+        "label": "👋 Hello! Greeting Song"
+      },
+      {
+        "id": "yqlbn_nI2w8",
+        "label": "🌟 What\\"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Hello",
+            "part": "hello"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "hello",
+            "part": "hello"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "hello",
+            "part": "hello"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "how are you",
+            "part": "howareyou"
+          },
+          {
+            "text": "?"
+          }
+        ],
+        "vi": "Xin chào, xin chào, bạn có khỏe không?"
+      },
+      {
+        "tokens": [
+          {
+            "text": "What's your name",
+            "part": "whatsname"
+          },
+          {
+            "text": "? "
+          },
+          {
+            "text": "My name's",
+            "part": "myname"
+          },
+          {
+            "text": " Lucy! "
+          },
+          {
+            "text": "Goodbye",
+            "part": "goodbye"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Tên bạn là gì? Tên mình là Lucy! Tạm biệt!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Câu Chào Hỏi"
+}

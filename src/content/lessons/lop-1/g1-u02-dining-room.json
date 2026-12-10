@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u02-dining-room",
+  "order": 2,
+  "unitLabel": "Unit 2",
+  "emoji": "🍽️",
+  "title": "In the Dining Room",
+  "fullTitle": "Lớp 1 • Unit 2: In the Dining Room",
+  "subtitle": "Phòng ăn",
+  "items": [
+    {
+      "id": "cake",
+      "en": "Cake",
+      "audio": "cake",
+      "ipa": "/keɪk/",
+      "vi": "Bánh kem",
+      "emoji": "🎂",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "I like cake.",
+      "sentVi": "Con thích bánh kem."
+    },
+    {
+      "id": "car",
+      "en": "Toy Car",
+      "audio": "car",
+      "ipa": "/kɑːr/",
+      "vi": "Xe ô tô",
+      "emoji": "🚗",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "I have a car.",
+      "sentVi": "Con có một chiếc ô tô."
+    },
+    {
+      "id": "cat",
+      "en": "Cat",
+      "audio": "cat",
+      "ipa": "/kæt/",
+      "vi": "Con mèo",
+      "emoji": "🐱",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "The cat is on the chair.",
+      "sentVi": "Chú mèo ở trên ghế."
+    },
+    {
+      "id": "cup",
+      "en": "Cup",
+      "audio": "cup",
+      "ipa": "/kʌp/",
+      "vi": "Cái cốc / Chén",
+      "emoji": "☕",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "A cup of milk.",
+      "sentVi": "Một cốc sữa."
+    },
+    {
+      "id": "table",
+      "en": "Table",
+      "audio": "table",
+      "ipa": "/ˈteɪbl/",
+      "vi": "Cái bàn ăn",
+      "emoji": "🪑",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Put it on the table.",
+      "sentVi": "Đặt lên bàn nhé."
+    },
+    {
+      "id": "spoon",
+      "en": "Spoon",
+      "audio": "spoon",
+      "ipa": "/spuːn/",
+      "vi": "Cái thìa / Muỗng",
+      "emoji": "🥄",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "Use a spoon.",
+      "sentVi": "Dùng thìa nhé."
+    },
+    {
+      "id": "fork",
+      "en": "Fork",
+      "audio": "fork",
+      "ipa": "/fɔːrk/",
+      "vi": "Cái dĩa / Nĩa",
+      "emoji": "🍴",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Here is a fork.",
+      "sentVi": "Đây là cái dĩa."
+    },
+    {
+      "id": "bowl",
+      "en": "Bowl",
+      "audio": "bowl",
+      "ipa": "/boʊl/",
+      "vi": "Cái bát / Tô",
+      "emoji": "🥣",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A bowl of rice.",
+      "sentVi": "Một bát cơm."
+    },
+    {
+      "id": "plate",
+      "en": "Plate",
+      "audio": "plate",
+      "ipa": "/pleɪt/",
+      "vi": "Cái đĩa",
+      "emoji": "🍽️",
+      "bg": "#f8fafc",
+      "border": "#cbd5e1",
+      "sentEn": "A clean plate.",
+      "sentVi": "Một chiếc đĩa sạch."
+    },
+    {
+      "id": "cookie",
+      "en": "Cookie",
+      "audio": "cookie",
+      "ipa": "/ˈkʊki/",
+      "vi": "Bánh quy",
+      "emoji": "🍪",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Yummy cookie!",
+      "sentVi": "Bánh quy ngon quá!"
+    },
+    {
+      "id": "candy",
+      "en": "Candy",
+      "audio": "candy",
+      "ipa": "/ˈkændi/",
+      "vi": "Kẹo ngọt",
+      "emoji": "🍬",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "Sweet candy.",
+      "sentVi": "Viên kẹo ngọt."
+    },
+    {
+      "id": "candle",
+      "en": "Candle",
+      "audio": "candle",
+      "ipa": "/ˈkændl/",
+      "vi": "Ngọn nến",
+      "emoji": "🕯️",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Blow out the candle!",
+      "sentVi": "Thổi nến sinh nhật nào!"
+    }
+  ],
+  "song": {
+    "title": "Do You Like Broccoli Ice Cream? & Kitchen Song",
+    "videos": [
+      {
+        "id": "frN3nvhIHUk",
+        "label": "🥦 Broccoli Ice Cream?"
+      },
+      {
+        "id": "2sClBxucyf8",
+        "label": "🍳 In The Kitchen"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "cake",
+            "part": "cake"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "cup",
+            "part": "cup"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "cookie",
+            "part": "cookie"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có bánh kem, cái cốc và bánh quy!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Look! A "
+          },
+          {
+            "text": "cat",
+            "part": "cat"
+          },
+          {
+            "text": " and a "
+          },
+          {
+            "text": "car",
+            "part": "car"
+          },
+          {
+            "text": " near the "
+          },
+          {
+            "text": "table",
+            "part": "table"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Nhìn kìa! Một chú mèo và chiếc ô tô gần bàn ăn!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Trong Phòng Ăn"
+}

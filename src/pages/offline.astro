@@ -1,0 +1,11 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+import OfflineManager from '../components/OfflineManager';
+---
+
+<AppLayout
+  title="Học Offline & Cài đặt"
+  breadcrumbs={[{ label: 'Học Offline & Cài đặt' }]}
+>
+  <OfflineManager client:load />
+</AppLayout>

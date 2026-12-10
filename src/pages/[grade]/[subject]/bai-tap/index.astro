@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../../../layouts/AppLayout.astro';
+import WorkbookPlayer from '../../../../components/WorkbookPlayer';
+import { getGrade, getSubject } from '../../../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const workbooks = await getCollection('workbooks');
+  return workbooks.map((entry) => ({
+    params: {
+      grade: entry.data.grade,
+      subject: entry.data.subject,
+    },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const wb = entry.data;
+const gradeInfo = getGrade(wb.grade)!;
+const subjectInfo = getSubject(wb.subject);
+---
+
+<AppLayout
+  title={wb.title}
+  breadcrumbs={[
+    { label: gradeInfo.label, href: `/${wb.grade}/` },
+    { label: subjectInfo.name, href: `/${wb.grade}/${wb.subject}/` },
+    { label: 'Sách bài tập' },
+  ]}
+>
+  <WorkbookPlayer client:load data={wb as any} />
+</AppLayout>

@@ -1,0 +1,240 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "colors",
+  "order": 9,
+  "unitLabel": "Unit 9",
+  "emoji": "🌈",
+  "title": "Colors",
+  "fullTitle": "Bé Học Màu Sắc — Colors",
+  "subtitle": "Màu sắc",
+  "scene": "colors-grid",
+  "items": [
+    {
+      "id": "red",
+      "en": "Red",
+      "audio": "red",
+      "ipa": "/red/",
+      "vi": "Màu đỏ",
+      "emoji": "🍎",
+      "border": "#fecaca",
+      "hex": "#ef4444",
+      "sentEn": "The apple is red.",
+      "sentVi": "Quả táo màu đỏ."
+    },
+    {
+      "id": "blue",
+      "en": "Blue",
+      "audio": "blue",
+      "ipa": "/bluː/",
+      "vi": "Màu xanh dương",
+      "emoji": "🐳",
+      "border": "#bfdbfe",
+      "hex": "#3b82f6",
+      "sentEn": "The sky is blue.",
+      "sentVi": "Bầu trời màu xanh dương."
+    },
+    {
+      "id": "yellow",
+      "en": "Yellow",
+      "audio": "yellow",
+      "ipa": "/ˈjeloʊ/",
+      "vi": "Màu vàng",
+      "emoji": "🌞",
+      "border": "#fef08a",
+      "hex": "#facc15",
+      "sentEn": "The sun is yellow.",
+      "sentVi": "Mặt trời màu vàng."
+    },
+    {
+      "id": "green",
+      "en": "Green",
+      "audio": "green",
+      "ipa": "/ɡriːn/",
+      "vi": "Màu xanh lá",
+      "emoji": "🐸",
+      "border": "#bbf7d0",
+      "hex": "#22c55e",
+      "sentEn": "The leaf is green.",
+      "sentVi": "Chiếc lá màu xanh lá."
+    },
+    {
+      "id": "orange",
+      "en": "Orange",
+      "audio": "orange",
+      "ipa": "/ˈɔːrɪndʒ/",
+      "vi": "Màu cam",
+      "emoji": "🍊",
+      "border": "#fed7aa",
+      "hex": "#f97316",
+      "sentEn": "The orange is orange.",
+      "sentVi": "Quả cam màu cam."
+    },
+    {
+      "id": "purple",
+      "en": "Purple",
+      "audio": "purple",
+      "ipa": "/ˈpɜːrpl/",
+      "vi": "Màu tím",
+      "emoji": "🍇",
+      "border": "#e9d5ff",
+      "hex": "#a855f7",
+      "sentEn": "The grapes are purple.",
+      "sentVi": "Chùm nho màu tím."
+    },
+    {
+      "id": "pink",
+      "en": "Pink",
+      "audio": "pink",
+      "ipa": "/pɪŋk/",
+      "vi": "Màu hồng",
+      "emoji": "🌸",
+      "border": "#fbcfe8",
+      "hex": "#ec4899",
+      "sentEn": "The flower is pink.",
+      "sentVi": "Bông hoa màu hồng."
+    },
+    {
+      "id": "brown",
+      "en": "Brown",
+      "audio": "brown",
+      "ipa": "/braʊn/",
+      "vi": "Màu nâu",
+      "emoji": "🧸",
+      "border": "#fde68a",
+      "hex": "#92400e",
+      "sentEn": "The teddy bear is brown.",
+      "sentVi": "Chú gấu bông màu nâu."
+    },
+    {
+      "id": "black",
+      "en": "Black",
+      "audio": "black",
+      "ipa": "/blæk/",
+      "vi": "Màu đen",
+      "emoji": "🐈‍⬛",
+      "border": "#cbd5e1",
+      "hex": "#1e293b",
+      "sentEn": "The cat is black.",
+      "sentVi": "Chú mèo màu đen."
+    },
+    {
+      "id": "white",
+      "en": "White",
+      "audio": "white",
+      "ipa": "/waɪt/",
+      "vi": "Màu trắng",
+      "emoji": "☁️",
+      "border": "#cbd5e1",
+      "hex": "#ffffff",
+      "sentEn": "The cloud is white.",
+      "sentVi": "Đám mây màu trắng."
+    },
+    {
+      "id": "gray",
+      "en": "Gray",
+      "audio": "gray",
+      "ipa": "/ɡreɪ/",
+      "vi": "Màu xám",
+      "emoji": "🐘",
+      "border": "#cbd5e1",
+      "hex": "#94a3b8",
+      "sentEn": "The elephant is gray.",
+      "sentVi": "Chú voi màu xám."
+    },
+    {
+      "id": "gold",
+      "en": "Gold",
+      "audio": "gold",
+      "ipa": "/ɡoʊld/",
+      "vi": "Màu vàng kim",
+      "emoji": "⭐",
+      "border": "#fde047",
+      "hex": "#eab308",
+      "sentEn": "The star is gold.",
+      "sentVi": "Ngôi sao màu vàng kim."
+    }
+  ],
+  "song": {
+    "title": "What's Your Favorite Color? & The Rainbow Song",
+    "videos": [
+      {
+        "id": "zxIpA5nF_LY",
+        "label": "What's Your Favorite Color? (Super Simple Songs)"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "What's your favorite color? "
+          },
+          {
+            "text": "Red",
+            "part": "red"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "yellow",
+            "part": "yellow"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "pink",
+            "part": "pink"
+          },
+          {
+            "text": ", "
+          },
+          {
+            "text": "green",
+            "part": "green"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Màu sắc yêu thích của bạn là gì? Đỏ, vàng, hồng, xanh lá!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Purple",
+            "part": "purple"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "orange",
+            "part": "orange"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "blue",
+            "part": "blue"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Màu tím, màu cam và màu xanh dương!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "I can sing a rainbow, sing a rainbow too!"
+          }
+        ],
+        "vi": "Mình có thể hát về cầu vồng rực rỡ!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Màu Sắc"
+}

@@ -1,0 +1,519 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "itemSlug": "l1-01-san-choi-phong-an",
+  "order": 1,
+  "unitLabel": "Unit 1–2",
+  "emoji": "🛝",
+  "title": "Sân chơi & Phòng ăn",
+  "subtitle": "15 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g1_t1",
+      "name": "Lớp 1 • Unit 1–2: Sân chơi & Phòng ăn (15 từ)",
+      "days": [
+        [
+          {
+            "w": "Ball",
+            "chunks": [
+              "Ba",
+              "ll"
+            ],
+            "ipa": "/bɔːl/",
+            "vi": "Quả bóng",
+            "e": "⚽",
+            "sent": "Kick the ball.",
+            "related": [
+              {
+                "w": "Kick",
+                "vi": "Đá",
+                "e": "🦵"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              },
+              {
+                "w": "Bounce",
+                "vi": "Nảy",
+                "e": "🏀"
+              },
+              {
+                "w": "Play",
+                "vi": "Chơi",
+                "e": "🎮"
+              }
+            ]
+          },
+          {
+            "w": "Bike",
+            "chunks": [
+              "Bi",
+              "ke"
+            ],
+            "ipa": "/baɪk/",
+            "vi": "Xe đạp",
+            "e": "🚲",
+            "sent": "Ride a bike.",
+            "related": [
+              {
+                "w": "Ride",
+                "vi": "Đạp xe",
+                "e": "🚴"
+              },
+              {
+                "w": "Wheel",
+                "vi": "Bánh xe",
+                "e": "🛞"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Bell",
+                "vi": "Chuông",
+                "e": "🔔"
+              }
+            ]
+          },
+          {
+            "w": "Book",
+            "chunks": [
+              "Bo",
+              "ok"
+            ],
+            "ipa": "/bʊk/",
+            "vi": "Quyển sách",
+            "e": "📖",
+            "sent": "Open your book.",
+            "related": [
+              {
+                "w": "Read",
+                "vi": "Đọc",
+                "e": "👀"
+              },
+              {
+                "w": "Page",
+                "vi": "Trang sách",
+                "e": "📄"
+              },
+              {
+                "w": "Story",
+                "vi": "Truyện",
+                "e": "📚"
+              },
+              {
+                "w": "Open",
+                "vi": "Mở ra",
+                "e": "📂"
+              }
+            ]
+          },
+          {
+            "w": "Slide",
+            "chunks": [
+              "Sli",
+              "de"
+            ],
+            "ipa": "/slaɪd/",
+            "vi": "Cầu trượt",
+            "e": "🛝",
+            "sent": "Go down the slide.",
+            "related": [
+              {
+                "w": "Up",
+                "vi": "Lên",
+                "e": "⬆️"
+              },
+              {
+                "w": "Down",
+                "vi": "Xuống",
+                "e": "⬇️"
+              },
+              {
+                "w": "Fun",
+                "vi": "Vui",
+                "e": "😄"
+              },
+              {
+                "w": "Park",
+                "vi": "Công viên",
+                "e": "🌳"
+              }
+            ]
+          },
+          {
+            "w": "Swing",
+            "chunks": [
+              "Swi",
+              "ng"
+            ],
+            "ipa": "/swɪŋ/",
+            "vi": "Xích đu",
+            "e": "🪁",
+            "sent": "Swing high!",
+            "related": [
+              {
+                "w": "High",
+                "vi": "Cao",
+                "e": "☁️"
+              },
+              {
+                "w": "Push",
+                "vi": "Đẩy",
+                "e": "👐"
+              },
+              {
+                "w": "Seat",
+                "vi": "Ghế ngồi",
+                "e": "🪑"
+              },
+              {
+                "w": "Happy",
+                "vi": "Vui vẻ",
+                "e": "😊"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Cake",
+            "chunks": [
+              "Ca",
+              "ke"
+            ],
+            "ipa": "/keɪk/",
+            "vi": "Bánh kem",
+            "e": "🎂",
+            "sent": "I like cake.",
+            "related": [
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍯"
+              },
+              {
+                "w": "Candle",
+                "vi": "Nến",
+                "e": "🕯️"
+              },
+              {
+                "w": "Party",
+                "vi": "Tiệc",
+                "e": "🎉"
+              },
+              {
+                "w": "Eat",
+                "vi": "Ăn",
+                "e": "😋"
+              }
+            ]
+          },
+          {
+            "w": "Car",
+            "chunks": [
+              "C",
+              "ar"
+            ],
+            "ipa": "/kɑːr/",
+            "vi": "Xe ô tô",
+            "e": "🚗",
+            "sent": "A red car.",
+            "related": [
+              {
+                "w": "Drive",
+                "vi": "Lái xe",
+                "e": "🚘"
+              },
+              {
+                "w": "Red",
+                "vi": "Màu đỏ",
+                "e": "🔴"
+              },
+              {
+                "w": "Door",
+                "vi": "Cửa xe",
+                "e": "🚪"
+              },
+              {
+                "w": "Toy",
+                "vi": "Đồ chơi",
+                "e": "🧸"
+              }
+            ]
+          },
+          {
+            "w": "Cat",
+            "chunks": [
+              "C",
+              "at"
+            ],
+            "ipa": "/kæt/",
+            "vi": "Con mèo",
+            "e": "🐱",
+            "sent": "The cat is cute.",
+            "related": [
+              {
+                "w": "Meow",
+                "vi": "Meo meo",
+                "e": "💬"
+              },
+              {
+                "w": "Soft",
+                "vi": "Mềm mượt",
+                "e": "☁️"
+              },
+              {
+                "w": "Milk",
+                "vi": "Sữa",
+                "e": "🥛"
+              },
+              {
+                "w": "Tail",
+                "vi": "Đuôi",
+                "e": "〰️"
+              }
+            ]
+          },
+          {
+            "w": "Cup",
+            "chunks": [
+              "C",
+              "up"
+            ],
+            "ipa": "/kʌp/",
+            "vi": "Cái cốc",
+            "e": "☕",
+            "sent": "A cup of milk.",
+            "related": [
+              {
+                "w": "Drink",
+                "vi": "Uống",
+                "e": "🥤"
+              },
+              {
+                "w": "Hot",
+                "vi": "Nóng",
+                "e": "🔥"
+              },
+              {
+                "w": "Tea",
+                "vi": "Trà",
+                "e": "🍵"
+              },
+              {
+                "w": "Glass",
+                "vi": "Ly",
+                "e": "🥛"
+              }
+            ]
+          },
+          {
+            "w": "Spoon",
+            "chunks": [
+              "Sp",
+              "oon"
+            ],
+            "ipa": "/spuːn/",
+            "vi": "Cái thìa",
+            "e": "🥄",
+            "sent": "Use a spoon.",
+            "related": [
+              {
+                "w": "Soup",
+                "vi": "Canh/Súp",
+                "e": "🍲"
+              },
+              {
+                "w": "Bowl",
+                "vi": "Cái bát",
+                "e": "🥣"
+              },
+              {
+                "w": "Fork",
+                "vi": "Cái dĩa",
+                "e": "🍴"
+              },
+              {
+                "w": "Silver",
+                "vi": "Màu bạc",
+                "e": "🩶"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Bowl",
+            "chunks": [
+              "Bo",
+              "wl"
+            ],
+            "ipa": "/boʊl/",
+            "vi": "Cái bát / Tô",
+            "e": "🥣",
+            "sent": "A bowl of rice.",
+            "related": [
+              {
+                "w": "Rice",
+                "vi": "Cơm",
+                "e": "🍚"
+              },
+              {
+                "w": "Noodles",
+                "vi": "Mì",
+                "e": "🍜"
+              },
+              {
+                "w": "Full",
+                "vi": "Đầy",
+                "e": "✨"
+              },
+              {
+                "w": "Table",
+                "vi": "Bàn ăn",
+                "e": "🪑"
+              }
+            ]
+          },
+          {
+            "w": "Plate",
+            "chunks": [
+              "Pla",
+              "te"
+            ],
+            "ipa": "/pleɪt/",
+            "vi": "Cái đĩa",
+            "e": "🍽️",
+            "sent": "A clean plate.",
+            "related": [
+              {
+                "w": "Clean",
+                "vi": "Sạch",
+                "e": "✨"
+              },
+              {
+                "w": "Food",
+                "vi": "Đồ ăn",
+                "e": "🍱"
+              },
+              {
+                "w": "Dinner",
+                "vi": "Bữa tối",
+                "e": "🌙"
+              },
+              {
+                "w": "Round",
+                "vi": "Tròn",
+                "e": "⭕"
+              }
+            ]
+          },
+          {
+            "w": "Cookie",
+            "chunks": [
+              "Coo",
+              "kie"
+            ],
+            "ipa": "/ˈkʊki/",
+            "vi": "Bánh quy",
+            "e": "🍪",
+            "sent": "Yummy cookie!",
+            "related": [
+              {
+                "w": "Yummy",
+                "vi": "Ngon",
+                "e": "😋"
+              },
+              {
+                "w": "Choco",
+                "vi": "Sô-cô-la",
+                "e": "🍫"
+              },
+              {
+                "w": "Crunch",
+                "vi": "Giòn",
+                "e": "💥"
+              },
+              {
+                "w": "Snack",
+                "vi": "Ăn nhẹ",
+                "e": "🥨"
+              }
+            ]
+          },
+          {
+            "w": "Candy",
+            "chunks": [
+              "Can",
+              "dy"
+            ],
+            "ipa": "/ˈkændi/",
+            "vi": "Kẹo ngọt",
+            "e": "🍬",
+            "sent": "Sweet candy.",
+            "related": [
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍭"
+              },
+              {
+                "w": "Color",
+                "vi": "Nhiều màu",
+                "e": "🌈"
+              },
+              {
+                "w": "Jar",
+                "vi": "Hũ kẹo",
+                "e": "🫙"
+              },
+              {
+                "w": "Small",
+                "vi": "Nhỏ",
+                "e": "🤏"
+              }
+            ]
+          },
+          {
+            "w": "Bench",
+            "chunks": [
+              "Ben",
+              "ch"
+            ],
+            "ipa": "/bentʃ/",
+            "vi": "Ghế dài",
+            "e": "🪑",
+            "sent": "Sit on the bench.",
+            "related": [
+              {
+                "w": "Sit",
+                "vi": "Ngồi",
+                "e": "🧘"
+              },
+              {
+                "w": "Rest",
+                "vi": "Nghỉ ngơi",
+                "e": "😌"
+              },
+              {
+                "w": "Wood",
+                "vi": "Gỗ",
+                "e": "🪵"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

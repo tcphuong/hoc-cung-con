@@ -1,0 +1,231 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "lessonSlug": "my-pets",
+  "order": 16,
+  "unitLabel": "Unit 16",
+  "emoji": "🐾",
+  "title": "My Pets",
+  "fullTitle": "Bé Học Thú Cưng (My Pets)",
+  "subtitle": "Thú cưng",
+  "items": [
+    {
+      "id": "dog",
+      "en": "Dog",
+      "audio": "dog",
+      "ipa": "/dɔːɡ/",
+      "vi": "Con chó",
+      "emoji": "🐶",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I have a cute dog.",
+      "sentVi": "Con có một chú chó dễ thương."
+    },
+    {
+      "id": "cat",
+      "en": "Cat",
+      "audio": "cat",
+      "ipa": "/kæt/",
+      "vi": "Con mèo",
+      "emoji": "🐱",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The cat says meow.",
+      "sentVi": "Chú mèo kêu meo meo."
+    },
+    {
+      "id": "bird",
+      "en": "Bird",
+      "audio": "bird",
+      "ipa": "/bɜːrd/",
+      "vi": "Con chim",
+      "emoji": "🐦",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "The bird can fly.",
+      "sentVi": "Chú chim biết bay."
+    },
+    {
+      "id": "rabbit",
+      "en": "Rabbit",
+      "audio": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "vi": "Con thỏ",
+      "emoji": "🐰",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The rabbit likes carrots.",
+      "sentVi": "Chú thỏ thích ăn cà rốt."
+    },
+    {
+      "id": "fish",
+      "en": "Goldfish",
+      "audio": "fish",
+      "ipa": "/ˈɡoʊldfɪʃ/",
+      "vi": "Cá vàng",
+      "emoji": "🐠",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "The goldfish swims fast.",
+      "sentVi": "Chú cá vàng bơi rất nhanh."
+    },
+    {
+      "id": "turtle",
+      "en": "Turtle",
+      "audio": "turtle",
+      "ipa": "/ˈtɜːrtl/",
+      "vi": "Con rùa",
+      "emoji": "🐢",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The turtle walks slowly.",
+      "sentVi": "Chú rùa bò chậm rãi."
+    },
+    {
+      "id": "hamster",
+      "en": "Hamster",
+      "audio": "hamster",
+      "ipa": "/ˈhæmstər/",
+      "vi": "Chuột Hamster",
+      "emoji": "🐹",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "My hamster is tiny.",
+      "sentVi": "Chú hamster của con bé xíu."
+    },
+    {
+      "id": "parrot",
+      "en": "Parrot",
+      "audio": "parrot",
+      "ipa": "/ˈpærət/",
+      "vi": "Con vẹt",
+      "emoji": "🦜",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "The parrot can talk!",
+      "sentVi": "Chú vẹt biết nói đấy!"
+    },
+    {
+      "id": "puppy",
+      "en": "Puppy",
+      "audio": "puppy",
+      "ipa": "/ˈpʌpi/",
+      "vi": "Chó con",
+      "emoji": "🐕",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Look at the little puppy.",
+      "sentVi": "Nhìn chú chó con kìa."
+    },
+    {
+      "id": "kitten",
+      "en": "Kitten",
+      "audio": "kitten",
+      "ipa": "/ˈkɪtn/",
+      "vi": "Mèo con",
+      "emoji": "🐈",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "The kitten is playful.",
+      "sentVi": "Chú mèo con rất nghịch ngợm."
+    },
+    {
+      "id": "mouse",
+      "en": "Mouse",
+      "audio": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "Chuột nhắt",
+      "emoji": "🐭",
+      "bg": "#f1f5f9",
+      "border": "#cbd5e1",
+      "sentEn": "A little white mouse.",
+      "sentVi": "Một chú chuột trắng nhỏ."
+    },
+    {
+      "id": "duck",
+      "en": "Duck",
+      "audio": "duck",
+      "ipa": "/dʌk/",
+      "vi": "Con vịt",
+      "emoji": "🦆",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "The duck says quack.",
+      "sentVi": "Chú vịt kêu cạp cạp."
+    }
+  ],
+  "song": {
+    "title": "I Have A Pet & I Love My Pet",
+    "videos": [
+      {
+        "id": "pWepfJ-8XU0",
+        "label": "🐾 I Have A Pet"
+      },
+      {
+        "id": "l7QHIxqi6kM",
+        "label": "💖 I Love My Pet"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "dog",
+            "part": "dog"
+          },
+          {
+            "text": ", I have a "
+          },
+          {
+            "text": "cat",
+            "part": "cat"
+          },
+          {
+            "text": ", I have a "
+          },
+          {
+            "text": "bird",
+            "part": "bird"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có một chú chó, một chú mèo, một chú chim!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "And a "
+          },
+          {
+            "text": "rabbit",
+            "part": "rabbit"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "turtle",
+            "part": "turtle"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "goldfish",
+            "part": "fish"
+          },
+          {
+            "text": " too!"
+          }
+        ],
+        "vi": "Và cả một chú thỏ, một chú rùa và một chú cá vàng nữa!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Thú Cưng"
+}

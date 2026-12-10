@@ -1,0 +1,140 @@
+<svg id="school-svg" viewBox="0 0 460 560" class="w-full h-auto overflow-visible" role="img" aria-label="Bảng minh họa 12 đồ dùng học tập">
+            <rect x="4" y="4" width="452" height="552" rx="28" fill="#f0f9ff" stroke="#bae6fd" stroke-width="2" />
+
+            <!-- 1. Backpack -->
+            <g class="item-node" data-part="backpack" tabindex="0" aria-label="Backpack - Ba lô">
+              <rect class="card-bg" x="18" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+              <path d="M62 56 C62 42, 106 42, 106 56 L108 92 Q84 96 60 92 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2" />
+              <path d="M74 44 C74 35, 94 35, 94 44" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+              <rect x="68" y="68" width="32" height="18" rx="5" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+              <text x="84" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Backpack</text>
+              <text x="84" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Ba lô / Cặp</text>
+            </g>
+
+            <!-- 2. Book -->
+            <g class="item-node" data-part="book" tabindex="0" aria-label="Book - Quyển sách">
+              <rect class="card-bg" x="164" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="2" />
+              <rect x="202" y="42" width="54" height="50" rx="6" fill="#f43f5e" stroke="#be123c" stroke-width="2" />
+              <rect x="208" y="42" width="6" height="50" fill="#be123c" />
+              <rect x="220" y="52" width="28" height="12" rx="3" fill="#ffe4e6" />
+              <text x="230" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Book</text>
+              <text x="230" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Quyển sách</text>
+            </g>
+
+            <!-- 3. Notebook -->
+            <g class="item-node" data-part="notebook" tabindex="0" aria-label="Notebook - Quyển vở">
+              <rect class="card-bg" x="310" y="18" width="132" height="122" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="2" />
+              <rect x="352" y="42" width="50" height="50" rx="6" fill="#fbbf24" stroke="#d97706" stroke-width="2" />
+              <circle cx="352" cy="52" r="3" fill="#475569" />
+              <circle cx="352" cy="64" r="3" fill="#475569" />
+              <circle cx="352" cy="76" r="3" fill="#475569" />
+              <rect x="364" y="54" width="28" height="14" rx="3" fill="#ffffff" />
+              <text x="376" y="114" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Notebook</text>
+              <text x="376" y="130" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Quyển vở</text>
+            </g>
+
+            <!-- 4. Pencil -->
+            <g class="item-node" data-part="pencil" tabindex="0" aria-label="Pencil - Bút chì">
+              <rect class="card-bg" x="18" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="2" />
+              <g transform="rotate(-35 84 198)">
+                <rect x="54" y="190" width="52" height="12" rx="2" fill="#facc15" stroke="#ca8a04" stroke-width="1.5" />
+                <polygon points="106,190 118,196 106,202" fill="#fde68a" stroke="#ca8a04" stroke-width="1.2" />
+                <polygon points="114,194 118,196 114,198" fill="#1e293b" />
+                <rect x="46" y="190" width="8" height="12" rx="2" fill="#fb7185" />
+              </g>
+              <text x="84" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Pencil</text>
+              <text x="84" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Bút chì</text>
+            </g>
+
+            <!-- 5. Pen -->
+            <g class="item-node" data-part="pen" tabindex="0" aria-label="Pen - Bút mực">
+              <rect class="card-bg" x="164" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#c7d2fe" stroke-width="2" />
+              <g transform="rotate(-35 230 198)">
+                <rect x="198" y="191" width="54" height="11" rx="4" fill="#4f46e5" stroke="#312e81" stroke-width="1.5" />
+                <polygon points="252,192 263,196.5 252,201" fill="#cbd5e1" stroke="#312e81" stroke-width="1.2" />
+                <line x1="204" y1="188" x2="224" y2="188" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" />
+              </g>
+              <text x="230" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Pen</text>
+              <text x="230" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Bút mực / bi</text>
+            </g>
+
+            <!-- 6. Eraser -->
+            <g class="item-node" data-part="eraser" tabindex="0" aria-label="Eraser - Cục tẩy">
+              <rect class="card-bg" x="310" y="152" width="132" height="122" rx="20" fill="#ffffff" stroke="#fbcfe8" stroke-width="2" />
+              <g transform="rotate(-18 376 198)">
+                <rect x="350" y="184" width="32" height="24" rx="4" fill="#fb7185" stroke="#e11d48" stroke-width="1.8" />
+                <rect x="378" y="184" width="22" height="24" rx="4" fill="#38bdf8" stroke="#0284c7" stroke-width="1.8" />
+              </g>
+              <text x="376" y="248" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Eraser</text>
+              <text x="376" y="264" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Cục tẩy / Gôm</text>
+            </g>
+
+            <!-- 7. Ruler -->
+            <g class="item-node" data-part="ruler" tabindex="0" aria-label="Ruler - Thước kẻ">
+              <rect class="card-bg" x="18" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#bbf7d0" stroke-width="2" />
+              <g transform="rotate(-25 84 334)">
+                <rect x="48" y="324" width="72" height="20" rx="4" fill="#34d399" stroke="#059669" stroke-width="1.8" />
+                <line x1="58" y1="324" x2="58" y2="332" stroke="#064e3b" stroke-width="1.8" />
+                <line x1="70" y1="324" x2="70" y2="330" stroke="#064e3b" stroke-width="1.8" />
+                <line x1="82" y1="324" x2="82" y2="332" stroke="#064e3b" stroke-width="1.8" />
+                <line x1="94" y1="324" x2="94" y2="330" stroke="#064e3b" stroke-width="1.8" />
+                <line x1="106" y1="324" x2="106" y2="332" stroke="#064e3b" stroke-width="1.8" />
+              </g>
+              <text x="84" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Ruler</text>
+              <text x="84" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Thước kẻ</text>
+            </g>
+
+            <!-- 8. Crayon -->
+            <g class="item-node" data-part="crayon" tabindex="0" aria-label="Crayon - Bút sáp màu">
+              <rect class="card-bg" x="164" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#fed7aa" stroke-width="2" />
+              <rect x="200" y="316" width="14" height="44" rx="3" fill="#ef4444" />
+              <polygon points="200,316 207,304 214,316" fill="#dc2626" />
+              <rect x="222" y="316" width="14" height="44" rx="3" fill="#3b82f6" />
+              <polygon points="222,316 229,304 236,316" fill="#2563eb" />
+              <rect x="244" y="316" width="14" height="44" rx="3" fill="#22c55e" />
+              <polygon points="244,316 251,304 258,316" fill="#16a34a" />
+              <text x="230" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Crayon</text>
+              <text x="230" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Bút sáp màu</text>
+            </g>
+
+            <!-- 9. Scissors -->
+            <g class="item-node" data-part="scissors" tabindex="0" aria-label="Scissors - Cái kéo">
+              <rect class="card-bg" x="310" y="286" width="132" height="122" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" />
+              <circle cx="364" cy="348" r="9" fill="none" stroke="#8b5cf6" stroke-width="4" />
+              <circle cx="388" cy="348" r="9" fill="none" stroke="#8b5cf6" stroke-width="4" />
+              <line x1="368" y1="340" x2="386" y2="308" stroke="#64748b" stroke-width="4" stroke-linecap="round" />
+              <line x1="384" y1="340" x2="366" y2="308" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" />
+              <text x="376" y="382" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Scissors</text>
+              <text x="376" y="398" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Cái kéo</text>
+            </g>
+
+            <!-- 10. Glue -->
+            <g class="item-node" data-part="glue" tabindex="0" aria-label="Glue - Hồ dán">
+              <rect class="card-bg" x="18" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#bae6fd" stroke-width="2" />
+              <rect x="68" y="456" width="32" height="40" rx="6" fill="#38bdf8" stroke="#0284c7" stroke-width="1.8" />
+              <rect x="74" y="444" width="20" height="12" rx="3" fill="#f97316" />
+              <rect x="73" y="468" width="22" height="16" rx="3" fill="#ffffff" />
+              <text x="84" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Glue</text>
+              <text x="84" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Hồ dán / Keo</text>
+            </g>
+
+            <!-- 11. Pencil Case -->
+            <g class="item-node" data-part="pencilcase" tabindex="0" aria-label="Pencil case - Hộp bút">
+              <rect class="card-bg" x="164" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="2" />
+              <rect x="194" y="460" width="72" height="32" rx="12" fill="#fb7185" stroke="#e11d48" stroke-width="2" />
+              <line x1="196" y1="472" x2="264" y2="472" stroke="#ffe4e6" stroke-width="2" stroke-dasharray="4 3" />
+              <circle cx="258" cy="472" r="3.5" fill="#fde047" />
+              <text x="230" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Pencil Case</text>
+              <text x="230" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Hộp bút</text>
+            </g>
+
+            <!-- 12. Sharpener -->
+            <g class="item-node" data-part="sharpener" tabindex="0" aria-label="Sharpener - Gọt bút chì">
+              <rect class="card-bg" x="310" y="420" width="132" height="122" rx="20" fill="#ffffff" stroke="#bbf7d0" stroke-width="2" />
+              <rect x="354" y="454" width="44" height="38" rx="10" fill="#10b981" stroke="#047857" stroke-width="2" />
+              <circle cx="376" cy="473" r="8" fill="#1e293b" />
+              <rect x="364" y="460" width="24" height="6" rx="2" fill="#e2e8f0" />
+              <text x="376" y="516" text-anchor="middle" class="font-display text-[13px] font-extrabold fill-slate-800">Sharpener</text>
+              <text x="376" y="532" text-anchor="middle" class="text-[11px] font-semibold fill-slate-500">Gọt bút chì</text>
+            </g>
+          </svg>

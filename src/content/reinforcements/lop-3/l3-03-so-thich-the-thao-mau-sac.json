@@ -1,0 +1,1019 @@
+{
+  "grade": "lop-3",
+  "subject": "tieng-anh",
+  "itemSlug": "l3-03-so-thich-the-thao-mau-sac",
+  "order": 3,
+  "unitLabel": "Chủ đề 3",
+  "emoji": "🎨",
+  "title": "Sở thích, Thể thao & Màu sắc",
+  "subtitle": "30 từ • 3 ngày/tuần",
+  "topics": [
+    {
+      "id": "g3_m3",
+      "name": "🎨 Chủ đề 3: Sở thích, Thể thao & Màu sắc (30 từ)",
+      "days": [
+        [
+          {
+            "w": "Reading",
+            "chunks": [
+              "Rea",
+              "ding"
+            ],
+            "ipa": "/ˈriːdɪŋ/",
+            "vi": "Đọc sách",
+            "e": "📖",
+            "sent": "I like reading books.",
+            "related": [
+              {
+                "w": "Book",
+                "vi": "Sách",
+                "e": "📕"
+              },
+              {
+                "w": "Story",
+                "vi": "Truyện",
+                "e": "✨"
+              },
+              {
+                "w": "Quiet",
+                "vi": "Yên tĩnh",
+                "e": "🤫"
+              },
+              {
+                "w": "Smart",
+                "vi": "Thông minh",
+                "e": "🧠"
+              }
+            ]
+          },
+          {
+            "w": "Drawing",
+            "chunks": [
+              "Draw",
+              "ing"
+            ],
+            "ipa": "/ˈdrɔːɪŋ/",
+            "vi": "Vẽ tranh",
+            "e": "✏️",
+            "sent": "I like drawing pictures.",
+            "related": [
+              {
+                "w": "Pencil",
+                "vi": "Bút chì",
+                "e": "✏️"
+              },
+              {
+                "w": "Paper",
+                "vi": "Giấy",
+                "e": "📄"
+              },
+              {
+                "w": "Art",
+                "vi": "Nghệ thuật",
+                "e": "🎨"
+              },
+              {
+                "w": "Picture",
+                "vi": "Bức tranh",
+                "e": "🖼️"
+              }
+            ]
+          },
+          {
+            "w": "Singing",
+            "chunks": [
+              "Sing",
+              "ing"
+            ],
+            "ipa": "/ˈsɪŋɪŋ/",
+            "vi": "Ca hát",
+            "e": "🎤",
+            "sent": "I like singing songs.",
+            "related": [
+              {
+                "w": "Song",
+                "vi": "Bài hát",
+                "e": "🎶"
+              },
+              {
+                "w": "Voice",
+                "vi": "Giọng",
+                "e": "🔊"
+              },
+              {
+                "w": "Music",
+                "vi": "Nhạc",
+                "e": "🎵"
+              },
+              {
+                "w": "Stage",
+                "vi": "Sân khấu",
+                "e": "🎭"
+              }
+            ]
+          },
+          {
+            "w": "Dancing",
+            "chunks": [
+              "Dan",
+              "cing"
+            ],
+            "ipa": "/ˈdænsɪŋ/",
+            "vi": "Nhảy múa",
+            "e": "💃",
+            "sent": "I like dancing.",
+            "related": [
+              {
+                "w": "Music",
+                "vi": "Nhạc",
+                "e": "🎵"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🤸"
+              },
+              {
+                "w": "Spin",
+                "vi": "Xoay",
+                "e": "🔄"
+              },
+              {
+                "w": "Happy",
+                "vi": "Vui",
+                "e": "😄"
+              }
+            ]
+          },
+          {
+            "w": "Swimming",
+            "chunks": [
+              "Swim",
+              "ming"
+            ],
+            "ipa": "/ˈswɪmɪŋ/",
+            "vi": "Bơi lội",
+            "e": "🏊‍♀️",
+            "sent": "Swimming in the pool.",
+            "related": [
+              {
+                "w": "Pool",
+                "vi": "Hồ bơi",
+                "e": "🏊"
+              },
+              {
+                "w": "Water",
+                "vi": "Nước",
+                "e": "💧"
+              },
+              {
+                "w": "Summer",
+                "vi": "Mùa hè",
+                "e": "☀️"
+              },
+              {
+                "w": "Splash",
+                "vi": "Vẫy nước",
+                "e": "🌊"
+              }
+            ]
+          },
+          {
+            "w": "Cycling",
+            "chunks": [
+              "Cy",
+              "cling"
+            ],
+            "ipa": "/ˈsaɪklɪŋ/",
+            "vi": "Đạp xe",
+            "e": "🚲",
+            "sent": "Cycling in the park.",
+            "related": [
+              {
+                "w": "Bike",
+                "vi": "Xe đạp",
+                "e": "🚲"
+              },
+              {
+                "w": "Helmet",
+                "vi": "Mũ bảo hiểm",
+                "e": "⛑️"
+              },
+              {
+                "w": "Park",
+                "vi": "Công viên",
+                "e": "🌳"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              }
+            ]
+          },
+          {
+            "w": "Cooking",
+            "chunks": [
+              "Coo",
+              "king"
+            ],
+            "ipa": "/ˈkʊkɪŋ/",
+            "vi": "Nấu ăn",
+            "e": "👩‍🍳",
+            "sent": "Cooking with Mom.",
+            "related": [
+              {
+                "w": "Kitchen",
+                "vi": "Bếp",
+                "e": "🍳"
+              },
+              {
+                "w": "Food",
+                "vi": "Đồ ăn",
+                "e": "🍲"
+              },
+              {
+                "w": "Yummy",
+                "vi": "Ngon",
+                "e": "😋"
+              },
+              {
+                "w": "Spoon",
+                "vi": "Thìa",
+                "e": "🥄"
+              }
+            ]
+          },
+          {
+            "w": "Painting",
+            "chunks": [
+              "Pain",
+              "ting"
+            ],
+            "ipa": "/ˈpeɪntɪŋ/",
+            "vi": "Tô màu",
+            "e": "🎨",
+            "sent": "Painting with colors.",
+            "related": [
+              {
+                "w": "Brush",
+                "vi": "Cọ vẽ",
+                "e": "🖌️"
+              },
+              {
+                "w": "Color",
+                "vi": "Màu",
+                "e": "🌈"
+              },
+              {
+                "w": "Bright",
+                "vi": "Sáng",
+                "e": "✨"
+              },
+              {
+                "w": "Art",
+                "vi": "Mỹ thuật",
+                "e": "🖼️"
+              }
+            ]
+          },
+          {
+            "w": "Running",
+            "chunks": [
+              "Run",
+              "ning"
+            ],
+            "ipa": "/ˈrʌnɪŋ/",
+            "vi": "Chạy bộ",
+            "e": "👟",
+            "sent": "Running in the morning.",
+            "related": [
+              {
+                "w": "Shoes",
+                "vi": "Giày",
+                "e": "👟"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "⚡"
+              },
+              {
+                "w": "Track",
+                "vi": "Đường chạy",
+                "e": "🏟️"
+              },
+              {
+                "w": "Healthy",
+                "vi": "Khỏe",
+                "e": "💪"
+              }
+            ]
+          },
+          {
+            "w": "Gardening",
+            "chunks": [
+              "Gar",
+              "de",
+              "ning"
+            ],
+            "ipa": "/ˈɡɑːrdnɪŋ/",
+            "vi": "Trồng cây",
+            "e": "🌻",
+            "sent": "Watering the flowers.",
+            "related": [
+              {
+                "w": "Plant",
+                "vi": "Cây",
+                "e": "🪴"
+              },
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🌸"
+              },
+              {
+                "w": "Soil",
+                "vi": "Đất",
+                "e": "🟤"
+              },
+              {
+                "w": "Water",
+                "vi": "Tưới",
+                "e": "🚿"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Football",
+            "chunks": [
+              "Foot",
+              "ball"
+            ],
+            "ipa": "/ˈfʊtbɔːl/",
+            "vi": "Bóng đá",
+            "e": "⚽",
+            "sent": "Play football at break time.",
+            "related": [
+              {
+                "w": "Kick",
+                "vi": "Đá",
+                "e": "🦵"
+              },
+              {
+                "w": "Goal",
+                "vi": "Bàn thắng",
+                "e": "🥅"
+              },
+              {
+                "w": "Team",
+                "vi": "Đội",
+                "e": "🧑‍🤝‍🧑"
+              },
+              {
+                "w": "Field",
+                "vi": "Sân cỏ",
+                "e": "🌿"
+              }
+            ]
+          },
+          {
+            "w": "Badminton",
+            "chunks": [
+              "Bad",
+              "min",
+              "ton"
+            ],
+            "ipa": "/ˈbædmɪntən/",
+            "vi": "Cầu lông",
+            "e": "🏸",
+            "sent": "I play badminton.",
+            "related": [
+              {
+                "w": "Racket",
+                "vi": "Vợt",
+                "e": "🏸"
+              },
+              {
+                "w": "Net",
+                "vi": "Lưới",
+                "e": "🥅"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🤸"
+              },
+              {
+                "w": "Hit",
+                "vi": "Đánh",
+                "e": "💥"
+              }
+            ]
+          },
+          {
+            "w": "Basketball",
+            "chunks": [
+              "Bas",
+              "ket",
+              "ball"
+            ],
+            "ipa": "/ˈbæskɪtbɔːl/",
+            "vi": "Bóng rổ",
+            "e": "🏀",
+            "sent": "Play basketball!",
+            "related": [
+              {
+                "w": "Hoop",
+                "vi": "Rổ",
+                "e": "🏀"
+              },
+              {
+                "w": "Bounce",
+                "vi": "Nhồi bóng",
+                "e": "⛹️"
+              },
+              {
+                "w": "Tall",
+                "vi": "Cao",
+                "e": "📏"
+              },
+              {
+                "w": "Throw",
+                "vi": "Ném",
+                "e": "🤾"
+              }
+            ]
+          },
+          {
+            "w": "Volleyball",
+            "chunks": [
+              "Vol",
+              "ley",
+              "ball"
+            ],
+            "ipa": "/ˈvɑːlibɔːl/",
+            "vi": "Bóng chuyền",
+            "e": "🏐",
+            "sent": "They play volleyball.",
+            "related": [
+              {
+                "w": "Net",
+                "vi": "Lưới",
+                "e": "🕸️"
+              },
+              {
+                "w": "Beach",
+                "vi": "Bãi biển",
+                "e": "🏖️"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🦘"
+              },
+              {
+                "w": "Hand",
+                "vi": "Tay",
+                "e": "✋"
+              }
+            ]
+          },
+          {
+            "w": "Chess",
+            "chunks": [
+              "Ch",
+              "ess"
+            ],
+            "ipa": "/tʃes/",
+            "vi": "Cờ vua",
+            "e": "♟️",
+            "sent": "Play chess with friends.",
+            "related": [
+              {
+                "w": "King",
+                "vi": "Vua",
+                "e": "👑"
+              },
+              {
+                "w": "Board",
+                "vi": "Bàn cờ",
+                "e": "🏁"
+              },
+              {
+                "w": "Think",
+                "vi": "Suy nghĩ",
+                "e": "🧠"
+              },
+              {
+                "w": "Win",
+                "vi": "Thắng",
+                "e": "🏆"
+              }
+            ]
+          },
+          {
+            "w": "Puzzle",
+            "chunks": [
+              "Puz",
+              "zle"
+            ],
+            "ipa": "/ˈpʌzl/",
+            "vi": "Giải đố",
+            "e": "🧩",
+            "sent": "Do word puzzles.",
+            "related": [
+              {
+                "w": "Word",
+                "vi": "Từ",
+                "e": "🔤"
+              },
+              {
+                "w": "Piece",
+                "vi": "Mảnh ghép",
+                "e": "🧩"
+              },
+              {
+                "w": "Think",
+                "vi": "Nghĩ",
+                "e": "💭"
+              },
+              {
+                "w": "Fun",
+                "vi": "Vui",
+                "e": "😄"
+              }
+            ]
+          },
+          {
+            "w": "Skipping",
+            "chunks": [
+              "Skip",
+              "ping"
+            ],
+            "ipa": "/ˈskɪpɪŋ/",
+            "vi": "Nhảy dây",
+            "e": "➰",
+            "sent": "Skipping rope is fun.",
+            "related": [
+              {
+                "w": "Rope",
+                "vi": "Dây",
+                "e": "➰"
+              },
+              {
+                "w": "Jump",
+                "vi": "Nhảy",
+                "e": "🦘"
+              },
+              {
+                "w": "Count",
+                "vi": "Đếm",
+                "e": "🔢"
+              },
+              {
+                "w": "Break",
+                "vi": "Ra chơi",
+                "e": "🔔"
+              }
+            ]
+          },
+          {
+            "w": "Skating",
+            "chunks": [
+              "Ska",
+              "ting"
+            ],
+            "ipa": "/ˈskeɪtɪŋ/",
+            "vi": "Trượt patin",
+            "e": "🛼",
+            "sent": "I like roller skating.",
+            "related": [
+              {
+                "w": "Wheels",
+                "vi": "Bánh xe",
+                "e": "🛞"
+              },
+              {
+                "w": "Balance",
+                "vi": "Thăng bằng",
+                "e": "⚖️"
+              },
+              {
+                "w": "Fast",
+                "vi": "Nhanh",
+                "e": "💨"
+              },
+              {
+                "w": "Park",
+                "vi": "Công viên",
+                "e": "🌳"
+              }
+            ]
+          },
+          {
+            "w": "Piano",
+            "chunks": [
+              "Pi",
+              "a",
+              "no"
+            ],
+            "ipa": "/piˈænoʊ/",
+            "vi": "Đàn Piano",
+            "e": "🎹",
+            "sent": "Playing the piano.",
+            "related": [
+              {
+                "w": "Keys",
+                "vi": "Phím đàn",
+                "e": "🎹"
+              },
+              {
+                "w": "Music",
+                "vi": "Nhạc",
+                "e": "🎵"
+              },
+              {
+                "w": "Note",
+                "vi": "Nốt nhạc",
+                "e": "🎶"
+              },
+              {
+                "w": "Finger",
+                "vi": "Ngón tay",
+                "e": "🖐️"
+              }
+            ]
+          },
+          {
+            "w": "Chat",
+            "chunks": [
+              "Ch",
+              "at"
+            ],
+            "ipa": "/tʃæt/",
+            "vi": "Trò chuyện",
+            "e": "💬",
+            "sent": "Chat with friends.",
+            "related": [
+              {
+                "w": "Talk",
+                "vi": "Nói",
+                "e": "🗣️"
+              },
+              {
+                "w": "Smile",
+                "vi": "Cười",
+                "e": "😊"
+              },
+              {
+                "w": "Friend",
+                "vi": "Bạn",
+                "e": "🧑‍🤝‍🧑"
+              },
+              {
+                "w": "Break",
+                "vi": "Giờ chơi",
+                "e": "🔔"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "w": "Red",
+            "chunks": [
+              "R",
+              "ed"
+            ],
+            "ipa": "/red/",
+            "vi": "Màu đỏ",
+            "e": "🔴",
+            "sent": "The apple is red.",
+            "related": [
+              {
+                "w": "Apple",
+                "vi": "Táo",
+                "e": "🍎"
+              },
+              {
+                "w": "Rose",
+                "vi": "Hoa hồng",
+                "e": "🌹"
+              },
+              {
+                "w": "Heart",
+                "vi": "Tim",
+                "e": "❤️"
+              },
+              {
+                "w": "Fire",
+                "vi": "Lửa",
+                "e": "🔥"
+              }
+            ]
+          },
+          {
+            "w": "Blue",
+            "chunks": [
+              "Bl",
+              "ue"
+            ],
+            "ipa": "/bluː/",
+            "vi": "Xanh dương",
+            "e": "🔵",
+            "sent": "The sky is blue.",
+            "related": [
+              {
+                "w": "Sky",
+                "vi": "Trời",
+                "e": "🌤️"
+              },
+              {
+                "w": "Sea",
+                "vi": "Biển",
+                "e": "🌊"
+              },
+              {
+                "w": "Whale",
+                "vi": "Cá voi",
+                "e": "🐳"
+              },
+              {
+                "w": "Cool",
+                "vi": "Mát",
+                "e": "❄️"
+              }
+            ]
+          },
+          {
+            "w": "Yellow",
+            "chunks": [
+              "Yel",
+              "low"
+            ],
+            "ipa": "/ˈjeloʊ/",
+            "vi": "Màu vàng",
+            "e": "🟡",
+            "sent": "The sun is yellow.",
+            "related": [
+              {
+                "w": "Sun",
+                "vi": "Mặt trời",
+                "e": "☀️"
+              },
+              {
+                "w": "Banana",
+                "vi": "Chuối",
+                "e": "🍌"
+              },
+              {
+                "w": "Star",
+                "vi": "Sao",
+                "e": "⭐"
+              },
+              {
+                "w": "Duck",
+                "vi": "Vịt",
+                "e": "🦆"
+              }
+            ]
+          },
+          {
+            "w": "Green",
+            "chunks": [
+              "Gr",
+              "een"
+            ],
+            "ipa": "/ɡriːn/",
+            "vi": "Xanh lá",
+            "e": "🟢",
+            "sent": "The leaf is green.",
+            "related": [
+              {
+                "w": "Leaf",
+                "vi": "Lá",
+                "e": "🍃"
+              },
+              {
+                "w": "Frog",
+                "vi": "Ếch",
+                "e": "🐸"
+              },
+              {
+                "w": "Grass",
+                "vi": "Cỏ",
+                "e": "🌱"
+              },
+              {
+                "w": "Tree",
+                "vi": "Cây",
+                "e": "🌳"
+              }
+            ]
+          },
+          {
+            "w": "Orange",
+            "chunks": [
+              "Or",
+              "ange"
+            ],
+            "ipa": "/ˈɔːrɪndʒ/",
+            "vi": "Màu cam",
+            "e": "🟠",
+            "sent": "An orange carrot.",
+            "related": [
+              {
+                "w": "Carrot",
+                "vi": "Cà rốt",
+                "e": "🥕"
+              },
+              {
+                "w": "Fruit",
+                "vi": "Quả cam",
+                "e": "🍊"
+              },
+              {
+                "w": "Tiger",
+                "vi": "Hổ",
+                "e": "🐯"
+              },
+              {
+                "w": "Warm",
+                "vi": "Ấm",
+                "e": "🔥"
+              }
+            ]
+          },
+          {
+            "w": "Purple",
+            "chunks": [
+              "Pur",
+              "ple"
+            ],
+            "ipa": "/ˈpɜːrpl/",
+            "vi": "Màu tím",
+            "e": "🟣",
+            "sent": "Purple grapes.",
+            "related": [
+              {
+                "w": "Grape",
+                "vi": "Nho",
+                "e": "🍇"
+              },
+              {
+                "w": "Plum",
+                "vi": "Mận",
+                "e": "🫐"
+              },
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🪻"
+              },
+              {
+                "w": "Pretty",
+                "vi": "Đẹp",
+                "e": "✨"
+              }
+            ]
+          },
+          {
+            "w": "Pink",
+            "chunks": [
+              "Pi",
+              "nk"
+            ],
+            "ipa": "/pɪŋk/",
+            "vi": "Màu hồng",
+            "e": "🩷",
+            "sent": "A pink flower.",
+            "related": [
+              {
+                "w": "Flower",
+                "vi": "Hoa",
+                "e": "🌸"
+              },
+              {
+                "w": "Pig",
+                "vi": "Heo",
+                "e": "🐷"
+              },
+              {
+                "w": "Ribbon",
+                "vi": "Nơ",
+                "e": "🎀"
+              },
+              {
+                "w": "Sweet",
+                "vi": "Ngọt",
+                "e": "🍬"
+              }
+            ]
+          },
+          {
+            "w": "Brown",
+            "chunks": [
+              "Br",
+              "own"
+            ],
+            "ipa": "/braʊn/",
+            "vi": "Màu nâu",
+            "e": "🟤",
+            "sent": "A brown teddy bear.",
+            "related": [
+              {
+                "w": "Bear",
+                "vi": "Gấu",
+                "e": "🧸"
+              },
+              {
+                "w": "Wood",
+                "vi": "Gỗ",
+                "e": "🪵"
+              },
+              {
+                "w": "Choco",
+                "vi": "Sô-cô-la",
+                "e": "🍫"
+              },
+              {
+                "w": "Dog",
+                "vi": "Chó",
+                "e": "🐶"
+              }
+            ]
+          },
+          {
+            "w": "Black",
+            "chunks": [
+              "Bl",
+              "ack"
+            ],
+            "ipa": "/blæk/",
+            "vi": "Màu đen",
+            "e": "⚫",
+            "sent": "A black cat.",
+            "related": [
+              {
+                "w": "Night",
+                "vi": "Đêm",
+                "e": "🌙"
+              },
+              {
+                "w": "Cat",
+                "vi": "Mèo",
+                "e": "🐈‍⬛"
+              },
+              {
+                "w": "Hair",
+                "vi": "Tóc",
+                "e": "💇"
+              },
+              {
+                "w": "Panda",
+                "vi": "Gấu trúc",
+                "e": "🐼"
+              }
+            ]
+          },
+          {
+            "w": "White",
+            "chunks": [
+              "Whi",
+              "te"
+            ],
+            "ipa": "/waɪt/",
+            "vi": "Màu trắng",
+            "e": "⚪",
+            "sent": "White clouds.",
+            "related": [
+              {
+                "w": "Cloud",
+                "vi": "Mây",
+                "e": "☁️"
+              },
+              {
+                "w": "Milk",
+                "vi": "Sữa",
+                "e": "🥛"
+              },
+              {
+                "w": "Snow",
+                "vi": "Tuyết",
+                "e": "❄️"
+              },
+              {
+                "w": "Swan",
+                "vi": "Thiên nga",
+                "e": "🦢"
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

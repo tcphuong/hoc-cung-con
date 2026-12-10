@@ -1,0 +1,1246 @@
+{
+  "grade": "lop-3",
+  "subject": "tin-hoc",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tin học Lớp 3 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề luyện thi & chấm điểm",
+  "badge": "Chủ đề 1–4 · KNTT",
+  "description": "Máy tính, bàn phím, chuột, Internet, thư mục & bảo mật",
+  "emoji": "💻",
+  "theme": "violet",
+  "order": 5,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Thông tin, Xử lí thông tin & Các bộ phận máy tính",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 1–4 Tin học 3 KNTT",
+      "questions": [
+        {
+          "id": "th1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Ba dạng thông tin thường gặp là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chữ viết, con số, phép tính"
+            },
+            {
+              "key": "B",
+              "text": "Văn bản, âm thanh, hình ảnh"
+            },
+            {
+              "key": "C",
+              "text": "Sách báo, ti-vi, điện thoại"
+            },
+            {
+              "key": "D",
+              "text": "Bàn phím, chuột, màn hình"
+            }
+          ],
+          "answer": "B",
+          "explain": "Có 3 dạng thông tin thường gặp: văn bản (chữ, số), âm thanh (tiếng nói, tiếng chuông) và hình ảnh (tranh vẽ, biển báo...)."
+        },
+        {
+          "id": "th1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bộ phận nào của máy tính có chức năng giống như 'bộ não' thực hiện xử lí thông tin?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Màn hình"
+            },
+            {
+              "key": "B",
+              "text": "Bàn phím"
+            },
+            {
+              "key": "C",
+              "text": "Thân máy"
+            },
+            {
+              "key": "D",
+              "text": "Chuột máy tính"
+            }
+          ],
+          "answer": "C",
+          "explain": "Thân máy chứa bộ xử lí (CPU) thực hiện xử lí thông tin. Màn hình hiển thị kết quả; bàn phím và chuột dùng để đưa thông tin vào."
+        },
+        {
+          "id": "th1_q3",
+          "num": 3,
+          "type": "match",
+          "points": 1,
+          "text": "Nối bộ phận cơ bản của máy tính để bàn với chức năng đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Màn hình"
+            },
+            {
+              "id": "2",
+              "label": "2. Thân máy"
+            },
+            {
+              "id": "3",
+              "label": "3. Bàn phím"
+            },
+            {
+              "id": "4",
+              "label": "4. Chuột"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Gửi tín hiệu chữ, số, kí tự vào máy tính"
+            },
+            {
+              "id": "b",
+              "label": "b. Hiện kết quả làm việc của máy tính"
+            },
+            {
+              "id": "c",
+              "label": "c. Điều khiển máy tính nhanh chóng, thuận tiện"
+            },
+            {
+              "id": "d",
+              "label": "d. Chứa bộ xử lí thông tin của máy tính"
+            }
+          ],
+          "answer": {
+            "1": "b",
+            "2": "d",
+            "3": "a",
+            "4": "c"
+          },
+          "explain": "1-b (Màn hình), 2-d (Thân máy), 3-a (Bàn phím), 4-c (Chuột)."
+        },
+        {
+          "id": "th1_q4",
+          "num": 4,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về tư thế ngồi và an toàn khi dùng máy tính:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Ngồi thẳng lưng, vai thả lỏng, mắt nhìn ngang tầm màn hình.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Khoảng cách từ mắt đến màn hình khoảng 50 – 80 cm.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Có thể vừa ăn uống nước ngọt ngay cạnh bàn phím máy tính.",
+              "answer": "S"
+            },
+            {
+              "id": "d",
+              "text": "Tay ướt không được chạm vào phích cắm điện máy tính.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Không ăn uống cạnh máy tính vì dễ đổ nước gây hỏng bàn phím hoặc chập điện."
+        },
+        {
+          "id": "th1_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn từ điền vào quá trình xử lí thông tin:",
+          "wordBank": [
+            "quyết định",
+            "bộ não",
+            "xử lí",
+            "âm thanh"
+          ],
+          "parts": [
+            "Khi nghe tiếng trống trường vang lên (thông tin dạng ",
+            {
+              "blankIndex": 0,
+              "answer": "âm thanh"
+            },
+            "), ",
+            {
+              "blankIndex": 1,
+              "answer": "bộ não"
+            },
+            " của em tiếp nhận và ",
+            {
+              "blankIndex": 2,
+              "answer": "xử lí"
+            },
+            " thông tin để đưa ra ",
+            {
+              "blankIndex": 3,
+              "answer": "quyết định"
+            },
+            " đi vào lớp học."
+          ],
+          "explain": "Con người tiếp nhận thông tin → bộ não xử lí → đưa ra quyết định, hành động."
+        },
+        {
+          "id": "th1_q6",
+          "num": 6,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp thứ tự đúng các bước TẮT MÁY TÍNH an toàn trên Windows (1 → 4):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Chọn nút Power (Nguồn).",
+              "answer": "2"
+            },
+            {
+              "id": "b",
+              "text": "Nháy chuột vào nút Start ở góc dưới bên trái màn hình.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Đợi đèn trên thân máy tắt hẳn rồi tắt công tắc màn hình (nếu cần).",
+              "answer": "4"
+            },
+            {
+              "id": "d",
+              "text": "Chọn Shut down.",
+              "answer": "3"
+            }
+          ],
+          "explain": "Start (1) → Power (2) → Shut down (3) → Đợi máy tắt hẳn rồi tắt màn hình (4)."
+        },
+        {
+          "id": "th1_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn các thiết bị có bộ phận xử lí thông tin (giống máy tính) trong đời sống:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Điện thoại thông minh (Smartphone)",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Máy tính bảng (iPad)",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Quyển sách giáo khoa bằng giấy",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Đồng hồ thông minh (Smartwatch)",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Cái thước kẻ nhựa",
+              "correct": false
+            },
+            {
+              "id": "6",
+              "text": "Máy rút tiền tự động (ATM)",
+              "correct": true
+            }
+          ],
+          "explain": "Điện thoại thông minh, máy tính bảng, đồng hồ thông minh, máy ATM đều có bộ xử lí thông tin."
+        },
+        {
+          "id": "th1_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi tự luận:",
+          "subPrompt": "Hãy nêu các quy tắc an toàn và giữ gìn sức khỏe khi sử dụng máy tính (tư thế ngồi, thời gian, điện).",
+          "sampleAnswer": "• Tư thế ngồi: Lưng thẳng, mắt ngang tầm màn hình, khoảng cách từ mắt đến màn hình 50–80 cm.\n• Thời gian: Không nhìn màn hình quá lâu, nên nghỉ giải lao nhìn ra xa sau mỗi 25–30 phút.\n• An toàn điện & thiết bị: Không tự ý cắm/rút dây điện, tay khô khi dùng, không đặt đồ ăn nước uống gần máy tính.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Sử dụng bàn phím & Thao tác chuột",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 4 & 5 Tin học 3 KNTT",
+      "questions": [
+        {
+          "id": "th2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Hai phím có gai (F và J) thuộc hàng phím nào trên khu vực chính của bàn phím?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hàng phím trên"
+            },
+            {
+              "key": "B",
+              "text": "Hàng phím cơ sở"
+            },
+            {
+              "key": "C",
+              "text": "Hàng phím dưới"
+            },
+            {
+              "key": "D",
+              "text": "Hàng phím số"
+            }
+          ],
+          "answer": "B",
+          "explain": "Phím F và J có gai nổi để đặt hai ngón trỏ làm chuẩn, nằm trên hàng phím cơ sở."
+        },
+        {
+          "id": "th2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi đặt tay lên hàng phím cơ sở, ngón trỏ tay trái và ngón trỏ tay phải đặt lên hai phím nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A và ;"
+            },
+            {
+              "key": "B",
+              "text": "S và L"
+            },
+            {
+              "key": "C",
+              "text": "D và K"
+            },
+            {
+              "key": "D",
+              "text": "F và J"
+            }
+          ],
+          "answer": "D",
+          "explain": "Ngón trỏ trái đặt phím F, ngón trỏ phải đặt phím J."
+        },
+        {
+          "id": "th2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Thao tác 'Nhấn nhanh hai lần liên tiếp nút trái chuột rồi thả ngón tay' gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nháy chuột"
+            },
+            {
+              "key": "B",
+              "text": "Nháy đúp chuột"
+            },
+            {
+              "key": "C",
+              "text": "Nháy nút phải chuột"
+            },
+            {
+              "key": "D",
+              "text": "Kéo thả chuột"
+            }
+          ],
+          "answer": "B",
+          "explain": "Nháy đúp chuột (double-click) thường dùng để mở biểu tượng, thư mục hoặc chương trình."
+        },
+        {
+          "id": "th2_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối các hàng phím của khu vực chính với các phím thuộc hàng đó:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Hàng phím số"
+            },
+            {
+              "id": "2",
+              "label": "2. Hàng phím trên"
+            },
+            {
+              "id": "3",
+              "label": "3. Hàng phím cơ sở"
+            },
+            {
+              "id": "4",
+              "label": "4. Hàng phím dưới"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Z, X, C, V, B, N, M"
+            },
+            {
+              "id": "b",
+              "label": "b. A, S, D, F, G, H, J, K, L"
+            },
+            {
+              "id": "c",
+              "label": "c. 1, 2, 3, 4, 5, 6, 7, 8, 9, 0"
+            },
+            {
+              "id": "d",
+              "label": "d. Q, W, E, R, T, Y, U, I, O, P"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "b",
+            "4": "a"
+          },
+          "explain": "Từ trên xuống: Hàng phím số (1..0) → Hàng phím trên (QWERTY...) → Hàng phím cơ sở (ASDF...) → Hàng phím dưới (ZXCV...)."
+        },
+        {
+          "id": "th2_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về cách sử dụng bàn phím và chuột:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Hai ngón cái phụ trách gõ phím cách (Spacebar).",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Cầm chuột bằng tay phải, ngón trỏ đặt lên nút trái chuột, ngón giữa đặt lên nút phải chuột.",
+              "answer": "Đ"
+            },
+            {
+              "id": "c",
+              "text": "Gõ phím bằng 1 ngón tay sẽ nhanh và đỡ mỏi hơn gõ bằng 10 ngón.",
+              "answer": "S"
+            },
+            {
+              "id": "d",
+              "text": "Kéo thả chuột là giữ nút trái chuột, di chuyển chuột đến vị trí mới rồi thả ngón tay.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Gõ 10 ngón giúp gõ nhanh, chính xác và không mỏi cổ tay."
+        },
+        {
+          "id": "th2_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền tên các phím/thao tác đúng:",
+          "wordBank": [
+            "Space",
+            "Enter",
+            "Kéo thả",
+            "Backspace"
+          ],
+          "parts": [
+            "• Phím dài nhất trên bàn phím là phím cách (",
+            {
+              "blankIndex": 0,
+              "answer": "Space"
+            },
+            ").",
+            "\n• Muốn xuống dòng khi gõ, ta nhấn phím ",
+            {
+              "blankIndex": 1,
+              "answer": "Enter"
+            },
+            ".",
+            "\n• Muốn di chuyển biểu tượng từ chỗ này sang chỗ khác trên màn hình, ta dùng thao tác ",
+            {
+              "blankIndex": 2,
+              "answer": "Kéo thả"
+            },
+            " chuột."
+          ],
+          "explain": "Phím dài nhất là Space; xuống dòng là Enter; di chuyển đối tượng là Kéo thả chuột."
+        },
+        {
+          "id": "th2_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Ghi nhớ vị trí đặt tay trên hàng phím cơ sở:",
+          "subPrompt": "Hãy liệt kê 4 phím đặt các ngón tay trái và 4 phím đặt các ngón tay phải ở tư thế xuất phát trên hàng phím cơ sở.",
+          "sampleAnswer": "• Bàn tay trái: Ngón út đặt phím A, ngón áp út đặt phím S, ngón giữa đặt phím D, ngón trỏ đặt phím F.\n• Bàn tay phải: Ngón trỏ đặt phím J, ngón giữa đặt phím K, ngón áp út đặt phím L, ngón út đặt phím ; (chấm phẩy).\n• Hai ngón cái đặt nhẹ lên phím cách (Spacebar).",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "th2_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi tự luận:",
+          "subPrompt": "Nêu sự khác nhau giữa thao tác 'Nháy chuột' và 'Nháy đúp chuột'. Mỗi thao tác thường dùng để làm gì?",
+          "sampleAnswer": "• Nháy chuột: Nhấn nhanh nút trái chuột 1 lần rồi thả ra. Thường dùng để chọn một biểu tượng, nút lệnh hoặc đặt con trỏ.\n• Nháy đúp chuột: Nhấn nhanh 2 lần liên tiếp nút trái chuột rồi thả ra. Thường dùng để mở một tệp, thư mục hoặc khởi động phần mềm.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Khám phá Internet & Sắp xếp để dễ tìm",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 6 & 7 Tin học 3 KNTT",
+      "questions": [
+        {
+          "id": "th3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Để xem được các trang web trên Internet, máy tính cần có phần mềm nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phần mềm vẽ Paint"
+            },
+            {
+              "key": "B",
+              "text": "Trình duyệt web (như Google Chrome, Microsoft Edge, Safari)"
+            },
+            {
+              "key": "C",
+              "text": "Phần mềm soạn thảo Word"
+            },
+            {
+              "key": "D",
+              "text": "Máy tính bỏ túi Calculator"
+            }
+          ],
+          "answer": "B",
+          "explain": "Trình duyệt web (Google Chrome, Edge, Firefox, Safari...) dùng để truy cập và xem các trang web trên Internet."
+        },
+        {
+          "id": "th3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trên trang web, khi đưa con trỏ chuột vào một siêu liên kết (hyperlink), con trỏ chuột thường biến thành hình gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình bàn tay"
+            },
+            {
+              "key": "B",
+              "text": "Hình đồng hồ cát"
+            },
+            {
+              "key": "C",
+              "text": "Hình dấu cộng"
+            },
+            {
+              "key": "D",
+              "text": "Hình cái kéo"
+            }
+          ],
+          "answer": "A",
+          "explain": "Khi di chuột vào liên kết trên trang web, con trỏ mũi tên đổi thành hình bàn tay."
+        },
+        {
+          "id": "th3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Lợi ích chính của việc sắp xếp đồ vật hoặc tài liệu hợp lí là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm đồ vật nhanh cũ hơn"
+            },
+            {
+              "key": "B",
+              "text": "Giúp quản lí dễ dàng và tìm kiếm nhanh hơn"
+            },
+            {
+              "key": "C",
+              "text": "Làm mất nhiều thời gian tìm kiếm hơn"
+            },
+            {
+              "key": "D",
+              "text": "Không có tác dụng gì"
+            }
+          ],
+          "answer": "B",
+          "explain": "Sắp xếp hợp lí theo nhóm/chủ đề giúp quản lí gọn gàng và tìm thấy nhanh chóng khi cần."
+        },
+        {
+          "id": "th3_q4",
+          "num": 4,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về thông tin trên Internet:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trên Internet có rất nhiều thông tin bổ ích phục vụ học tập, giải trí.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Mọi thông tin trên Internet đều hoàn toàn đúng và an toàn cho trẻ em.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Khi thấy nội dung lạ, đáng sợ hoặc không phù hợp trên mạng, em cần báo ngay cho bố mẹ hoặc thầy cô.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Trang web thường chứa nhiều dạng thông tin như chữ, hình ảnh, âm thanh, video.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Không phải mọi thông tin trên Internet đều đúng và phù hợp với trẻ em; cần có người lớn hướng dẫn."
+        },
+        {
+          "id": "th3_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1,
+          "text": "Nối các nhóm đồ vật để sắp xếp góc học tập cho gọn gàng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Sách Toán, Tiếng Việt, Tiếng Anh"
+            },
+            {
+              "id": "2",
+              "label": "2. Bút chì, thước kẻ, tẩy, bút màu"
+            },
+            {
+              "id": "3",
+              "label": "3. Giấy kiểm tra, vở ô li"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Xếp vào hộp/ống đựng bút"
+            },
+            {
+              "id": "b",
+              "label": "b. Xếp ngay ngắn vào ngăn tủ đựng vở"
+            },
+            {
+              "id": "c",
+              "label": "c. Xếp thẳng đứng lên giá sách giáo khoa"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "a",
+            "3": "b"
+          },
+          "explain": "Phân loại sách giáo khoa, dụng cụ viết, vở viết vào đúng vị trí giúp tìm nhanh hơn."
+        },
+        {
+          "id": "th3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền từ thích hợp về tìm kiếm trên trang web:",
+          "wordBank": [
+            "địa chỉ",
+            "liên kết",
+            "quay lại",
+            "trình duyệt"
+          ],
+          "parts": [
+            "Để mở một trang web, ta khởi động ",
+            {
+              "blankIndex": 0,
+              "answer": "trình duyệt"
+            },
+            " web và gõ ",
+            {
+              "blankIndex": 1,
+              "answer": "địa chỉ"
+            },
+            " trang web vào thanh địa chỉ. Khi muốn trở về trang vừa xem trước đó, ta nháy nút mũi tên ",
+            {
+              "blankIndex": 2,
+              "answer": "quay lại"
+            },
+            " (Back)."
+          ],
+          "explain": "Thứ tự: trình duyệt, địa chỉ, quay lại."
+        },
+        {
+          "id": "th3_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những việc NÊN LÀM khi sử dụng Internet để học tập và giải trí:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Hỏi ý kiến bố mẹ hoặc thầy cô trước khi truy cập trang web mới.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Nhấp vào các đường link lạ hứa hẹn tặng quà miễn phí.",
+              "correct": false
+            },
+            {
+              "id": "3",
+              "text": "Tìm nghe các bài hát thiếu nhi, bài học tiếng Anh bổ ích.",
+              "correct": true
+            },
+            {
+              "id": "4",
+              "text": "Đóng trang web và báo người lớn ngay nếu gặp hình ảnh xấu, bạo lực.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Chia sẻ ảnh chụp gia đình, địa chỉ nhà cho người lạ quen qua mạng.",
+              "correct": false
+            },
+            {
+              "id": "6",
+              "text": "Giới hạn thời gian xem hợp lí để bảo vệ mắt.",
+              "correct": true
+            }
+          ],
+          "explain": "Không bấm link lạ, không chia sẻ thông tin cá nhân cho người lạ, luôn có sự hướng dẫn của người lớn."
+        },
+        {
+          "id": "th3_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi thực hành sắp xếp:",
+          "subPrompt": "Nếu em có 12 quyển truyện tranh, 10 quyển vở và 8 quyển sách giáo khoa để lẫn lộn trên bàn. Em sẽ sắp xếp chúng như thế nào để khi cần lấy 1 quyển sách Toán là tìm thấy ngay?",
+          "sampleAnswer": "• Bước 1: Phân loại thành 3 nhóm riêng: Sách giáo khoa, Vở viết, Truyện tranh.\n• Bước 2: Xếp từng nhóm vào 3 ngăn riêng trên giá sách (hoặc dán nhãn tên từng ngăn).\n• Bước 3: Trong ngăn Sách giáo khoa, xếp sách gáy quay ra ngoài để nhìn thấy rõ tên sách 'Toán 3' và lấy ngay được.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Sơ đồ hình cây, Tệp, Thư mục & Bảo vệ thông tin",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Bám sát Bài 8, 9, 10 Tin học 3 KNTT",
+      "questions": [
+        {
+          "id": "th4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Trong máy tính, thư mục (Folder) dùng để làm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chứa các tệp và thư mục con khác để sắp xếp thông tin gọn gàng"
+            },
+            {
+              "key": "B",
+              "text": "Làm mát cho màn hình máy tính"
+            },
+            {
+              "key": "C",
+              "text": "Phát nhạc ra loa"
+            },
+            {
+              "key": "D",
+              "text": "Kết nối dây chuột"
+            }
+          ],
+          "answer": "A",
+          "explain": "Thư mục giống như 'ngăn tủ' dùng để chứa các tệp (file) và các thư mục con bên trong."
+        },
+        {
+          "id": "th4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Cách tổ chức các thư mục và tệp trong máy tính giống với sơ đồ nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sơ đồ hình tròn"
+            },
+            {
+              "key": "B",
+              "text": "Sơ đồ hình cây"
+            },
+            {
+              "key": "C",
+              "text": "Sơ đồ đường thẳng"
+            },
+            {
+              "key": "D",
+              "text": "Sơ đồ hình vuông"
+            }
+          ],
+          "answer": "B",
+          "explain": "Tổ chức thông tin trong máy tính có cấu trúc phân cấp dạng sơ đồ hình cây (ổ đĩa → thư mục cha → thư mục con → tệp)."
+        },
+        {
+          "id": "th4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Thông tin cá nhân nào sau đây cần được BẢO MẬT, không tùy tiện chia sẻ lên mạng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mật khẩu tài khoản học tập, địa chỉ nhà, số điện thoại của bố mẹ"
+            },
+            {
+              "key": "B",
+              "text": "Tên loài hoa mà em thích"
+            },
+            {
+              "key": "C",
+              "text": "Màu sắc yêu thích của em"
+            },
+            {
+              "key": "D",
+              "text": "Tên một cuốn truyện cổ tích hay"
+            }
+          ],
+          "answer": "A",
+          "explain": "Mật khẩu, số điện thoại, địa chỉ nhà, số căn cước là thông tin cá nhân cần giữ bí mật."
+        },
+        {
+          "id": "th4_q4",
+          "num": 4,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S) về tệp và thư mục:",
+          "items": [
+            {
+              "id": "a",
+              "text": "Trong một thư mục có thể chứa nhiều tệp và nhiều thư mục con khác.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Hai thư mục nằm trong cùng một thư mục cha có thể đặt tên giống hệt nhau.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Tệp (file) có thể là tệp văn bản, tệp hình ảnh, tệp âm thanh hoặc video.",
+              "answer": "Đ"
+            },
+            {
+              "id": "d",
+              "text": "Đặt tên thư mục rõ ràng, dễ hiểu giúp tìm kiếm nhanh hơn.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Trong cùng một thư mục cha không thể tạo hai thư mục con trùng tên nhau."
+        },
+        {
+          "id": "th4_q5",
+          "num": 5,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các bước TẠO THƯ MỤC MỚI trong một cửa sổ thư mục trên Windows (1 → 4):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Gõ tên thư mục rồi nhấn phím Enter.",
+              "answer": "4"
+            },
+            {
+              "id": "b",
+              "text": "Mở ổ đĩa hoặc thư mục nơi muốn tạo thư mục mới.",
+              "answer": "1"
+            },
+            {
+              "id": "c",
+              "text": "Chọn New → Folder (hoặc nhấn nút New folder).",
+              "answer": "3"
+            },
+            {
+              "id": "d",
+              "text": "Nháy nút phải chuột vào vùng trống trong thư mục.",
+              "answer": "2"
+            }
+          ],
+          "explain": "Mở nơi chứa (1) → Nháy phải vào vùng trống (2) → Chọn New → Folder (3) → Gõ tên và nhấn Enter (4)."
+        },
+        {
+          "id": "th4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn từ thích hợp điền vào quy tắc bảo vệ thông tin:",
+          "wordBank": [
+            "mật khẩu",
+            "đăng xuất",
+            "người lạ",
+            "chia sẻ"
+          ],
+          "parts": [
+            "Không nói ",
+            {
+              "blankIndex": 0,
+              "answer": "mật khẩu"
+            },
+            " tài khoản học tập của mình cho bạn bè hay ",
+            {
+              "blankIndex": 1,
+              "answer": "người lạ"
+            },
+            ". Sau khi dùng xong máy tính công cộng ở phòng Tin học, cần nhớ ",
+            {
+              "blankIndex": 2,
+              "answer": "đăng xuất"
+            },
+            " tài khoản của mình."
+          ],
+          "explain": "Giữ bí mật mật khẩu và nhớ đăng xuất khi dùng máy tính chung."
+        },
+        {
+          "id": "th4_q7",
+          "num": 7,
+          "type": "essay",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Bài tập tổ chức cây thư mục:",
+          "subPrompt": "Bạn An có các tệp ảnh và bài học về hai môn: 'Toan' và 'Tieng Viet'. Em hãy vẽ/mô tả sơ đồ hình cây giúp bạn An sắp xếp tài liệu trong thư mục gốc 'Lop 3' sao cho khoa học.",
+          "sampleAnswer": "Lop 3\n ├── Toan\n │    ├── Bai tap Toan.docx\n │    └── Bang nhan chia.png\n └── Tieng Viet\n      ├── Tap lam van.docx\n      └── Tho hay.txt\n(Mỗi môn học nằm trong một thư mục con riêng dưới thư mục Lop 3).",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        },
+        {
+          "id": "th4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Xử lí tình huống bảo mật:",
+          "subPrompt": "Một người lạ nhắn tin qua mạng hỏi địa chỉ nhà, tên trường học và số điện thoại của mẹ em để gửi quà. Em sẽ xử lí thế nào?",
+          "sampleAnswer": "• Không trả lời và tuyệt đối không cung cấp địa chỉ nhà, tên trường hay số điện thoại cho người lạ.\n• Chụp/giữ nguyên màn hình tin nhắn và báo ngay cho bố mẹ hoặc thầy cô giáo biết để xử lí an toàn.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đề thi thử Cuối Học Kì 1",
+      "subtitle": "Trắc nghiệm (6 điểm) & Tự luận (4 điểm) • Tổng ôn toàn bộ Chủ đề 1–4",
+      "questions": [
+        {
+          "id": "th5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (6 điểm)",
+          "text": "Đèn tín hiệu giao thông chuyển màu đỏ giúp người đi đường có quyết định gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đi nhanh hơn"
+            },
+            {
+              "key": "B",
+              "text": "Dừng lại trước vạch dừng"
+            },
+            {
+              "key": "C",
+              "text": "Quay đầu xe ngay lập tức"
+            },
+            {
+              "key": "D",
+              "text": "Bấm còi liên tục"
+            }
+          ],
+          "answer": "B",
+          "explain": "Tín hiệu đèn đỏ (thông tin hình ảnh) giúp ta xử lí thông tin và quyết định dừng lại."
+        },
+        {
+          "id": "th5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Thiết bị nào sau đây là thiết bị RA (đưa thông tin ra) của máy tính?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bàn phím và chuột"
+            },
+            {
+              "key": "B",
+              "text": "Màn hình và loa"
+            },
+            {
+              "key": "C",
+              "text": "Micro"
+            },
+            {
+              "key": "D",
+              "text": "Máy quét (Scanner)"
+            }
+          ],
+          "answer": "B",
+          "explain": "Màn hình đưa hình ảnh/chữ ra; loa đưa âm thanh ra. Bàn phím, chuột, micro là thiết bị vào."
+        },
+        {
+          "id": "th5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Thao tác nào sau đây KHÔNG phải là thao tác cơ bản với chuột máy tính?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nháy chuột"
+            },
+            {
+              "key": "B",
+              "text": "Nháy đúp chuột"
+            },
+            {
+              "key": "C",
+              "text": "Kéo thả chuột"
+            },
+            {
+              "key": "D",
+              "text": "Nhấn giữ phím Enter"
+            }
+          ],
+          "answer": "D",
+          "explain": "Nhấn Enter là thao tác trên bàn phím, không phải thao tác với chuột."
+        },
+        {
+          "id": "th5_q4",
+          "num": 4,
+          "type": "match",
+          "points": 1,
+          "text": "Nối thao tác quản lí tệp/thư mục với ý nghĩa đúng:",
+          "leftItems": [
+            {
+              "id": "1",
+              "label": "1. Rename"
+            },
+            {
+              "id": "2",
+              "label": "2. Delete"
+            },
+            {
+              "id": "3",
+              "label": "3. New Folder"
+            },
+            {
+              "id": "4",
+              "label": "4. Open"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "a",
+              "label": "a. Tạo thư mục mới"
+            },
+            {
+              "id": "b",
+              "label": "b. Mở tệp hoặc thư mục"
+            },
+            {
+              "id": "c",
+              "label": "c. Đổi tên tệp hoặc thư mục"
+            },
+            {
+              "id": "d",
+              "label": "d. Xóa tệp hoặc thư mục"
+            }
+          ],
+          "answer": {
+            "1": "c",
+            "2": "d",
+            "3": "a",
+            "4": "b"
+          },
+          "explain": "Rename: đổi tên; Delete: xóa; New Folder: tạo mới; Open: mở."
+        },
+        {
+          "id": "th5_q5",
+          "num": 5,
+          "type": "tf",
+          "points": 1,
+          "text": "Chọn Đúng (Đ) hoặc Sai (S):",
+          "items": [
+            {
+              "id": "a",
+              "text": "Không được tự ý xóa các thư mục của người khác trên máy tính dùng chung.",
+              "answer": "Đ"
+            },
+            {
+              "id": "b",
+              "text": "Thư mục con không thể chứa thêm thư mục con nào nữa.",
+              "answer": "S"
+            },
+            {
+              "id": "c",
+              "text": "Mật khẩu mạnh nên dễ đoán như '123456' để đỡ quên.",
+              "answer": "S"
+            },
+            {
+              "id": "d",
+              "text": "Di chuyển chuột trên mặt bàn phẳng hoặc tấm lót chuột giúp con trỏ chạy êm và chính xác.",
+              "answer": "Đ"
+            }
+          ],
+          "explain": "Thư mục con vẫn có thể chứa thư mục con khác; mật khẩu '123456' rất yếu và dễ bị đoán."
+        },
+        {
+          "id": "th5_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1,
+          "text": "Chọn tên hàng phím đúng:",
+          "wordBank": [
+            "cơ sở",
+            "trên",
+            "dưới",
+            "số"
+          ],
+          "parts": [
+            "• Phím Q, W, E, R nằm ở hàng phím ",
+            {
+              "blankIndex": 0,
+              "answer": "trên"
+            },
+            ".",
+            "\n• Phím A, S, D, F, J, K, L nằm ở hàng phím ",
+            {
+              "blankIndex": 1,
+              "answer": "cơ sở"
+            },
+            ".",
+            "\n• Phím Z, X, C, V nằm ở hàng phím ",
+            {
+              "blankIndex": 2,
+              "answer": "dưới"
+            },
+            ".",
+            "\n• Phím 1, 2, 3, 4 nằm ở hàng phím ",
+            {
+              "blankIndex": 3,
+              "answer": "số"
+            },
+            "."
+          ],
+          "explain": "Thứ tự trên bàn phím: số → trên → cơ sở → dưới."
+        },
+        {
+          "id": "th5_q7",
+          "num": 7,
+          "type": "checkbox",
+          "points": 2,
+          "section": "II. PHẦN TỰ LUẬN (4 điểm)",
+          "text": "Chọn những thói quen TỐT khi thực hành trên máy tính ở phòng Tin học:",
+          "items": [
+            {
+              "id": "1",
+              "text": "Vệ sinh tay sạch và khô trước khi gõ bàn phím.",
+              "correct": true
+            },
+            {
+              "id": "2",
+              "text": "Gõ nhẹ nhàng vào các phím, không đập mạnh vào bàn phím.",
+              "correct": true
+            },
+            {
+              "id": "3",
+              "text": "Rút phích điện đột ngột khi máy tính đang chạy để tắt cho nhanh.",
+              "correct": false
+            },
+            {
+              "id": "4",
+              "text": "Lưu tệp vào đúng thư mục mang tên của mình.",
+              "correct": true
+            },
+            {
+              "id": "5",
+              "text": "Xếp ghế gọn gàng và tắt máy đúng cách sau giờ thực hành.",
+              "correct": true
+            },
+            {
+              "id": "6",
+              "text": "Tự ý đổi mật khẩu máy tính của bạn khác.",
+              "correct": false
+            }
+          ],
+          "explain": "Rút điện đột ngột dễ gây hỏng ổ cứng và mất dữ liệu; tự ý đổi mật khẩu của bạn là sai quy định."
+        },
+        {
+          "id": "th5_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 2,
+          "text": "Câu hỏi tổng hợp:",
+          "subPrompt": "Vì sao phải bảo vệ thông tin cá nhân và tài khoản học tập khi sử dụng máy tính có kết nối Internet?",
+          "sampleAnswer": "• Để kẻ xấu không lấy cắp thông tin cá nhân (tên tuổi, địa chỉ, số điện thoại) gây nguy hiểm cho bản thân và gia đình.\n• Tránh bị người khác đăng nhập trái phép vào tài khoản học tập để xóa bài, sửa bài hoặc giả mạo mình làm việc xấu.",
+          "scoreSteps": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

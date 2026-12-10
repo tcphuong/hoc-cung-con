@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../../../../layouts/AppLayout.astro';
+import ExamPlayer from '../../../../components/ExamPlayer';
+import { getGrade, getSubject } from '../../../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const examSets = await getCollection('exams');
+  return examSets.map((entry) => ({
+    params: {
+      grade: entry.data.grade,
+      subject: entry.data.subject,
+      slug: entry.data.termSlug,
+    },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const examSet = entry.data;
+const gradeInfo = getGrade(examSet.grade)!;
+const subjectInfo = getSubject(examSet.subject);
+---
+
+<AppLayout
+  title={examSet.title}
+  description={examSet.subtitle}
+  breadcrumbs={[
+    { label: gradeInfo.label, href: `/${examSet.grade}/` },
+    { label: subjectInfo.name, href: `/${examSet.grade}/${examSet.subject}/` },
+    { label: `Ôn tập ${examSet.termLabel}` },
+  ]}
+>
+  <ExamPlayer client:load data={examSet as any} />
+</AppLayout>

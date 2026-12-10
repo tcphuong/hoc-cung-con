@@ -1,0 +1,21 @@
+---
+import AppLayout from '../layouts/AppLayout.astro';
+---
+
+<AppLayout title="Không tìm thấy trang">
+  <div class="bg-white/95 border border-sky-100 rounded-3xl shadow-sm p-8 text-center max-w-lg mx-auto my-8">
+    <div class="text-6xl mb-3">🧭</div>
+    <h1 class="font-display text-2xl font-black text-slate-900 mb-2">
+      Không tìm thấy trang bài học này
+    </h1>
+    <p class="text-sm text-slate-500 mb-6">
+      Đường dẫn có thể đã thay đổi hoặc chưa được cập nhật. Bé quay lại trang chủ để chọn lớp nhé!
+    </p>
+    <a
+      href="/"
+      class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm shadow-sm transition"
+    >
+      🏠 Về trang chủ
+    </a>
+  </div>
+</AppLayout>

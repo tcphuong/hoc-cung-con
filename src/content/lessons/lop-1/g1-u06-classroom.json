@@ -1,0 +1,231 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u06-classroom",
+  "order": 6,
+  "unitLabel": "Unit 6",
+  "emoji": "✏️",
+  "title": "In the Classroom",
+  "fullTitle": "Lớp 1 • Unit 6: In the Classroom",
+  "subtitle": "Trong lớp học",
+  "items": [
+    {
+      "id": "pen",
+      "en": "Pen",
+      "audio": "pen",
+      "ipa": "/pen/",
+      "vi": "Bút mực",
+      "emoji": "🖊️",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "It's a blue pen.",
+      "sentVi": "Đó là cây bút mực xanh."
+    },
+    {
+      "id": "pencil",
+      "en": "Pencil",
+      "audio": "pencil",
+      "ipa": "/ˈpensl/",
+      "vi": "Bút chì",
+      "emoji": "✏️",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "I have a pencil.",
+      "sentVi": "Con có một cây bút chì."
+    },
+    {
+      "id": "red",
+      "en": "Red",
+      "audio": "red",
+      "ipa": "/red/",
+      "vi": "Màu đỏ",
+      "emoji": "🔴",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "It's a red pen.",
+      "sentVi": "Nó là cây bút màu đỏ."
+    },
+    {
+      "id": "bell",
+      "en": "Bell",
+      "audio": "bell",
+      "ipa": "/bel/",
+      "vi": "Cái chuông",
+      "emoji": "🔔",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Listen to the bell!",
+      "sentVi": "Nghe tiếng chuông kìa!"
+    },
+    {
+      "id": "eraser",
+      "en": "Eraser",
+      "audio": "eraser",
+      "ipa": "/ɪˈreɪsər/",
+      "vi": "Cục tẩy",
+      "emoji": "🧼",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "This is an eraser.",
+      "sentVi": "Đây là cục tẩy."
+    },
+    {
+      "id": "ruler",
+      "en": "Ruler",
+      "audio": "ruler",
+      "ipa": "/ˈruːlər/",
+      "vi": "Thước kẻ",
+      "emoji": "📏",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "A long ruler.",
+      "sentVi": "Cây thước dài."
+    },
+    {
+      "id": "crayon",
+      "en": "Crayon",
+      "audio": "crayon",
+      "ipa": "/ˈkreɪɑːn/",
+      "vi": "Bút sáp màu",
+      "emoji": "🖍️",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Color with a crayon.",
+      "sentVi": "Tô màu bằng bút sáp."
+    },
+    {
+      "id": "notebook",
+      "en": "Notebook",
+      "audio": "notebook",
+      "ipa": "/ˈnoʊtbʊk/",
+      "vi": "Quyển vở",
+      "emoji": "📒",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Write in your notebook.",
+      "sentVi": "Viết vào vở nhé."
+    },
+    {
+      "id": "chair",
+      "en": "Chair",
+      "audio": "chair",
+      "ipa": "/tʃer/",
+      "vi": "Cái ghế",
+      "emoji": "🪑",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Sit on your chair.",
+      "sentVi": "Ngồi lên ghế nào."
+    },
+    {
+      "id": "board",
+      "en": "Board",
+      "audio": "board",
+      "ipa": "/bɔːrd/",
+      "vi": "Bảng lớp",
+      "emoji": "🟩",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Look at the board.",
+      "sentVi": "Nhìn lên bảng nhé."
+    },
+    {
+      "id": "teacher",
+      "en": "Teacher",
+      "audio": "teacher",
+      "ipa": "/ˈtiːtʃər/",
+      "vi": "Cô giáo",
+      "emoji": "👩‍🏫",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Hello, teacher!",
+      "sentVi": "Em chào cô ạ!"
+    },
+    {
+      "id": "backpack",
+      "en": "Backpack",
+      "audio": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "vi": "Cặp sách",
+      "emoji": "🎒",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "My school backpack.",
+      "sentVi": "Cặp đi học của con."
+    }
+  ],
+  "song": {
+    "title": "Do You Have A Crayon? & Stand Up Sit Down",
+    "videos": [
+      {
+        "id": "dbklZrO5H78",
+        "label": "🖍️ Do You Have A Crayon?"
+      },
+      {
+        "id": "-iMGSD_35pM",
+        "label": "🧍 Stand Up Sit Down"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "I have a "
+          },
+          {
+            "text": "pen",
+            "part": "pen"
+          },
+          {
+            "text": ", a "
+          },
+          {
+            "text": "pencil",
+            "part": "pencil"
+          },
+          {
+            "text": ", and a "
+          },
+          {
+            "text": "red",
+            "part": "red"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "crayon",
+            "part": "crayon"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Mình có bút mực, bút chì và bút sáp màu đỏ!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Ring the "
+          },
+          {
+            "text": "bell",
+            "part": "bell"
+          },
+          {
+            "text": ", look at the "
+          },
+          {
+            "text": "board",
+            "part": "board"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Rung chuông lên, nhìn lên bảng nào!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Đồ Trong Lớp Học"
+}

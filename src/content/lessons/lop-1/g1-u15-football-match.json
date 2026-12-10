@@ -1,0 +1,228 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "lessonSlug": "g1-u15-football-match",
+  "order": 15,
+  "unitLabel": "Unit 15",
+  "emoji": "⚽",
+  "title": "At the Football Match",
+  "fullTitle": "Lớp 1 • Unit 15: At the Football Match",
+  "subtitle": "Trận bóng đá",
+  "items": [
+    {
+      "id": "football",
+      "en": "Football",
+      "audio": "football",
+      "ipa": "/ˈfʊtbɔːl/",
+      "vi": "Bóng đá",
+      "emoji": "⚽",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "I play football.",
+      "sentVi": "Con chơi đá bóng."
+    },
+    {
+      "id": "father",
+      "en": "Father",
+      "audio": "father",
+      "ipa": "/ˈfɑːðər/",
+      "vi": "Bố / Ba",
+      "emoji": "👨",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Point to your father.",
+      "sentVi": "Chỉ về phía bố nào."
+    },
+    {
+      "id": "face",
+      "en": "Face",
+      "audio": "face",
+      "ipa": "/feɪs/",
+      "vi": "Khuôn mặt",
+      "emoji": "😊",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "A smiling face.",
+      "sentVi": "Khuôn mặt tươi cười."
+    },
+    {
+      "id": "foot",
+      "en": "Foot",
+      "audio": "foot",
+      "ipa": "/fʊt/",
+      "vi": "Bàn chân",
+      "emoji": "🦶",
+      "bg": "#ffedd5",
+      "border": "#fed7aa",
+      "sentEn": "Kick with your foot!",
+      "sentVi": "Đá bóng bằng bàn chân!"
+    },
+    {
+      "id": "kick",
+      "en": "Kick",
+      "audio": "kick",
+      "ipa": "/kɪk/",
+      "vi": "Đá bóng",
+      "emoji": "🦵",
+      "bg": "#dcfce7",
+      "border": "#bbf7d0",
+      "sentEn": "Kick the ball!",
+      "sentVi": "Sút bóng nào!"
+    },
+    {
+      "id": "goal",
+      "en": "Goal",
+      "audio": "goal",
+      "ipa": "/ɡoʊl/",
+      "vi": "Khung thành / Bàn thắng",
+      "emoji": "🥅",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Score a goal!",
+      "sentVi": "Ghi bàn rồi!"
+    },
+    {
+      "id": "team",
+      "en": "Team",
+      "audio": "team",
+      "ipa": "/tiːm/",
+      "vi": "Đội bóng",
+      "emoji": "🧑‍🤝‍🧑",
+      "bg": "#ede9fe",
+      "border": "#ddd6fe",
+      "sentEn": "Go team, go!",
+      "sentVi": "Cố lên cả đội!"
+    },
+    {
+      "id": "shirt",
+      "en": "Jersey",
+      "audio": "jersey",
+      "ipa": "/ˈdʒɜːrzi/",
+      "vi": "Áo đấu",
+      "emoji": "👕",
+      "bg": "#fee2e2",
+      "border": "#fecaca",
+      "sentEn": "A red jersey.",
+      "sentVi": "Chiếc áo đấu màu đỏ."
+    },
+    {
+      "id": "shoes",
+      "en": "Sneakers",
+      "audio": "sneakers",
+      "ipa": "/ˈsniːkərz/",
+      "vi": "Giày thể thao",
+      "emoji": "👟",
+      "bg": "#e0f2fe",
+      "border": "#bae6fd",
+      "sentEn": "Put on your sneakers.",
+      "sentVi": "Đi giày thể thao vào nào."
+    },
+    {
+      "id": "whistle",
+      "en": "Whistle",
+      "audio": "whistle",
+      "ipa": "/ˈwɪsl/",
+      "vi": "Cái còi",
+      "emoji": "📣",
+      "bg": "#fef9c3",
+      "border": "#fde047",
+      "sentEn": "Blow the whistle!",
+      "sentVi": "Thổi còi bắt đầu!"
+    },
+    {
+      "id": "trophy",
+      "en": "Trophy",
+      "audio": "trophy",
+      "ipa": "/ˈtroʊfi/",
+      "vi": "Cúp vô địch",
+      "emoji": "🏆",
+      "bg": "#fef3c7",
+      "border": "#fde68a",
+      "sentEn": "Win the trophy!",
+      "sentVi": "Giành cúp vô địch!"
+    },
+    {
+      "id": "fan",
+      "en": "Fans",
+      "audio": "fan",
+      "ipa": "/fænz/",
+      "vi": "Cổ động viên",
+      "emoji": "🎉",
+      "bg": "#fce7f3",
+      "border": "#fbcfe8",
+      "sentEn": "The fans cheer loudly!",
+      "sentVi": "Cổ động viên reo hò!"
+    }
+  ],
+  "song": {
+    "title": "Kick, Bounce, and Play! Sports Ball Song",
+    "videos": [
+      {
+        "id": "S06CIyKdb4w",
+        "label": "⚽ Kick, Bounce, and Play!"
+      },
+      {
+        "id": "CXb9llX_LoU",
+        "label": "🏆 Sports! Kids Song"
+      }
+    ],
+    "lines": [
+      {
+        "tokens": [
+          {
+            "text": "Kick",
+            "part": "kick"
+          },
+          {
+            "text": " the "
+          },
+          {
+            "text": "football",
+            "part": "football"
+          },
+          {
+            "text": " with your "
+          },
+          {
+            "text": "foot",
+            "part": "foot"
+          },
+          {
+            "text": " and score a "
+          },
+          {
+            "text": "goal",
+            "part": "goal"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Sút quả bóng bằng chân và ghi bàn thắng nào!"
+      },
+      {
+        "tokens": [
+          {
+            "text": "Cheer with "
+          },
+          {
+            "text": "father",
+            "part": "father"
+          },
+          {
+            "text": " and win the "
+          },
+          {
+            "text": "trophy",
+            "part": "trophy"
+          },
+          {
+            "text": "!"
+          }
+        ],
+        "vi": "Cổ vũ cùng bố và giành cúp vô địch!"
+      }
+    ]
+  },
+  "quizTitle": "⭐ Bé Tìm Từ Về Bóng Đá"
+}
