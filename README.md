@@ -53,3 +53,4 @@ npm run deploy
 Không cần tạo file HTML hay copy-paste code nữa:
 - **Thêm đề ôn tập mới** (ví dụ Học kỳ 2 Toán Lớp 3): tạo file `src/content/exams/lop-3/hoc-ky-2/toan.json` theo đúng cấu trúc `hoc-ky-1/toan.json` → tự động lên trang `/lop-3/toan/on-tap/hoc-ky-2/`.
 - **Thêm bài học Tiếng Anh mới**: tạo JSON trong `src/content/lessons/<grade>/<slug>.json` rồi chạy `npm run audio:generate` để tự động sinh MP3 giọng Nữ/Nam (US).
+- **Quy ước chi tiết cho AI Agent & cộng tác viên**: xem `AGENTS.md` (nguyên tắc kiến trúc, ưu tiên hiển thị Học trước Ôn tập, PWA offline) và `.agents/skills/hoc-cung-con-authoring/SKILL.md` (hướng dẫn từng bước thêm bài học/đề thi/lớp mới).
