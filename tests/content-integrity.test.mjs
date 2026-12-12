@@ -69,4 +69,11 @@ test('built PWA assets and Service Worker exist after build', () => {
   assert.ok(manifestData.grades['lop-3'].pages.length >= 30, 'Expected >= 30 pages for lop-3');
   assert.ok(manifestData.grades['lop-1'].audio.length > 500, 'Expected offline audio list for lop-1');
   assert.ok(manifestData.grades['lop-3'].audio.length > 500, 'Expected offline audio list for lop-3');
+
+  // Verify Grade 3 English prioritizes daily learning before review exams
+  const en3Html = fs.readFileSync(path.join(distDir, 'lop-3/tieng-anh/index.html'), 'utf8');
+  const hocIdx = en3Html.indexOf('id="panel-hoc"');
+  const onTapIdx = en3Html.indexOf('id="panel-on-tap"');
+  assert.ok(hocIdx > 0 && onTapIdx > hocIdx, 'Expected daily learning panel before review exam panel');
+  assert.match(en3Html, /id="panel-on-tap"[^>]*class="[^"]*\bhidden\b/, 'Expected review exam tab panel hidden by default when subject has daily learning');
 });
