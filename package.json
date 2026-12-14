@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.12.0",
+    "npm": ">=10.0.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -16,19 +17,19 @@
     "audio:generate": "python3 scripts/generate_audio.py"
   },
   "dependencies": {
-    "@astrojs/preact": "latest",
-    "@fontsource/inter": "latest",
-    "@fontsource/nunito": "latest",
-    "@nanostores/preact": "latest",
-    "@tailwindcss/vite": "latest",
-    "astro": "^7.4.12",
-    "canvas-confetti": "^1.9.3",
-    "nanostores": "^1.0.1",
-    "preact": "^10.26.4",
-    "tailwindcss": "^4.1.0"
+    "@astrojs/preact": "^6.1.6",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@nanostores/preact": "^1.1.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "canvas-confetti": "^1.9.4",
+    "nanostores": "^1.5.5",
+    "preact": "^10.29.8",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.172.1"
   }
 }

@@ -43,6 +43,7 @@ Mọi thay đổi, thêm môn học, thêm bài học hoặc đề ôn tập đ�
   - Không precache toàn bộ `public/audio/` ngay khi cài app. Chỉ precache app shell; âm thanh dùng `CacheFirst` runtime + gói tải chủ động theo từng Lớp tại `/offline/`.
 - **Cloudflare Workers Free (`wrangler.jsonc`, `public/_headers`)**:
   - Giữ chế độ Static Assets thuần (`assets.directory = "./dist"`, `not_found_handling = "404-page"`).
+  - Trong `package.json` luôn khóa phiên bản semver cụ thể (không dùng `"latest"`), và khi cập nhật dependency hãy tạo `package-lock.json` bằng `npm >= 10` (tránh lệch `npm ci` trên Cloudflare Builds).
 
 ## 4. Kiểm tra bắt buộc trước khi kết thúc tác vụ
 
