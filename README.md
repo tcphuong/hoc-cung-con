@@ -18,7 +18,7 @@ Toàn bộ học liệu lưu dạng JSON chuẩn trong `src/content/` và đư�
 - `src/content/lessons/` — 34 bài Tiếng Anh (16 bài Lớp 1, 18 bài Lớp 3; gồm 3 hình SVG vẽ tay trong `src/assets/scenes/`).
 - `src/content/reinforcements/` — 12 chuyên đề Tăng cường 4-trong-1.
 - `src/content/workbooks/` — Sách bài tập Lớp 1 & Lớp 3.
-- `src/content/exams/` — 7 bộ đề Ôn tập Học kỳ 1 Lớp 3 (35 đề, bao gồm cả Công nghệ đã hợp nhất engine).
+- `src/content/exams/` — 10 bộ đề Ôn tập Học kỳ 1: **Lớp 1** (3 môn Toán, Tiếng Việt, Tiếng Anh — 15 đề) và **Lớp 3** (7 môn — 35 đề, bao gồm cả Công nghệ đã hợp nhất engine).
 
 ## Khởi chạy local
 

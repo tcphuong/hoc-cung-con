@@ -1,0 +1,755 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-viet",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tiếng Việt Lớp 1 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề Đọc hiểu, Âm vần, Chính tả & Luyện viết",
+  "badge": "Tập 1 · KNTT",
+  "description": "Đọc hiểu đoạn văn ngắn, dấu thanh, quy tắc c/k, g/gh, ng/ngh, ghép vần, nối câu & tập viết",
+  "emoji": "📖",
+  "theme": "rose",
+  "order": 2,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Đọc hiểu \"Cánh diều\" & Ôn dấu thanh, âm đầu",
+      "subtitle": "Đọc hiểu (3 điểm), Âm vần & Chính tả (5 điểm), Nối câu & Tự luận (2 điểm)",
+      "questions": [
+        {
+          "id": "tv1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
+          "text": "Đọc thầm đoạn văn <strong>Cánh diều</strong> và cho biết: Bố làm cho Tuấn cái gì?",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">🪁 Cánh diều</div><p class=\"text-base sm:text-lg font-medium\">Chiều hè, bố làm cho Tuấn một cánh diều. Diều có cái đuôi dài, màu xanh biếc. Gió thổi, cánh diều bay lên cao, cao mãi. Tuấn reo lên vui sướng.</p></div>",
+          "options": [
+            { "key": "A", "text": "Một cánh diều." },
+            { "key": "B", "text": "Một quả bóng." },
+            { "key": "C", "text": "Một chiếc thuyền." }
+          ],
+          "answer": "A",
+          "explain": "Câu đầu đoạn văn viết: \"Chiều hè, bố làm cho Tuấn một cánh diều.\""
+        },
+        {
+          "id": "tv1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Cánh diều của Tuấn có màu gì?",
+          "options": [
+            { "key": "A", "text": "Màu đỏ thắm." },
+            { "key": "B", "text": "Màu vàng tươi." },
+            { "key": "C", "text": "Màu xanh biếc." }
+          ],
+          "answer": "C",
+          "explain": "Trong bài viết: \"Diều có cái đuôi dài, màu xanh biếc.\""
+        },
+        {
+          "id": "tv1_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Vì sao Tuấn reo lên vui sướng?",
+          "options": [
+            { "key": "A", "text": "Vì trời đổ mưa." },
+            { "key": "B", "text": "Vì cánh diều bay lên cao." },
+            { "key": "C", "text": "Vì cánh diều bị rách." }
+          ],
+          "answer": "B",
+          "explain": "Gió thổi làm cánh diều bay lên cao mãi nên Tuấn reo lên vui sướng."
+        },
+        {
+          "id": "tv1_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "section": "II. ÂM, VẦN, DẤU THANH & CHÍNH TẢ (5 điểm)",
+          "text": "Tiếng <strong>\"bà\"</strong> gồm những âm và dấu thanh nào?",
+          "options": [
+            { "key": "A", "text": "Âm b, âm ơ và dấu huyền" },
+            { "key": "B", "text": "Âm b, âm a và dấu huyền" },
+            { "key": "C", "text": "Âm d, âm a và dấu huyền" },
+            { "key": "D", "text": "Âm b, âm a và dấu sắc" }
+          ],
+          "answer": "B",
+          "explain": "b + a + dấu huyền = bà."
+        },
+        {
+          "id": "tv1_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tiếng <strong>\"cỏ\"</strong> có dấu thanh gì?",
+          "options": [
+            { "key": "A", "text": "Dấu hỏi" },
+            { "key": "B", "text": "Dấu ngã" },
+            { "key": "C", "text": "Dấu nặng" },
+            { "key": "D", "text": "Dấu sắc" }
+          ],
+          "answer": "A",
+          "explain": "Tiếng \"cỏ\" có thanh hỏi (dấu hỏi)."
+        },
+        {
+          "id": "tv1_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>c / k, g / gh, ng / ngh</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["c", "k", "g", "gh", "ng", "ngh"],
+          "parts": [
+            "a) ", { "blankIndex": 0, "answer": "c" }, "á vàng",
+            "\nb) ", { "blankIndex": 1, "answer": "k" }, "ẻ vở",
+            "\nc) ", { "blankIndex": 2, "answer": "gh" }, "ế gỗ",
+            "\nd) ", { "blankIndex": 3, "answer": "ng" }, "ủ ngon"
+          ],
+          "explain": "Quy tắc chính tả: k, gh, ngh đứng trước e, ê, i (kẻ vở, ghế gỗ); c, g, ng đứng trước các âm còn lại (cá vàng, ngủ ngon)."
+        },
+        {
+          "id": "tv1_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn vần đúng điền vào chỗ trống:",
+          "wordBank": ["iều", "êu", "uồn", "uông", "oài", "oa", "uyền", "uân"],
+          "parts": [
+            "a) cánh d", { "blankIndex": 0, "answer": "iều" },
+            "\nb) ch", { "blankIndex": 1, "answer": "uồn" }, " chuồn",
+            "\nc) quả x", { "blankIndex": 2, "answer": "oài" },
+            "\nd) bông h", { "blankIndex": 3, "answer": "oa" },
+            "\ne) con th", { "blankIndex": 4, "answer": "uyền" },
+            "\ng) mùa x", { "blankIndex": 5, "answer": "uân" }
+          ],
+          "explain": "Các từ đúng là: cánh diều, chuồn chuồn, quả xoài, bông hoa, con thuyền, mùa xuân."
+        },
+        {
+          "id": "tv1_q8",
+          "num": 8,
+          "type": "match",
+          "points": 1,
+          "section": "III. NỐI CÂU & TỰ LUẬN (2 điểm)",
+          "text": "Nối vế bên trái với vế bên phải để tạo thành câu đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "Cánh diều" },
+            { "id": "l2", "label": "Chú mèo" },
+            { "id": "l3", "label": "Chim én" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "nằm sưởi nắng." },
+            { "id": "r2", "label": "bay lên cao." },
+            { "id": "r3", "label": "bay lượn trên bầu trời." }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r1",
+            "l3": "r3"
+          },
+          "explain": "Cánh diều bay lên cao. Chú mèo nằm sưởi nắng. Chim én bay lượn trên bầu trời."
+        },
+        {
+          "id": "tv1_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Em thích chơi trò gì vào mùa hè? (Gõ 1 câu ngắn hoặc nói cho ba/mẹ nghe, rồi luyện nhìn–viết câu mẫu bên dưới ra vở)",
+          "subPrompt": "Bài nhìn – viết mẫu: \"Mùa xuân, cây cối đâm chồi nảy lộc. Chim én bay lượn trên bầu trời trong xanh.\"",
+          "sampleAnswer": "Ví dụ: Vào mùa hè, em thích thả diều (hoặc đá bóng, tập bơi, nhảy dây...).",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Đọc hiểu \"Mèo mướp\" & Vần ia, ua, ưa, ai, ay, âu, ưu",
+      "subtitle": "Đọc hiểu (3 điểm), Âm vần & Chính tả (5 điểm), Nối câu & Tự luận (2 điểm)",
+      "questions": [
+        {
+          "id": "tv2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
+          "text": "Đọc thầm đoạn văn <strong>Mèo mướp</strong> và cho biết: Nhà bé Na nuôi con gì?",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">🐱 Mèo mướp</div><p class=\"text-base sm:text-lg font-medium\">Nhà bé Na có chú mèo mướp. Lông mèo mượt như nhung. Mèo hay nằm sưởi nắng bên thềm. Tối đến, mèo rình bắt chuột giúp mẹ.</p></div>",
+          "options": [
+            { "key": "A", "text": "Chú chó vàng." },
+            { "key": "B", "text": "Chú mèo mướp." },
+            { "key": "C", "text": "Chú gà trống." }
+          ],
+          "answer": "B",
+          "explain": "Câu đầu bài viết: \"Nhà bé Na có chú mèo mướp.\""
+        },
+        {
+          "id": "tv2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Lông chú mèo như thế nào?",
+          "options": [
+            { "key": "A", "text": "Cứng như rơm." },
+            { "key": "B", "text": "Mượt như nhung." },
+            { "key": "C", "text": "Xù như bông." }
+          ],
+          "answer": "B",
+          "explain": "Trong bài viết: \"Lông mèo mượt như nhung.\""
+        },
+        {
+          "id": "tv2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tối đến, chú mèo làm gì giúp mẹ?",
+          "options": [
+            { "key": "A", "text": "Nằm sưởi nắng." },
+            { "key": "B", "text": "Rình bắt chuột." },
+            { "key": "C", "text": "Đi chơi với bạn." }
+          ],
+          "answer": "B",
+          "explain": "Câu cuối bài: \"Tối đến, mèo rình bắt chuột giúp mẹ.\""
+        },
+        {
+          "id": "tv2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "section": "II. ÂM, VẦN & CHÍNH TẢ (5 điểm)",
+          "text": "Tiếng nào sau đây có chứa vần <strong>\"ưu\"</strong>?",
+          "options": [
+            { "key": "A", "text": "cái" },
+            { "key": "B", "text": "cầu" },
+            { "key": "C", "text": "cửa" },
+            { "key": "D", "text": "cừu" }
+          ],
+          "answer": "D",
+          "explain": "c + ưu + dấu huyền = cừu."
+        },
+        {
+          "id": "tv2_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Vần thích hợp điền vào chỗ trống trong từ <strong>\"máy b...\"</strong> là:",
+          "options": [
+            { "key": "A", "text": "ai" },
+            { "key": "B", "text": "ây" },
+            { "key": "C", "text": "ay" },
+            { "key": "D", "text": "au" }
+          ],
+          "answer": "C",
+          "explain": "b + ay = bay → máy bay."
+        },
+        {
+          "id": "tv2_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>c / k, g / gh, ng / ngh</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["c", "k", "g", "gh", "ng", "ngh"],
+          "parts": [
+            "a) ", { "blankIndex": 0, "answer": "k" }, "ì cọ",
+            "\nb) ", { "blankIndex": 1, "answer": "c" }, "ủ khoai",
+            "\nc) ", { "blankIndex": 2, "answer": "g" }, "à trống",
+            "\nd) ", { "blankIndex": 3, "answer": "ngh" }, "ỉ hè"
+          ],
+          "explain": "kì cọ (trước i dùng k), củ khoai (trước u dùng c), gà trống (trước a dùng g), nghỉ hè (trước i dùng ngh)."
+        },
+        {
+          "id": "tv2_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn vần đúng điền vào chỗ trống:",
+          "wordBank": ["ướp", "uột", "au", "anh", "ưởi", "ềm"],
+          "parts": [
+            "a) mèo m", { "blankIndex": 0, "answer": "ướp" },
+            "\nb) con ch", { "blankIndex": 1, "answer": "uột" },
+            "\nc) luống r", { "blankIndex": 2, "answer": "au" },
+            "\nd) x", { "blankIndex": 3, "answer": "anh" }, " mướt",
+            "\ne) s", { "blankIndex": 4, "answer": "ưởi" }, " nắng",
+            "\ng) bên th", { "blankIndex": 5, "answer": "ềm" }
+          ],
+          "explain": "mèo mướp, con chuột, luống rau, xanh mướt, sưởi nắng, bên thềm."
+        },
+        {
+          "id": "tv2_q8",
+          "num": 8,
+          "type": "match",
+          "points": 1,
+          "section": "III. NỐI CÂU & TỰ LUẬN (2 điểm)",
+          "text": "Nối để tạo thành câu hoàn chỉnh:",
+          "leftItems": [
+            { "id": "l1", "label": "Mèo mướp" },
+            { "id": "l2", "label": "Bà em" },
+            { "id": "l3", "label": "Bé" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "trồng một luống rau cải." },
+            { "id": "r2", "label": "rình bắt chuột." },
+            { "id": "r3", "label": "giúp bà tưới rau mỗi chiều." }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r1",
+            "l3": "r3"
+          },
+          "explain": "Mèo mướp rình bắt chuột. Bà em trồng một luống rau cải. Bé giúp bà tưới rau mỗi chiều."
+        },
+        {
+          "id": "tv2_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Em hãy viết 1–2 câu về con vật em yêu thích:",
+          "subPrompt": "Bài nhìn – viết mẫu: \"Bà trồng một luống rau cải. Rau mọc xanh mướt. Bé giúp bà tưới rau mỗi chiều.\"",
+          "sampleAnswer": "Ví dụ: Em rất thích chú mèo mướp. Lông mèo mượt như nhung và mèo rất chăm bắt chuột.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Đọc hiểu \"Vườn hoa\" & Vần âm cuối n, m",
+      "subtitle": "Đọc hiểu (3 điểm), Âm vần & Chính tả (5 điểm), Nối câu & Tự luận (2 điểm)",
+      "questions": [
+        {
+          "id": "tv3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
+          "text": "Đọc thầm đoạn văn <strong>Vườn hoa</strong> và cho biết: Vườn nhà Lan có gì?",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">🌸 Vườn hoa</div><p class=\"text-base sm:text-lg font-medium\">Vườn nhà Lan có nhiều hoa. Hoa hồng đỏ thắm. Hoa cúc vàng tươi. Sáng sớm, ong bướm bay đến hút mật.</p></div>",
+          "options": [
+            { "key": "A", "text": "Nhiều cây ăn quả." },
+            { "key": "B", "text": "Nhiều rau xanh." },
+            { "key": "C", "text": "Nhiều hoa." }
+          ],
+          "answer": "C",
+          "explain": "Câu đầu viết: \"Vườn nhà Lan có nhiều hoa.\""
+        },
+        {
+          "id": "tv3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trong vườn nhà Lan, hoa cúc có màu gì?",
+          "options": [
+            { "key": "A", "text": "Trắng tinh." },
+            { "key": "B", "text": "Vàng tươi." },
+            { "key": "C", "text": "Đỏ thắm." }
+          ],
+          "answer": "B",
+          "explain": "Trong bài viết: \"Hoa cúc vàng tươi.\""
+        },
+        {
+          "id": "tv3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Sáng sớm, con gì bay đến vườn hoa hút mật?",
+          "options": [
+            { "key": "A", "text": "Chim sẻ." },
+            { "key": "B", "text": "Ong và bướm." },
+            { "key": "C", "text": "Chuồn chuồn." }
+          ],
+          "answer": "B",
+          "explain": "\"Sáng sớm, ong bướm bay đến hút mật.\""
+        },
+        {
+          "id": "tv3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "section": "II. ÂM, VẦN & CHÍNH TẢ (5 điểm)",
+          "text": "Tiếng nào sau đây có vần <strong>\"ăn\"</strong>?",
+          "options": [
+            { "key": "A", "text": "khăn" },
+            { "key": "B", "text": "khen" },
+            { "key": "C", "text": "khân" },
+            { "key": "D", "text": "khan" }
+          ],
+          "answer": "A",
+          "explain": "kh + ăn = khăn."
+        },
+        {
+          "id": "tv3_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tiếng <strong>\"tôm\"</strong> có vần gì?",
+          "options": [
+            { "key": "A", "text": "om" },
+            { "key": "B", "text": "ơm" },
+            { "key": "C", "text": "ôm" },
+            { "key": "D", "text": "âm" }
+          ],
+          "answer": "C",
+          "explain": "t + ôm = tôm."
+        },
+        {
+          "id": "tv3_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>c / k, g / gh, ng / ngh</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["c", "k", "g", "gh", "ng", "ngh"],
+          "parts": [
+            "a) ", { "blankIndex": 0, "answer": "c" }, "on kiến",
+            "\nb) cái ", { "blankIndex": 1, "answer": "k" }, "éo",
+            "\nc) ", { "blankIndex": 2, "answer": "gh" }, "i nhớ",
+            "\nd) ", { "blankIndex": 3, "answer": "ng" }, "ã ba"
+          ],
+          "explain": "con kiến, cái kéo (trước e dùng k), ghi nhớ (trước i dùng gh), ngã ba."
+        },
+        {
+          "id": "tv3_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn vần thích hợp điền vào chỗ trống:",
+          "wordBank": ["ồng", "ướm", "ật", "uối", "áng", "ắm"],
+          "parts": [
+            "a) bông h", { "blankIndex": 0, "answer": "ồng" },
+            "\nb) con b", { "blankIndex": 1, "answer": "ướm" },
+            "\nc) hút m", { "blankIndex": 2, "answer": "ật" },
+            "\nd) quả ch", { "blankIndex": 3, "answer": "uối" },
+            "\ne) s", { "blankIndex": 4, "answer": "áng" }, " sớm",
+            "\ng) đỏ th", { "blankIndex": 5, "answer": "ắm" }
+          ],
+          "explain": "bông hồng, con bướm, hút mật, quả chuối, sáng sớm, đỏ thắm."
+        },
+        {
+          "id": "tv3_q8",
+          "num": 8,
+          "type": "match",
+          "points": 1,
+          "section": "III. NỐI CÂU & TỰ LUẬN (2 điểm)",
+          "text": "Nối để tạo thành câu đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "Ong bướm" },
+            { "id": "l2", "label": "Hoa hồng" },
+            { "id": "l3", "label": "Hoa cúc" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "đỏ thắm." },
+            { "id": "r2", "label": "bay đến hút mật hoa." },
+            { "id": "r3", "label": "nở vàng tươi." }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r1",
+            "l3": "r3"
+          },
+          "explain": "Ong bướm bay đến hút mật hoa. Hoa hồng đỏ thắm. Hoa cúc nở vàng tươi."
+        },
+        {
+          "id": "tv3_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Em thích loài hoa nào nhất? Hãy viết 1 câu nói về loài hoa đó:",
+          "subPrompt": "Bài nhìn – viết mẫu: \"Mẹ đi chợ mua chuối, mua xoài. Bé ra ngõ đón mẹ về.\"",
+          "sampleAnswer": "Ví dụ: Em thích hoa hồng vì hoa hồng đỏ thắm và rất thơm (hoặc hoa cúc, hoa sen, hoa đào...).",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Đọc hiểu \"Chiếc thuyền giấy\" & Vần âm cuối c, t, p, nh, ch, ng",
+      "subtitle": "Đọc hiểu (3 điểm), Âm vần & Chính tả (5 điểm), Nối câu & Tự luận (2 điểm)",
+      "questions": [
+        {
+          "id": "tv4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
+          "text": "Đọc thầm đoạn văn <strong>Chiếc thuyền giấy</strong> và cho biết: Minh gấp cái gì?",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">⛵ Chiếc thuyền giấy</div><p class=\"text-base sm:text-lg font-medium\">Trời mưa, Minh gấp một chiếc thuyền giấy. Minh thả thuyền xuống vũng nước trước sân. Thuyền trôi bồng bềnh. Minh vỗ tay cười khanh khách.</p></div>",
+          "options": [
+            { "key": "A", "text": "Cái máy bay giấy." },
+            { "key": "B", "text": "Chiếc thuyền giấy." },
+            { "key": "C", "text": "Con chim giấy." }
+          ],
+          "answer": "B",
+          "explain": "Trong bài viết: \"Trời mưa, Minh gấp một chiếc thuyền giấy.\""
+        },
+        {
+          "id": "tv4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Minh thả thuyền ở đâu?",
+          "options": [
+            { "key": "A", "text": "Bờ sông." },
+            { "key": "B", "text": "Ao làng." },
+            { "key": "C", "text": "Vũng nước trước sân." }
+          ],
+          "answer": "C",
+          "explain": "\"Minh thả thuyền xuống vũng nước trước sân.\""
+        },
+        {
+          "id": "tv4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi thuyền trôi bồng bềnh, Minh thế nào?",
+          "options": [
+            { "key": "A", "text": "Khóc òa." },
+            { "key": "B", "text": "Vỗ tay cười khanh khách." },
+            { "key": "C", "text": "Buồn rầu." }
+          ],
+          "answer": "B",
+          "explain": "Câu cuối bài: \"Minh vỗ tay cười khanh khách.\""
+        },
+        {
+          "id": "tv4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "section": "II. ÂM, VẦN & CHÍNH TẢ (5 điểm)",
+          "text": "Tiếng <strong>\"bút\"</strong> có vần gì?",
+          "options": [
+            { "key": "A", "text": "ot" },
+            { "key": "B", "text": "ưt" },
+            { "key": "C", "text": "at" },
+            { "key": "D", "text": "ut" }
+          ],
+          "answer": "D",
+          "explain": "b + ut + dấu sắc = bút."
+        },
+        {
+          "id": "tv4_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tiếng <strong>\"trăng\"</strong> có vần gì?",
+          "options": [
+            { "key": "A", "text": "âng" },
+            { "key": "B", "text": "ung" },
+            { "key": "C", "text": "ang" },
+            { "key": "D", "text": "ăng" }
+          ],
+          "answer": "D",
+          "explain": "tr + ăng = trăng."
+        },
+        {
+          "id": "tv4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>c / k, g / gh, ng / ngh</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["c", "k", "g", "gh", "ng", "ngh"],
+          "parts": [
+            "a) ", { "blankIndex": 0, "answer": "c" }, "ây cau",
+            "\nb) ", { "blankIndex": 1, "answer": "k" }, "ì lạ",
+            "\nc) ", { "blankIndex": 2, "answer": "g" }, "ọn gàng",
+            "\nd) ", { "blankIndex": 3, "answer": "ngh" }, "ệ sĩ"
+          ],
+          "explain": "cây cau, kì lạ (trước i dùng k), gọn gàng, nghệ sĩ (trước ê dùng ngh)."
+        },
+        {
+          "id": "tv4_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn vần đúng điền vào chỗ trống:",
+          "wordBank": ["uyền", "ước", "ưa", "ỗ", "ân", "ềnh"],
+          "parts": [
+            "a) th", { "blankIndex": 0, "answer": "uyền" }, " giấy",
+            "\nb) vũng n", { "blankIndex": 1, "answer": "ước" },
+            "\nc) trời m", { "blankIndex": 2, "answer": "ưa" },
+            "\nd) v", { "blankIndex": 3, "answer": "ỗ" }, " tay",
+            "\ne) s", { "blankIndex": 4, "answer": "ân" }, " nhà",
+            "\ng) bồng b", { "blankIndex": 5, "answer": "ềnh" }
+          ],
+          "explain": "thuyền giấy, vũng nước, trời mưa, vỗ tay, sân nhà, bồng bềnh."
+        },
+        {
+          "id": "tv4_q8",
+          "num": 8,
+          "type": "match",
+          "points": 1,
+          "section": "III. NỐI CÂU & TỰ LUẬN (2 điểm)",
+          "text": "Nối để tạo thành câu đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "Thuyền giấy" },
+            { "id": "l2", "label": "Trời" },
+            { "id": "l3", "label": "Mặt hồ đêm trăng" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "đổ mưa." },
+            { "id": "r2", "label": "trôi bồng bềnh." },
+            { "id": "r3", "label": "lấp lánh." }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r1",
+            "l3": "r3"
+          },
+          "explain": "Thuyền giấy trôi bồng bềnh. Trời đổ mưa. Mặt hồ đêm trăng lấp lánh."
+        },
+        {
+          "id": "tv4_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Em đã từng gấp đồ chơi gì bằng giấy? Hãy kể tên và viết 1 câu ngắn:",
+          "subPrompt": "Bài nhìn – viết mẫu: \"Đêm trăng, mặt hồ lấp lánh. Thuyền nan khẽ trôi trên sóng nước.\"",
+          "sampleAnswer": "Ví dụ: Em biết gấp thuyền giấy, máy bay giấy và con hạc giấy.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đọc hiểu \"Góc học tập\" & Tổng hợp vần iê, uô, ươ, oa, oe, uân",
+      "subtitle": "Đọc hiểu (3 điểm), Âm vần & Chính tả (5 điểm), Nối câu & Tự luận (2 điểm)",
+      "questions": [
+        {
+          "id": "tv5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
+          "text": "Đọc thầm đoạn văn <strong>Góc học tập</strong> và cho biết: Góc học tập của Nam thế nào?",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">📚 Góc học tập</div><p class=\"text-base sm:text-lg font-medium\">Góc học tập của Nam rất gọn gàng. Sách vở xếp ngay ngắn trên giá. Bút chì, thước kẻ để trong hộp. Nam ngồi vào bàn, chăm chỉ học bài.</p></div>",
+          "options": [
+            { "key": "A", "text": "Bừa bộn." },
+            { "key": "B", "text": "Chật chội." },
+            { "key": "C", "text": "Rất gọn gàng." }
+          ],
+          "answer": "C",
+          "explain": "Câu đầu bài: \"Góc học tập của Nam rất gọn gàng.\""
+        },
+        {
+          "id": "tv5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Bút chì, thước kẻ được Nam để ở đâu?",
+          "options": [
+            { "key": "A", "text": "Dưới gầm bàn." },
+            { "key": "B", "text": "Trong hộp." },
+            { "key": "C", "text": "Trên giá." }
+          ],
+          "answer": "B",
+          "explain": "\"Bút chì, thước kẻ để trong hộp.\""
+        },
+        {
+          "id": "tv5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nam làm gì ở góc học tập?",
+          "options": [
+            { "key": "A", "text": "Ngồi chơi đồ chơi." },
+            { "key": "B", "text": "Ngồi xem ti vi." },
+            { "key": "C", "text": "Chăm chỉ học bài." }
+          ],
+          "answer": "C",
+          "explain": "\"Nam ngồi vào bàn, chăm chỉ học bài.\""
+        },
+        {
+          "id": "tv5_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "section": "II. ÂM, VẦN & CHÍNH TẢ (5 điểm)",
+          "text": "Tiếng <strong>\"vườn\"</strong> có vần gì?",
+          "options": [
+            { "key": "A", "text": "uôn" },
+            { "key": "B", "text": "ươn" },
+            { "key": "C", "text": "iên" },
+            { "key": "D", "text": "ơn" }
+          ],
+          "answer": "B",
+          "explain": "v + ươn + dấu huyền = vườn."
+        },
+        {
+          "id": "tv5_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Tiếng nào sau đây có vần <strong>\"oe\"</strong>?",
+          "options": [
+            { "key": "A", "text": "khẻ" },
+            { "key": "B", "text": "khuy" },
+            { "key": "C", "text": "khả" },
+            { "key": "D", "text": "khỏe" }
+          ],
+          "answer": "D",
+          "explain": "kh + oe + dấu hỏi = khỏe."
+        },
+        {
+          "id": "tv5_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>c / k, g / gh, ng / ngh</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["c", "k", "g", "gh", "ng", "ngh"],
+          "parts": [
+            "a) ", { "blankIndex": 0, "answer": "k" }, "ệ sách",
+            "\nb) ", { "blankIndex": 1, "answer": "c" }, "ửa sổ",
+            "\nc) ", { "blankIndex": 2, "answer": "g" }, "ương soi",
+            "\nd) ", { "blankIndex": 3, "answer": "ngh" }, "iêng ngả"
+          ],
+          "explain": "kệ sách (trước ê dùng k), cửa sổ, gương soi, nghiêng ngả (trước i dùng ngh)."
+        },
+        {
+          "id": "tv5_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn vần đúng điền vào chỗ trống:",
+          "wordBank": ["ọn", "ay", "ộp", "ăm", "en", "áp"],
+          "parts": [
+            "a) g", { "blankIndex": 0, "answer": "ọn" }, " gàng",
+            "\nb) ng", { "blankIndex": 1, "answer": "ay" }, " ngắn",
+            "\nc) h", { "blankIndex": 2, "answer": "ộp" }, " bút",
+            "\nd) ch", { "blankIndex": 3, "answer": "ăm" }, " chỉ",
+            "\ne) khăn l", { "blankIndex": 4, "answer": "en" },
+            "\ng) ấm ", { "blankIndex": 5, "answer": "áp" }
+          ],
+          "explain": "gọn gàng, ngay ngắn, hộp bút, chăm chỉ, khăn len, ấm áp."
+        },
+        {
+          "id": "tv5_q8",
+          "num": 8,
+          "type": "match",
+          "points": 1,
+          "section": "III. NỐI CÂU & TỰ LUẬN (2 điểm)",
+          "text": "Nối để tạo thành câu đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "Sách vở" },
+            { "id": "l2", "label": "Nam" },
+            { "id": "l3", "label": "Mẹ" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "chăm chỉ học bài." },
+            { "id": "r2", "label": "xếp ngay ngắn trên giá." },
+            { "id": "r3", "label": "đan cho bé chiếc khăn len ấm áp." }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r1",
+            "l3": "r3"
+          },
+          "explain": "Sách vở xếp ngay ngắn trên giá. Nam chăm chỉ học bài. Mẹ đan cho bé chiếc khăn len ấm áp."
+        },
+        {
+          "id": "tv5_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Góc học tập của em có những đồ vật gì? Hãy viết 1–2 câu kể lại:",
+          "subPrompt": "Bài nhìn – viết mẫu: \"Mùa đông, gió bấc thổi lạnh. Mẹ đan cho bé chiếc khăn len ấm áp.\"",
+          "sampleAnswer": "Ví dụ: Góc học tập của em có bàn học, đèn học, giá sách và hộp bút. Em luôn xếp sách vở gọn gàng.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    }
+  ]
+}

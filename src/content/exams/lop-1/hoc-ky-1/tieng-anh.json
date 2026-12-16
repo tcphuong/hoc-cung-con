@@ -1,0 +1,730 @@
+{
+  "grade": "lop-1",
+  "subject": "tieng-anh",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Tiếng Anh Lớp 1 – Học kỳ 1",
+  "subtitle": "Sách Global Success Units 1–8 • Bộ 5 đề tổng hợp Từ vựng, Phonics, Đọc-Viết & Luyện nói",
+  "badge": "Global Success · U1–8",
+  "description": "Âm đầu (B, C, A, D, I, E, G, H), nối hình-từ, Đúng/Sai, điền chữ, sắp xếp câu & Speaking",
+  "emoji": "🇬🇧",
+  "theme": "sky",
+  "order": 3,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Phonics & Vocabulary (Units 1–4: B, C, A, D)",
+      "subtitle": "Âm đầu, Đọc hiểu, Điền chữ, Sắp xếp câu & Speaking • Global Success 1",
+      "questions": [
+        {
+          "id": "e1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHONICS & VOCABULARY (4 điểm)",
+          "text": "Nhìn hình <strong>⚽ (quả bóng)</strong>. Chữ cái đầu của từ <strong>_all</strong> là:",
+          "options": [
+            { "key": "A", "text": "b (ball)" },
+            { "key": "B", "text": "d (dall)" },
+            { "key": "C", "text": "c (call)" },
+            { "key": "D", "text": "p (pall)" }
+          ],
+          "answer": "A",
+          "explain": "Quả bóng là \"ball\", bắt đầu bằng chữ cái b (Unit 1)."
+        },
+        {
+          "id": "e1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nhìn hình <strong>🐱 (con mèo)</strong>. Chữ cái đầu của từ là:",
+          "options": [
+            { "key": "A", "text": "g" },
+            { "key": "B", "text": "c" },
+            { "key": "C", "text": "d" },
+            { "key": "D", "text": "h" }
+          ],
+          "answer": "B",
+          "explain": "Con mèo là \"cat\", bắt đầu bằng chữ cái c (Unit 2)."
+        },
+        {
+          "id": "e1_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "⚽ ball" },
+            { "key": "B", "text": "🐱 cat" },
+            { "key": "C", "text": "🚲 bike" },
+            { "key": "D", "text": "📖 book" }
+          ],
+          "answer": "B",
+          "explain": "ball, bike, book đều bắt đầu bằng âm /b/; chỉ có \"cat\" bắt đầu bằng âm /k/ (chữ c)."
+        },
+        {
+          "id": "e1_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "🎂 cake" },
+            { "key": "B", "text": "🚗 car" },
+            { "key": "C", "text": "🐶 dog" },
+            { "key": "D", "text": "☕ cup" }
+          ],
+          "answer": "C",
+          "explain": "cake, car, cup đều bắt đầu bằng chữ c; chỉ có \"dog\" bắt đầu bằng chữ d."
+        },
+        {
+          "id": "e1_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. READING & WRITING (5 điểm)",
+          "text": "Look and match — Nối mỗi hình bên trái với từ tiếng Anh đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "🎒 Cặp sách" },
+            { "id": "l2", "label": "🦆 Con vịt" },
+            { "id": "l3", "label": "🍎 Quả táo" },
+            { "id": "l4", "label": "🚪 Cánh cửa" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "door" },
+            { "id": "r2", "label": "bag" },
+            { "id": "r3", "label": "apple" },
+            { "id": "r4", "label": "duck" }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r4",
+            "l3": "r3",
+            "l4": "r1"
+          },
+          "explain": "bag (cặp sách), duck (con vịt), apple (quả táo), door (cánh cửa)."
+        },
+        {
+          "id": "e1_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 1,
+          "text": "Look, read and tick Đúng (Đ) or Sai (S) — Câu nào khớp đúng với hình?",
+          "items": [
+            { "id": "t1", "text": "🚲 — I have a ball.", "answer": "S" },
+            { "id": "t2", "text": "🎒 — This is my bag.", "answer": "Đ" },
+            { "id": "t3", "text": "🪑 — This is a desk.", "answer": "Đ" },
+            { "id": "t4", "text": "🐱 — This is a dog.", "answer": "S" }
+          ],
+          "explain": "🚲 là bike (không phải ball); 🎒 là bag (Đ); 🪑 là desk (Đ); 🐱 là cat (không phải dog)."
+        },
+        {
+          "id": "e1_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền từ đúng trong khung để hoàn thành câu:",
+          "wordBank": ["cake", "cat", "car", "dog", "hat"],
+          "parts": [
+            "a) 🚗 I have a ", { "blankIndex": 0, "answer": "car" }, ".",
+            "\nb) 🐱 This is a ", { "blankIndex": 1, "answer": "cat" }, ".",
+            "\nc) 🎂 The ", { "blankIndex": 2, "answer": "cake" }, " is yummy.",
+            "\nd) 🐶 This is a ", { "blankIndex": 3, "answer": "dog" }, "."
+          ],
+          "explain": "car (xe ô tô), cat (mèo), cake (bánh ngọt), dog (chó)."
+        },
+        {
+          "id": "e1_q8",
+          "num": 8,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các từ sau thành câu hoàn chỉnh (<strong>Tôi có một quả bóng</strong>):",
+          "items": [
+            { "id": "w1", "text": "ball.", "answer": "4" },
+            { "id": "w2", "text": "I", "answer": "1" },
+            { "id": "w3", "text": "a", "answer": "3" },
+            { "id": "w4", "text": "have", "answer": "2" }
+          ],
+          "explain": "Câu đúng là: \"I have a ball.\""
+        },
+        {
+          "id": "e1_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "section": "III. SPEAKING — LUYỆN NÓI CÙNG BA/MẸ (1 điểm)",
+          "text": "Ba/mẹ hỏi bé 2 câu làm quen và nghe bé trả lời to bằng tiếng Anh:<br/>1. <em>Hello! What's your name?</em><br/>2. <em>How old are you?</em>",
+          "sampleAnswer": "1. Hello! I'm [tên của bé]. (hoặc My name's ...)\n2. I'm six (hoặc seven) years old.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Phonics & Vocabulary (Units 5–8: I, E, G, H)",
+      "subtitle": "Đồ ăn, Đồ dùng học tập, Khu vườn & Cơ thể • Global Success 1",
+      "questions": [
+        {
+          "id": "e2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHONICS & VOCABULARY (4 điểm)",
+          "text": "Nhìn hình <strong>🐟 (con cá)</strong>. Từ tiếng Anh đúng là:",
+          "options": [
+            { "key": "A", "text": "fish" },
+            { "key": "B", "text": "milk" },
+            { "key": "C", "text": "chips" },
+            { "key": "D", "text": "chicken" }
+          ],
+          "answer": "A",
+          "explain": "Con cá là \"fish\" (Unit 5: At the fish and chip shop)."
+        },
+        {
+          "id": "e2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nhìn hình <strong>🐐 (con dê)</strong>. Chữ cái đầu của từ <strong>_oat</strong> là:",
+          "options": [
+            { "key": "A", "text": "d" },
+            { "key": "B", "text": "g" },
+            { "key": "C", "text": "h" },
+            { "key": "D", "text": "b" }
+          ],
+          "answer": "B",
+          "explain": "Con dê là \"goat\", bắt đầu bằng chữ cái g (Unit 7)."
+        },
+        {
+          "id": "e2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "👧 hair" },
+            { "key": "B", "text": "✋ hand" },
+            { "key": "C", "text": "🙂 head" },
+            { "key": "D", "text": "🐐 goat" }
+          ],
+          "answer": "D",
+          "explain": "hair, hand, head đều bắt đầu bằng chữ h; chỉ có \"goat\" bắt đầu bằng chữ g."
+        },
+        {
+          "id": "e2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "⛩️ gate" },
+            { "key": "B", "text": "🌸 garden" },
+            { "key": "C", "text": "🐴 horse" },
+            { "key": "D", "text": "🐐 goat" }
+          ],
+          "answer": "C",
+          "explain": "gate, garden, goat đều bắt đầu bằng chữ g; chỉ có \"horse\" bắt đầu bằng chữ h."
+        },
+        {
+          "id": "e2_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. READING & WRITING (5 điểm)",
+          "text": "Look and match — Nối câu tiếng Anh với hình đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "I like milk." },
+            { "id": "l2", "label": "It's a red pen." },
+            { "id": "l3", "label": "There's a garden." },
+            { "id": "l4", "label": "Touch your hair." }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "🌸 Khu vườn đầy hoa" },
+            { "id": "r2", "label": "🥛 Ly sữa tươi" },
+            { "id": "r3", "label": "👧 Chạm vào mái tóc" },
+            { "id": "r4", "label": "🖊️ Cây bút mực đỏ" }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r4",
+            "l3": "r1",
+            "l4": "r3"
+          },
+          "explain": "milk (sữa), red pen (bút đỏ), garden (khu vườn), hair (tóc)."
+        },
+        {
+          "id": "e2_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 1,
+          "text": "Look, read and tick Đúng (Đ) or Sai (S):",
+          "items": [
+            { "id": "t1", "text": "🍗 — I like chips.", "answer": "S" },
+            { "id": "t2", "text": "🌸 — There's a garden.", "answer": "Đ" },
+            { "id": "t3", "text": "🙂 (chỉ vào đầu) — Touch your hand.", "answer": "S" },
+            { "id": "t4", "text": "🔔 — It's a bell.", "answer": "Đ" }
+          ],
+          "explain": "🍗 là chicken (không phải chips); 🌸 là garden (Đ); đầu là head (không phải hand); 🔔 là bell (Đ)."
+        },
+        {
+          "id": "e2_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền từ thích hợp trong khung vào chỗ trống:",
+          "wordBank": ["milk", "pen", "garden", "hand", "pencil"],
+          "parts": [
+            "a) 🥛 I like ", { "blankIndex": 0, "answer": "milk" }, ".",
+            "\nb) 🖊️ It's a red ", { "blankIndex": 1, "answer": "pen" }, ".",
+            "\nc) 🌸 There's a ", { "blankIndex": 2, "answer": "garden" }, ".",
+            "\nd) ✋ Touch your ", { "blankIndex": 3, "answer": "hand" }, "."
+          ],
+          "explain": "milk (sữa), pen (bút mực), garden (khu vườn), hand (bàn tay)."
+        },
+        {
+          "id": "e2_q8",
+          "num": 8,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các từ thành câu đúng (<strong>Đó là một cây bút màu đỏ</strong>):",
+          "items": [
+            { "id": "w1", "text": "pen.", "answer": "4" },
+            { "id": "w2", "text": "red", "answer": "3" },
+            { "id": "w3", "text": "It's", "answer": "1" },
+            { "id": "w4", "text": "a", "answer": "2" }
+          ],
+          "explain": "Câu đúng là: \"It's a red pen.\""
+        },
+        {
+          "id": "e2_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "section": "III. SPEAKING — LUYỆN NÓI CÙNG BA/MẸ (1 điểm)",
+          "text": "Bé nhìn 4 hình sau và đọc to tên tiếng Anh cho ba/mẹ nghe: <strong>🖊️ (bút mực), 🎒 (cặp sách), ✋ (bàn tay), 🚗 (ô tô)</strong>.",
+          "sampleAnswer": "1. pen   2. bag   3. hand   4. car",
+          "scoreSteps": [0, 0.25, 0.5, 0.75, 1]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Điền chữ cái & Mẫu câu giao tiếp (Units 1–8)",
+      "subtitle": "Tổng hợp hoàn thiện từ, đọc câu chọn tranh & sắp xếp câu • Global Success 1",
+      "questions": [
+        {
+          "id": "e3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & READING (4 điểm)",
+          "text": "Đọc câu <strong>\"I have a car.\"</strong> — Hình nào đúng?",
+          "options": [
+            { "key": "A", "text": "🚲 Xe đạp (bike)" },
+            { "key": "B", "text": "🚗 Xe ô tô (car)" },
+            { "key": "C", "text": "⚽ Quả bóng (ball)" }
+          ],
+          "answer": "B",
+          "explain": "\"I have a car\" nghĩa là \"Tôi có một chiếc xe ô tô\"."
+        },
+        {
+          "id": "e3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đọc câu <strong>\"I like fish.\"</strong> — Hình nào đúng?",
+          "options": [
+            { "key": "A", "text": "🐟 Cá (fish)" },
+            { "key": "B", "text": "🍟 Khoai tây chiên (chips)" },
+            { "key": "C", "text": "🥛 Sữa (milk)" }
+          ],
+          "answer": "A",
+          "explain": "\"I like fish\" nghĩa là \"Mình thích cá\"."
+        },
+        {
+          "id": "e3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đọc câu <strong>\"This is a dog.\"</strong> — Hình nào đúng?",
+          "options": [
+            { "key": "A", "text": "🐱 Con mèo" },
+            { "key": "B", "text": "🦆 Con vịt" },
+            { "key": "C", "text": "🐶 Con chó" }
+          ],
+          "answer": "C",
+          "explain": "dog là con chó."
+        },
+        {
+          "id": "e3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Từ nào bị viết <strong>SAI</strong> chữ cái còn thiếu?",
+          "options": [
+            { "key": "A", "text": "📖 b o o k" },
+            { "key": "B", "text": "🎂 c a k e" },
+            { "key": "C", "text": "🔔 b e l l" },
+            { "key": "D", "text": "🎩 h e t (cái mũ)" }
+          ],
+          "answer": "D",
+          "explain": "Cái mũ viết đúng là \"hat\" (chữ a), không phải \"het\"."
+        },
+        {
+          "id": "e3_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 1.5,
+          "section": "II. SPELLING & SENTENCES (5 điểm)",
+          "text": "Chọn chữ cái còn thiếu để hoàn thành các từ sau:",
+          "wordBank": ["a", "e", "i", "o", "u"],
+          "parts": [
+            "a) 📖 b", { "blankIndex": 0, "answer": "o" }, "ok (quyển sách)",
+            "\nb) 🎒 b", { "blankIndex": 1, "answer": "a" }, "g (cặp sách)",
+            "\nc) 🥛 m", { "blankIndex": 2, "answer": "i" }, "lk (sữa)",
+            "\nd) ✏️ p", { "blankIndex": 3, "answer": "e" }, "n (bút mực)",
+            "\ne) ☕ c", { "blankIndex": 4, "answer": "u" }, "p (cái cốc)",
+            "\ng) 🐴 h", { "blankIndex": 5, "answer": "o" }, "rse (con ngựa)"
+          ],
+          "explain": "book, bag, milk, pen, cup, horse."
+        },
+        {
+          "id": "e3_q6",
+          "num": 6,
+          "type": "match",
+          "points": 1.5,
+          "text": "Nối hình với từ tiếng Anh đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "✏️ Bút chì" },
+            { "id": "l2", "label": "🍟 Khoai chiên" },
+            { "id": "l3", "label": "⛩️ Cổng nhà" },
+            { "id": "l4", "label": "👧 Bé gái" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "girl" },
+            { "id": "r2", "label": "pencil" },
+            { "id": "r3", "label": "gate" },
+            { "id": "r4", "label": "chips" }
+          ],
+          "answer": {
+            "l1": "r2",
+            "l2": "r4",
+            "l3": "r3",
+            "l4": "r1"
+          },
+          "explain": "pencil (bút chì), chips (khoai chiên), gate (cổng), girl (bé gái)."
+        },
+        {
+          "id": "e3_q7",
+          "num": 7,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các từ thành câu đúng (<strong>Đây là quyển sách của mình</strong>):",
+          "items": [
+            { "id": "w1", "text": "my", "answer": "3" },
+            { "id": "w2", "text": "This", "answer": "1" },
+            { "id": "w3", "text": "book.", "answer": "4" },
+            { "id": "w4", "text": "is", "answer": "2" }
+          ],
+          "explain": "Câu đúng là: \"This is my book.\""
+        },
+        {
+          "id": "e3_q8",
+          "num": 8,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các từ thành câu đúng (<strong>Chạm vào tóc của bạn</strong>):",
+          "items": [
+            { "id": "w1", "text": "hair.", "answer": "3" },
+            { "id": "w2", "text": "your", "answer": "2" },
+            { "id": "w3", "text": "Touch", "answer": "1" }
+          ],
+          "explain": "Câu đúng là: \"Touch your hair.\""
+        },
+        {
+          "id": "e3_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "section": "III. SPEAKING (1 điểm)",
+          "text": "Bé chỉ vào chiếc cặp của mình và nói bằng tiếng Anh: <em>\"This is my ______.\"</em> và nói lời chào tạm biệt: <em>\"______, Bill.\"</em>",
+          "sampleAnswer": "1. This is my bag.\n2. Bye, Bill. (hoặc Goodbye, Bill.)",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Đọc hiểu bức tranh dã ngoại & Sắp xếp chữ cái",
+      "subtitle": "Lọc trộn từ đề thi thử Global Success 1 Semester 1 (Test 02)",
+      "questions": [
+        {
+          "id": "e4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. VOCABULARY & PHONICS (4 điểm)",
+          "text": "Sắp xếp các chữ cái <strong>l - l - a - b</strong> thành từ tiếng Anh đúng (⚽):",
+          "options": [
+            { "key": "A", "text": "bell" },
+            { "key": "B", "text": "ball" },
+            { "key": "C", "text": "bill" },
+            { "key": "D", "text": "blal" }
+          ],
+          "answer": "B",
+          "explain": "b-a-l-l = ball (quả bóng)."
+        },
+        {
+          "id": "e4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Sắp xếp các chữ cái <strong>k - c - u - d</strong> thành từ tiếng Anh đúng (🦆):",
+          "options": [
+            { "key": "A", "text": "duck" },
+            { "key": "B", "text": "desk" },
+            { "key": "C", "text": "dog" },
+            { "key": "D", "text": "door" }
+          ],
+          "answer": "A",
+          "explain": "d-u-c-k = duck (con vịt)."
+        },
+        {
+          "id": "e4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Sắp xếp các chữ cái <strong>d - n - a - h</strong> thành từ tiếng Anh đúng (✋):",
+          "options": [
+            { "key": "A", "text": "head" },
+            { "key": "B", "text": "hair" },
+            { "key": "C", "text": "hand" },
+            { "key": "D", "text": "hat" }
+          ],
+          "answer": "C",
+          "explain": "h-a-n-d = hand (bàn tay)."
+        },
+        {
+          "id": "e4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "🐟 fish" },
+            { "key": "B", "text": "🪑 desk" },
+            { "key": "C", "text": "🐶 dog" },
+            { "key": "D", "text": "🦆 duck" }
+          ],
+          "answer": "A",
+          "explain": "desk, dog, duck đều bắt đầu bằng chữ d; chỉ có \"fish\" bắt đầu bằng chữ f."
+        },
+        {
+          "id": "e4_q5",
+          "num": 5,
+          "type": "fill",
+          "points": 2,
+          "section": "II. READING & WRITING (5 điểm)",
+          "text": "Đọc mô tả bức tranh dã ngoại dưới đây và chọn từ trong khung điền vào chỗ trống:",
+          "mediaHtml": "<div class=\"p-4 rounded-2xl bg-emerald-50/80 border border-emerald-200 text-sm sm:text-base text-slate-700 font-medium\">🌳 Trong công viên có bạn nam, bạn nữ đang ngồi trên thảm dã ngoại: <strong>bạn nữ cầm 1 quả táo đỏ 🍎</strong>, <strong>1 chú chó 🐶 ngồi cạnh bạn nam</strong>, <strong>1 quả bóng ⚽ ở sau lưng bạn nữ</strong>, <strong>1 chiếc xe đạp xanh 🚲 ở gần gốc cây</strong> và <strong>1 chiếc mũ vàng 👒 ở gần bạn nữ</strong>.</div>",
+          "wordBank": ["dog", "hat", "apple", "bike", "ball"],
+          "parts": [
+            "1. The girl has a red ", { "blankIndex": 0, "answer": "apple" }, ".",
+            "\n2. There's a ", { "blankIndex": 1, "answer": "dog" }, " sitting next to the boy.",
+            "\n3. A ", { "blankIndex": 2, "answer": "ball" }, " is behind the girl.",
+            "\n4. I see a blue ", { "blankIndex": 3, "answer": "bike" }, " near the tree.",
+            "\n5. There's a ", { "blankIndex": 4, "answer": "hat" }, " near the girl."
+          ],
+          "explain": "1. apple (táo đỏ); 2. dog (chú chó); 3. ball (quả bóng); 4. bike (xe đạp); 5. hat (chiếc mũ)."
+        },
+        {
+          "id": "e4_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền chữ cái đầu còn thiếu để hoàn thành các từ sau:",
+          "wordBank": ["b", "c", "d", "g", "h"],
+          "parts": [
+            "a) 🚲 ", { "blankIndex": 0, "answer": "b" }, "ike",
+            "\nb) ☕ ", { "blankIndex": 1, "answer": "c" }, "up",
+            "\nc) 🐶 ", { "blankIndex": 2, "answer": "d" }, "og",
+            "\nd) ⛩️ ", { "blankIndex": 3, "answer": "g" }, "ate",
+            "\ne) 🎩 ", { "blankIndex": 4, "answer": "h" }, "at"
+          ],
+          "explain": "bike, cup, dog, gate, hat."
+        },
+        {
+          "id": "e4_q7",
+          "num": 7,
+          "type": "order",
+          "points": 1.5,
+          "text": "Sắp xếp các từ sau thành câu hoàn chỉnh (<strong>Mình thích cá</strong>):",
+          "items": [
+            { "id": "w1", "text": "fish.", "answer": "3" },
+            { "id": "w2", "text": "like", "answer": "2" },
+            { "id": "w3", "text": "I", "answer": "1" }
+          ],
+          "explain": "Câu đúng là: \"I like fish.\""
+        },
+        {
+          "id": "e4_q8",
+          "num": 8,
+          "type": "essay",
+          "points": 1,
+          "section": "III. SPEAKING (1 điểm)",
+          "text": "Ba/mẹ hỏi bé trả lời bằng tiếng Anh:<br/>1. <em>Do you have a book?</em><br/>2. <em>What food do you like? (chicken / fish / chips / cake / milk)</em>",
+          "sampleAnswer": "1. Yes, I do. (hoặc I have a book.)\n2. I like chicken / milk / cake...",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Đề thi thử tổng hợp Cuối Học kỳ 1 (Units 1–8)",
+      "subtitle": "Chuẩn cấu trúc kiểm tra cuối HK1 Tiếng Anh Lớp 1 Global Success",
+      "questions": [
+        {
+          "id": "e5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHONICS & VOCABULARY (4 điểm)",
+          "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
+          "options": [
+            { "key": "A", "text": "🐴 horse" },
+            { "key": "B", "text": "🦆 duck" },
+            { "key": "C", "text": "👒 hat" },
+            { "key": "D", "text": "✋ hand" }
+          ],
+          "answer": "B",
+          "explain": "horse, hat, hand đều bắt đầu bằng chữ h; chỉ có \"duck\" bắt đầu bằng chữ d."
+        },
+        {
+          "id": "e5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nhìn hình <strong>🍗 (thịt gà)</strong>. Từ tiếng Anh đúng là:",
+          "options": [
+            { "key": "A", "text": "chips" },
+            { "key": "B", "text": "chicken" },
+            { "key": "C", "text": "cake" },
+            { "key": "D", "text": "cup" }
+          ],
+          "answer": "B",
+          "explain": "Thịt gà là \"chicken\"."
+        },
+        {
+          "id": "e5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Khi muốn nói <strong>\"Mình có một chiếc ô tô\"</strong>, bé nói:",
+          "options": [
+            { "key": "A", "text": "I like a car." },
+            { "key": "B", "text": "I have a car." },
+            { "key": "C", "text": "Touch your car." },
+            { "key": "D", "text": "Bye, car." }
+          ],
+          "answer": "B",
+          "explain": "\"I have a car.\" = Mình có một chiếc xe ô tô."
+        },
+        {
+          "id": "e5_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Nhìn câu trả lời: <strong>\"It's red.\"</strong> (Nó màu đỏ). Câu hỏi phù hợp là:",
+          "options": [
+            { "key": "A", "text": "What's your name?" },
+            { "key": "B", "text": "What colour is it?" },
+            { "key": "C", "text": "Do you like milk?" },
+            { "key": "D", "text": "How old are you?" }
+          ],
+          "answer": "B",
+          "explain": "\"What colour is it?\" (Nó màu gì?) → \"It's red.\""
+        },
+        {
+          "id": "e5_q5",
+          "num": 5,
+          "type": "match",
+          "points": 1.5,
+          "section": "II. READING & WRITING (5 điểm)",
+          "text": "Nối mỗi từ với nghĩa tiếng Việt đúng:",
+          "leftItems": [
+            { "id": "l1", "label": "bell" },
+            { "id": "l2", "label": "goat" },
+            { "id": "l3", "label": "head" },
+            { "id": "l4", "label": "can" }
+          ],
+          "rightItems": [
+            { "id": "r1", "label": "cái đầu" },
+            { "id": "r2", "label": "cái lon" },
+            { "id": "r3", "label": "cái chuông" },
+            { "id": "r4", "label": "con dê" }
+          ],
+          "answer": {
+            "l1": "r3",
+            "l2": "r4",
+            "l3": "r1",
+            "l4": "r2"
+          },
+          "explain": "bell (cái chuông), goat (con dê), head (cái đầu), can (cái lon)."
+        },
+        {
+          "id": "e5_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 1,
+          "text": "Đọc và chọn <strong>Đúng (Đ)</strong> hoặc <strong>Sai (S)</strong>:",
+          "items": [
+            { "id": "t1", "text": "⛩️ — gate", "answer": "Đ" },
+            { "id": "t2", "text": "✏️ — book", "answer": "S" },
+            { "id": "t3", "text": "🐟 — fish", "answer": "Đ" },
+            { "id": "t4", "text": "👒 — bag", "answer": "S" }
+          ],
+          "explain": "⛩️ là gate (Đ); ✏️ là pencil (không phải book); 🐟 là fish (Đ); 👒 là hat (không phải bag)."
+        },
+        {
+          "id": "e5_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn từ đúng điền vào câu:",
+          "wordBank": ["duck", "bag", "bell", "goat", "hair"],
+          "parts": [
+            "a) 🦆 This is a ", { "blankIndex": 0, "answer": "duck" }, ".",
+            "\nb) 🎒 This is my ", { "blankIndex": 1, "answer": "bag" }, ".",
+            "\nc) 🔔 It's a red ", { "blankIndex": 2, "answer": "bell" }, ".",
+            "\nd) 🐐 There's a ", { "blankIndex": 3, "answer": "goat" }, "."
+          ],
+          "explain": "duck (vịt), bag (cặp), bell (chuông), goat (dê)."
+        },
+        {
+          "id": "e5_q8",
+          "num": 8,
+          "type": "order",
+          "points": 1,
+          "text": "Sắp xếp các từ thành câu hoàn chỉnh (<strong>Đây là một chú chó</strong>):",
+          "items": [
+            { "id": "w1", "text": "dog.", "answer": "4" },
+            { "id": "w2", "text": "is", "answer": "2" },
+            { "id": "w3", "text": "This", "answer": "1" },
+            { "id": "w4", "text": "a", "answer": "3" }
+          ],
+          "explain": "Câu đúng là: \"This is a dog.\""
+        },
+        {
+          "id": "e5_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "section": "III. SPEAKING (1 điểm)",
+          "text": "Ba/mẹ hỏi bé 3 câu nhanh bằng tiếng Anh:<br/>1. <em>Hi! What's your name?</em><br/>2. <em>What is this?</em> (chỉ vào quyển sách hoặc cây bút)<br/>3. <em>Say goodbye to me!</em>",
+          "sampleAnswer": "1. Hi, I'm [tên bé].\n2. It's a book / It's a pen.\n3. Goodbye! / Bye!",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    }
+  ]
+}

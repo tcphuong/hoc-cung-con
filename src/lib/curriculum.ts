@@ -24,7 +24,7 @@ export const GRADES: GradeInfo[] = [
     label: 'Lớp 1',
     shortLabel: 'Bé Lớp 1',
     emoji: '🌱',
-    tagline: 'Tiếng Anh Global Success • Nghe phát âm, bài hát, tập tô & sách bài tập',
+    tagline: 'Tiếng Anh Global Success & Ôn tập Toán, Tiếng Việt, Tiếng Anh HK1',
     accentFrom: 'from-emerald-400',
     accentTo: 'to-sky-500',
   },

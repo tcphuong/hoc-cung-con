@@ -38,6 +38,10 @@ const gradeSummaries = GRADES.map((g) => {
   };
 });
 
+const lop1Exams = examSets
+  .filter((x) => x.data.grade === 'lop-1')
+  .sort((a, b) => a.data.order - b.data.order);
+
 const lop3Exams = examSets
   .filter((x) => x.data.grade === 'lop-3')
   .sort((a, b) => a.data.order - b.data.order);
@@ -105,6 +109,41 @@ const lop3Exams = examSets
       ))}
     </div>
   </section>
+
+  <!-- Quick Access: Grade 1 Semester 1 Exams -->
+  {lop1Exams.length > 0 && (
+    <section aria-labelledby="on-tap-lop-1" class="mb-8">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <h2 id="on-tap-lop-1" class="font-display text-xl font-black text-slate-900">
+          📝 Ôn thi Học kỳ 1 · Lớp 1 (Kết nối tri thức)
+        </h2>
+        <a href="/lop-1/" class="text-xs font-extrabold text-emerald-600 hover:underline">
+          Xem tất cả Lớp 1 →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        {lop1Exams.map((ex) => (
+          <a
+            href={`/lop-1/${ex.data.subject}/on-tap/${ex.data.termSlug}/`}
+            class="bg-white/95 border border-slate-200 hover:border-emerald-400 rounded-2xl p-4 shadow-2xs hover:shadow-sm transition flex items-start gap-3 group"
+          >
+            <span class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-2xl shrink-0">
+              {ex.data.emoji}
+            </span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-emerald-700">{ex.data.badge}</div>
+              <div class="font-display text-base font-black text-slate-900 group-hover:text-emerald-700 truncate">
+                {getSubject(ex.data.subject).name}
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">
+                {ex.data.exams.length} đề chấm điểm tự động
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   <!-- Quick Access: Grade 3 Semester 1 Exams -->
   <section aria-labelledby="on-tap-nhanh" class="mb-6">

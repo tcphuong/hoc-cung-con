@@ -45,16 +45,20 @@ test('both Grade 1 and Grade 3 workbooks migrated', () => {
   assert.deepEqual(kinds, ['g1', 'g3']);
 });
 
-test('all 7 exam sets (35 exams, including Cong nghe) migrated uniformly', () => {
+test('all 10 exam sets (50 exams across Grade 1 & Grade 3, 10 pts each) valid', () => {
   const files = walkJson(path.join(ROOT, 'src/content/exams'));
-  assert.equal(files.length, 7);
+  assert.equal(files.length, 10);
   let totalExams = 0;
   for (const f of files) {
     const doc = JSON.parse(fs.readFileSync(f, 'utf8'));
     assert.equal(doc.exams.length, 5, `Expected 5 exams in ${f}`);
+    for (const exam of doc.exams) {
+      const pts = Number(exam.questions.reduce((s, q) => s + q.points, 0).toFixed(2));
+      assert.equal(pts, 10, `Expected 10 points in ${f} exam #${exam.id}, got ${pts}`);
+    }
     totalExams += doc.exams.length;
   }
-  assert.equal(totalExams, 35);
+  assert.equal(totalExams, 50);
 });
 
 test('built PWA assets and Service Worker exist after build', () => {
@@ -70,10 +74,16 @@ test('built PWA assets and Service Worker exist after build', () => {
   assert.ok(manifestData.grades['lop-1'].audio.length > 500, 'Expected offline audio list for lop-1');
   assert.ok(manifestData.grades['lop-3'].audio.length > 500, 'Expected offline audio list for lop-3');
 
-  // Verify Grade 3 English prioritizes daily learning before review exams
-  const en3Html = fs.readFileSync(path.join(distDir, 'lop-3/tieng-anh/index.html'), 'utf8');
-  const hocIdx = en3Html.indexOf('id="panel-hoc"');
-  const onTapIdx = en3Html.indexOf('id="panel-on-tap"');
-  assert.ok(hocIdx > 0 && onTapIdx > hocIdx, 'Expected daily learning panel before review exam panel');
-  assert.match(en3Html, /id="panel-on-tap"[^>]*class="[^"]*\bhidden\b/, 'Expected review exam tab panel hidden by default when subject has daily learning');
+  // Verify both Grade 1 & Grade 3 English prioritize daily learning before review exams
+  for (const route of ['lop-1/tieng-anh/index.html', 'lop-3/tieng-anh/index.html']) {
+    const html = fs.readFileSync(path.join(distDir, route), 'utf8');
+    const hocIdx = html.indexOf('id="panel-hoc"');
+    const onTapIdx = html.indexOf('id="panel-on-tap"');
+    assert.ok(hocIdx > 0 && onTapIdx > hocIdx, `Expected daily learning panel before review exam panel in ${route}`);
+    assert.match(
+      html,
+      /id="panel-on-tap"[^>]*class="[^"]*\bhidden\b/,
+      `Expected review exam tab panel hidden by default in ${route}`
+    );
+  }
 });

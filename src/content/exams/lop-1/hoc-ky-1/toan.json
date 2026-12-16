@@ -1,0 +1,723 @@
+{
+  "grade": "lop-1",
+  "subject": "toan",
+  "termSlug": "hoc-ky-1",
+  "termLabel": "Học kỳ 1",
+  "title": "Ôn tập Toán Lớp 1 – Học kỳ 1",
+  "subtitle": "Sách Kết nối tri thức • Bộ 5 đề tổng hợp, lọc trộn & chấm điểm tự động",
+  "badge": "Tập 1 · KNTT",
+  "description": "Số trong phạm vi 10, phép cộng trừ, so sánh >, <, =, nhận diện & đếm hình phẳng/hình khối",
+  "emoji": "🧮",
+  "theme": "indigo",
+  "order": 1,
+  "exams": [
+    {
+      "id": 1,
+      "title": "ĐỀ SỐ 1 • Số đến 10, Phép tính & Đếm hình tam giác",
+      "subtitle": "Trắc nghiệm (5 điểm) & Bài tập tổng hợp (5 điểm) • Chuẩn HK1 Toán 1 KNTT",
+      "questions": [
+        {
+          "id": "m1_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (5 điểm)",
+          "text": "Số <strong>5</strong> đọc là:",
+          "options": [
+            { "key": "A", "text": "lăm" },
+            { "key": "B", "text": "năm" },
+            { "key": "C", "text": "dăm" },
+            { "key": "D", "text": "nhăm" }
+          ],
+          "answer": "B",
+          "explain": "Khi đứng một mình, số 5 đọc là \"năm\"."
+        },
+        {
+          "id": "m1_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Số lớn nhất trong các số <strong>3, 9, 7, 10</strong> là:",
+          "options": [
+            { "key": "A", "text": "9" },
+            { "key": "B", "text": "10" },
+            { "key": "C", "text": "3" },
+            { "key": "D", "text": "7" }
+          ],
+          "answer": "B",
+          "explain": "So sánh thứ tự: 3 < 7 < 9 < 10 nên 10 là số lớn nhất."
+        },
+        {
+          "id": "m1_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Số cần điền vào ô trống trong phép tính <strong>6 − □ = 3</strong> là:",
+          "options": [
+            { "key": "A", "text": "1" },
+            { "key": "B", "text": "2" },
+            { "key": "C", "text": "3" },
+            { "key": "D", "text": "4" }
+          ],
+          "answer": "C",
+          "explain": "Vì 6 − 3 = 3 nên số cần điền là 3."
+        },
+        {
+          "id": "m1_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quan sát hình bên dưới. Hình vẽ có tất cả bao nhiêu <strong>hình tam giác</strong>?",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 220 140\" class=\"w-52 h-auto\" role=\"img\" aria-label=\"Tam giác lớn chia thành 3 tam giác nhỏ chung đỉnh\"><polygon points=\"110,12 20,128 200,128\" fill=\"#e0e7ff\" stroke=\"#4338ca\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"12\" x2=\"80\" y2=\"128\" stroke=\"#4338ca\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"12\" x2=\"140\" y2=\"128\" stroke=\"#4338ca\" stroke-width=\"2.5\"/></svg></div>",
+          "options": [
+            { "key": "A", "text": "3 hình tam giác" },
+            { "key": "B", "text": "4 hình tam giác" },
+            { "key": "C", "text": "5 hình tam giác" },
+            { "key": "D", "text": "6 hình tam giác" }
+          ],
+          "answer": "D",
+          "explain": "Có 3 hình tam giác đơn + 2 hình ghép đôi (trái+giữa, giữa+phải) + 1 hình tam giác lớn ngoài cùng = 6 hình tam giác."
+        },
+        {
+          "id": "m1_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quan sát tranh các quả dâu tây (có 8 quả, gạch bỏ 3 quả). Phép tính thích hợp là:",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-rose-50/70 rounded-2xl border border-rose-200 text-3xl sm:text-4xl tracking-wider select-none\"><div class=\"grid grid-cols-4 gap-3\"><span>🍓</span><span>🍓</span><span class=\"relative inline-block opacity-60\">🍓<span class=\"absolute inset-0 flex items-center justify-center text-rose-600 font-black text-4xl\">╱</span></span><span class=\"relative inline-block opacity-60\">🍓<span class=\"absolute inset-0 flex items-center justify-center text-rose-600 font-black text-4xl\">╱</span></span><span>🍓</span><span>🍓</span><span>🍓</span><span class=\"relative inline-block opacity-60\">🍓<span class=\"absolute inset-0 flex items-center justify-center text-rose-600 font-black text-4xl\">╱</span></span></div></div>",
+          "options": [
+            { "key": "A", "text": "8 + 3 = 11" },
+            { "key": "B", "text": "8 − 3 = 5" },
+            { "key": "C", "text": "5 − 3 = 2" },
+            { "key": "D", "text": "5 + 3 = 8" }
+          ],
+          "answer": "B",
+          "explain": "Ban đầu có 8 quả dâu tây, gạch bớt 3 quả, còn lại 5 quả → phép tính là 8 − 3 = 5."
+        },
+        {
+          "id": "m1_q6",
+          "num": 6,
+          "type": "order",
+          "points": 1,
+          "section": "II. PHẦN BÀI TẬP & TỰ LUẬN (5 điểm)",
+          "text": "Sắp xếp các số <strong>2, 5, 4, 7</strong> theo thứ tự <strong>từ bé đến lớn</strong> (chọn số 1 cho số bé nhất):",
+          "items": [
+            { "id": "n5", "text": "Số 5", "answer": "3" },
+            { "id": "n2", "text": "Số 2", "answer": "1" },
+            { "id": "n7", "text": "Số 7", "answer": "4" },
+            { "id": "n4", "text": "Số 4", "answer": "2" }
+          ],
+          "explain": "Thứ tự từ bé đến lớn là: 2, 4, 5, 7."
+        },
+        {
+          "id": "m1_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Chọn số thích hợp điền vào chỗ trống:",
+          "wordBank": ["2", "4", "6", "7", "9", "3"],
+          "parts": [
+            "a) 6 + 3 = ", { "blankIndex": 0, "answer": "9" },
+            "\nb) 10 − 4 = ", { "blankIndex": 1, "answer": "6" },
+            "\nc) 8 − 5 + 4 = ", { "blankIndex": 2, "answer": "7" },
+            "\nd) 5 + 0 − 2 = ", { "blankIndex": 3, "answer": "3" },
+            "\ne) 5 − ", { "blankIndex": 4, "answer": "2" }, " = 3",
+            "\ng) ", { "blankIndex": 5, "answer": "4" }, " + 2 = 6"
+          ],
+          "explain": "6 + 3 = 9; 10 − 4 = 6; 8 − 5 + 4 = 3 + 4 = 7; 5 + 0 − 2 = 3; 5 − 2 = 3; 4 + 2 = 6."
+        },
+        {
+          "id": "m1_q8",
+          "num": 8,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền dấu <strong>&gt;, &lt;, =</strong> thích hợp vào chỗ trống:",
+          "wordBank": [">", "<", "="],
+          "parts": [
+            "a) 2 + 3 ", { "blankIndex": 0, "answer": ">" }, " 5 − 1",
+            "\nb) 3 + 4 ", { "blankIndex": 1, "answer": "=" }, " 9 − 2",
+            "\nc) 7 − 2 ", { "blankIndex": 2, "answer": ">" }, " 6 − 3",
+            "\nd) 8 − 4 ", { "blankIndex": 3, "answer": "=" }, " 9 − 5"
+          ],
+          "explain": "a) 5 > 4; b) 7 = 7; c) 5 > 3; d) 4 = 4."
+        },
+        {
+          "id": "m1_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Từ ba số <strong>4, 2, 6</strong> và các dấu <strong>+, −, =</strong>, con hãy viết 4 phép tính thích hợp:",
+          "subPrompt": "Gợi ý: Viết 2 phép tính cộng và 2 phép tính trừ.",
+          "sampleAnswer": "4 + 2 = 6\n2 + 4 = 6\n6 − 4 = 2\n6 − 2 = 4",
+          "scoreSteps": [0, 0.25, 0.5, 0.75, 1]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ĐỀ SỐ 2 • Tách gộp số, Hình khối & Đúng/Sai",
+      "subtitle": "Trắc nghiệm (5 điểm) & Bài tập tổng hợp (5 điểm) • Chuẩn HK1 Toán 1 KNTT",
+      "questions": [
+        {
+          "id": "m2_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (5 điểm)",
+          "text": "Số <strong>6</strong> gồm <strong>4</strong> và mấy?",
+          "options": [
+            { "key": "A", "text": "0" },
+            { "key": "B", "text": "6" },
+            { "key": "C", "text": "2" },
+            { "key": "D", "text": "10" }
+          ],
+          "answer": "C",
+          "explain": "Vì 4 + 2 = 6 nên 6 gồm 4 và 2."
+        },
+        {
+          "id": "m2_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trong các số từ <strong>1 đến 10</strong>, số bé nhất là:",
+          "options": [
+            { "key": "A", "text": "0" },
+            { "key": "B", "text": "1" },
+            { "key": "C", "text": "3" },
+            { "key": "D", "text": "10" }
+          ],
+          "answer": "B",
+          "explain": "Đề bài hỏi trong các số từ 1 đến 10 (không tính 0), nên số bé nhất là 1."
+        },
+        {
+          "id": "m2_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Đồ vật nào sau đây có dạng <strong>khối lập phương</strong>?",
+          "options": [
+            { "key": "A", "text": "🧱 Viên gạch dài" },
+            { "key": "B", "text": "🧊 Khối rubik / con xúc xắc 6 mặt vuông bằng nhau" },
+            { "key": "C", "text": "🥫 Lon nước ngọt hình trụ" },
+            { "key": "D", "text": "⚽ Quả bóng tròn" }
+          ],
+          "answer": "B",
+          "explain": "Khối lập phương có 6 mặt đều là hình vuông bằng nhau như khối rubik hoặc xúc xắc."
+        },
+        {
+          "id": "m2_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Điền các số còn thiếu vào dãy: <strong>3, …, 5, …, 7, …, 9</strong>",
+          "options": [
+            { "key": "A", "text": "4, 8, 10" },
+            { "key": "B", "text": "4, 6, 8" },
+            { "key": "C", "text": "4, 5, 7" },
+            { "key": "D", "text": "5, 6, 7" }
+          ],
+          "answer": "B",
+          "explain": "Dãy số đếm tăng dần thêm 1: 3, 4, 5, 6, 7, 8, 9 → các số còn thiếu là 4, 6, 8."
+        },
+        {
+          "id": "m2_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quan sát hình vẽ bên dưới. Hình có tất cả bao nhiêu <strong>hình tam giác</strong>?",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 220 120\" class=\"w-52 h-auto\" role=\"img\" aria-label=\"Hình thang vuông chia thành 3 tam giác\"><polygon points=\"30,100 30,20 110,20 190,100\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"30\" y1=\"100\" x2=\"110\" y2=\"20\" stroke=\"#d97706\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"100\" stroke=\"#d97706\" stroke-width=\"2.5\"/></svg></div>",
+          "options": [
+            { "key": "A", "text": "2 hình tam giác" },
+            { "key": "B", "text": "3 hình tam giác" },
+            { "key": "C", "text": "4 hình tam giác" },
+            { "key": "D", "text": "5 hình tam giác" }
+          ],
+          "answer": "C",
+          "explain": "Có 3 hình tam giác nhỏ (trên-trái, dưới-trái, phải) + 1 hình tam giác ghép từ 2 tam giác dưới (dưới-trái + phải) = 4 hình tam giác."
+        },
+        {
+          "id": "m2_q6",
+          "num": 6,
+          "type": "tf",
+          "points": 1,
+          "section": "II. PHẦN BÀI TẬP & TỰ LUẬN (5 điểm)",
+          "text": "Chọn <strong>Đúng (Đ)</strong> hoặc <strong>Sai (S)</strong> cho mỗi phép tính sau:",
+          "items": [
+            { "id": "tf1", "text": "a) 2 + 1 + 2 = 4", "answer": "S" },
+            { "id": "tf2", "text": "b) 5 + 3 = 8", "answer": "Đ" },
+            { "id": "tf3", "text": "c) 6 + 3 = 9", "answer": "Đ" },
+            { "id": "tf4", "text": "d) 9 − 3 = 5", "answer": "S" }
+          ],
+          "explain": "2 + 1 + 2 = 5 (Sai); 5 + 3 = 8 (Đúng); 6 + 3 = 9 (Đúng); 9 − 3 = 6 (Sai)."
+        },
+        {
+          "id": "m2_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Tính nhẩm và điền số thích hợp vào chỗ trống:",
+          "wordBank": ["1", "2", "3", "5", "8", "9", "10"],
+          "parts": [
+            "a) 2 + 7 = ", { "blankIndex": 0, "answer": "9" },
+            "\nb) 3 + 7 = ", { "blankIndex": 1, "answer": "10" },
+            "\nc) 8 − 3 = ", { "blankIndex": 2, "answer": "5" },
+            "\nd) ", { "blankIndex": 3, "answer": "2" }, " + 7 = 9",
+            "\ne) 8 = ", { "blankIndex": 4, "answer": "3" }, " + 5",
+            "\ng) 9 + ", { "blankIndex": 5, "answer": "1" }, " = 10"
+          ],
+          "explain": "2+7=9; 3+7=10; 8−3=5; 2+7=9; 8=3+5; 9+1=10."
+        },
+        {
+          "id": "m2_q8",
+          "num": 8,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền dấu <strong>&gt;, &lt;, =</strong> vào chỗ trống:",
+          "wordBank": [">", "<", "="],
+          "parts": [
+            "a) 4 + 3 ", { "blankIndex": 0, "answer": ">" }, " 5",
+            "\nb) 8 ", { "blankIndex": 1, "answer": ">" }, " 9 − 6",
+            "\nc) 7 − 3 ", { "blankIndex": 2, "answer": "<" }, " 6",
+            "\nd) 10 − 7 ", { "blankIndex": 3, "answer": "=" }, " 0 + 3"
+          ],
+          "explain": "a) 7 > 5; b) 8 > 3; c) 4 < 6; d) 3 = 3."
+        },
+        {
+          "id": "m2_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Cho các số <strong>2, 6, 5, 7</strong>:<br/>a) Xếp theo thứ tự từ <strong>lớn đến bé</strong>.<br/>b) Lấy <strong>số lớn nhất cộng số bé nhất</strong>.",
+          "sampleAnswer": "a) Từ lớn đến bé: 7, 6, 5, 2.\nb) Số lớn nhất là 7, số bé nhất là 2 → 7 + 2 = 9.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ĐỀ SỐ 3 • Đếm hình vuông, Nối phép tính & Điền dấu",
+      "subtitle": "Trắc nghiệm (5 điểm) & Bài tập tổng hợp (5 điểm) • Chuẩn HK1 Toán 1 KNTT",
+      "questions": [
+        {
+          "id": "m3_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (5 điểm)",
+          "text": "Số <strong>7</strong> được viết bằng chữ là:",
+          "options": [
+            { "key": "A", "text": "bảy" },
+            { "key": "B", "text": "bải" },
+            { "key": "C", "text": "bẩy" },
+            { "key": "D", "text": "bẫy" }
+          ],
+          "answer": "A",
+          "explain": "Số 7 viết đúng chính tả là \"bảy\"."
+        },
+        {
+          "id": "m3_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Từ số <strong>0 đến số 9</strong> có tất cả bao nhiêu số?",
+          "options": [
+            { "key": "A", "text": "8 số" },
+            { "key": "B", "text": "9 số" },
+            { "key": "C", "text": "10 số" },
+            { "key": "D", "text": "11 số" }
+          ],
+          "answer": "C",
+          "explain": "Các số có một chữ số là: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 → có tất cả 10 số."
+        },
+        {
+          "id": "m3_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Phép tính nào có kết quả bằng <strong>7</strong>?",
+          "options": [
+            { "key": "A", "text": "5 + 1" },
+            { "key": "B", "text": "4 + 2 + 1" },
+            { "key": "C", "text": "1 + 1 + 2" },
+            { "key": "D", "text": "8 − 2" }
+          ],
+          "answer": "B",
+          "explain": "4 + 2 + 1 = 6 + 1 = 7 (các đáp án khác lần lượt là 6, 4, 6)."
+        },
+        {
+          "id": "m3_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Hình vẽ bên dưới có tất cả bao nhiêu <strong>hình vuông</strong>?",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 140 140\" class=\"w-36 h-auto\" role=\"img\" aria-label=\"Lưới vuông 2x2\"><rect x=\"15\" y=\"15\" width=\"110\" height=\"110\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"3\"/><line x1=\"70\" y1=\"15\" x2=\"70\" y2=\"125\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"15\" y1=\"70\" x2=\"125\" y2=\"70\" stroke=\"#0284c7\" stroke-width=\"2.5\"/></svg></div>",
+          "options": [
+            { "key": "A", "text": "3 hình vuông" },
+            { "key": "B", "text": "4 hình vuông" },
+            { "key": "C", "text": "5 hình vuông" },
+            { "key": "D", "text": "6 hình vuông" }
+          ],
+          "answer": "C",
+          "explain": "Có 4 hình vuông nhỏ bên trong + 1 hình vuông lớn ngoài cùng = 5 hình vuông."
+        },
+        {
+          "id": "m3_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trên hồ có 4 con vịt ở bên trái và 3 con vịt ở bên phải. Phép tính tìm tổng số vịt là:",
+          "mediaHtml": "<div class=\"flex flex-wrap items-center justify-center gap-4 p-4 bg-sky-50 rounded-2xl border border-sky-200 text-3xl\"><span>🦆 🦆 🦆 🦆</span><span class=\"text-sky-400 font-black\">|</span><span>🦆 🦆 🦆</span></div>",
+          "options": [
+            { "key": "A", "text": "4 − 3 = 1" },
+            { "key": "B", "text": "4 + 3 = 7" },
+            { "key": "C", "text": "7 − 3 = 4" },
+            { "key": "D", "text": "3 + 3 = 6" }
+          ],
+          "answer": "B",
+          "explain": "Gộp 4 con vịt và 3 con vịt lại ta có phép cộng: 4 + 3 = 7 (con vịt)."
+        },
+        {
+          "id": "m3_q6",
+          "num": 6,
+          "type": "match",
+          "points": 1,
+          "section": "II. PHẦN BÀI TẬP & TỰ LUẬN (5 điểm)",
+          "text": "Nối mỗi phép tính ở cột trái với kết quả đúng ở cột phải:",
+          "leftItems": [
+            { "id": "l1", "label": "8 + 2" },
+            { "id": "l2", "label": "7 − 1" },
+            { "id": "l3", "label": "5 + 3" },
+            { "id": "l4", "label": "3 + 6" }
+          ],
+          "rightItems": [
+            { "id": "r6", "label": "6" },
+            { "id": "r10", "label": "10" },
+            { "id": "r9", "label": "9" },
+            { "id": "r8", "label": "8" }
+          ],
+          "answer": {
+            "l1": "r10",
+            "l2": "r6",
+            "l3": "r8",
+            "l4": "r9"
+          },
+          "explain": "8 + 2 = 10; 7 − 1 = 6; 5 + 3 = 8; 3 + 6 = 9."
+        },
+        {
+          "id": "m3_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền dấu <strong>+</strong> hoặc <strong>−</strong> thích hợp vào chỗ trống:",
+          "wordBank": ["+", "−"],
+          "parts": [
+            "a) 5 ", { "blankIndex": 0, "answer": "+" }, " 1 = 6",
+            "\nb) 7 = 5 ", { "blankIndex": 1, "answer": "+" }, " 2",
+            "\nc) 2 = 6 ", { "blankIndex": 2, "answer": "−" }, " 4",
+            "\nd) 4 ", { "blankIndex": 3, "answer": "+" }, " 2 = 6"
+          ],
+          "explain": "5 + 1 = 6; 5 + 2 = 7; 6 − 4 = 2; 4 + 2 = 6."
+        },
+        {
+          "id": "m3_q8",
+          "num": 8,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Tính nhẩm theo chuỗi và điền số thích hợp: <strong>4 → (−2) → □ → (+3) → □ → (−4) → □ → (+6) → □</strong>",
+          "wordBank": ["1", "2", "5", "7", "8"],
+          "parts": [
+            "4 − 2 = ", { "blankIndex": 0, "answer": "2" },
+            " → + 3 = ", { "blankIndex": 1, "answer": "5" },
+            " → − 4 = ", { "blankIndex": 2, "answer": "1" },
+            " → + 6 = ", { "blankIndex": 3, "answer": "7" }
+          ],
+          "explain": "4 − 2 = 2; 2 + 3 = 5; 5 − 4 = 1; 1 + 6 = 7."
+        },
+        {
+          "id": "m3_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Em hãy viết <strong>4 phép tính khác nhau</strong> (cộng hoặc trừ) đều có kết quả bằng <strong>7</strong>:",
+          "sampleAnswer": "Ví dụ: 5 + 2 = 7; 4 + 3 = 7; 10 − 3 = 7; 9 − 2 = 7 (chấp nhận mọi phép tính cộng/trừ đúng có kết quả bằng 7).",
+          "scoreSteps": [0, 0.25, 0.5, 0.75, 1]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ĐỀ SỐ 4 • Quy luật hình, So sánh nâng cao & Dãy số",
+      "subtitle": "Trắc nghiệm (5 điểm) & Bài tập tổng hợp (5 điểm) • Chuẩn HK1 Toán 1 KNTT",
+      "questions": [
+        {
+          "id": "m4_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (5 điểm)",
+          "text": "Số bé nhất trong các số <strong>3, 7, 1, 9</strong> là:",
+          "options": [
+            { "key": "A", "text": "1" },
+            { "key": "B", "text": "3" },
+            { "key": "C", "text": "7" },
+            { "key": "D", "text": "9" }
+          ],
+          "answer": "A",
+          "explain": "1 < 3 < 7 < 9 nên số bé nhất là 1."
+        },
+        {
+          "id": "m4_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Cho phép tính <strong>4 + □ = 4</strong>. Số thích hợp điền vào ô trống là:",
+          "options": [
+            { "key": "A", "text": "8" },
+            { "key": "B", "text": "7" },
+            { "key": "C", "text": "4" },
+            { "key": "D", "text": "0" }
+          ],
+          "answer": "D",
+          "explain": "Bất kỳ số nào cộng với 0 cũng bằng chính nó: 4 + 0 = 4."
+        },
+        {
+          "id": "m4_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Có bao nhiêu số có thể điền vào dấu hỏi chấm: <strong>6 + 4 &gt; ? &gt; 8 − 3</strong>?",
+          "options": [
+            { "key": "A", "text": "1 số" },
+            { "key": "B", "text": "2 số" },
+            { "key": "C", "text": "3 số" },
+            { "key": "D", "text": "4 số" }
+          ],
+          "answer": "D",
+          "explain": "6 + 4 = 10 và 8 − 3 = 5. Các số lớn hơn 5 và bé hơn 10 là: 6, 7, 8, 9 → có 4 số."
+        },
+        {
+          "id": "m4_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Quan sát dãy hình theo quy luật dưới đây. Hình thích hợp đặt vào dấu <strong>?</strong> là hình nào?",
+          "mediaHtml": "<div class=\"flex flex-wrap items-center justify-center gap-2 p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 420 56\" class=\"w-full max-w-md h-auto\" role=\"img\" aria-label=\"Dãy hình vuông vàng, chữ nhật hồng, tròn xanh, tam giác tím lặp lại\"><rect x=\"4\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\"/><rect x=\"46\" y=\"14\" width=\"46\" height=\"26\" fill=\"#f9a8d4\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"27\" r=\"16\" fill=\"#7dd3fc\" stroke=\"#0284c7\" stroke-width=\"2\"/><polygon points=\"158,10 140,44 176,44\" fill=\"#c4b5fd\" stroke=\"#7c3aed\" stroke-width=\"2\"/><rect x=\"190\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\"/><rect x=\"232\" y=\"14\" width=\"46\" height=\"26\" fill=\"#f9a8d4\" stroke=\"#db2777\" stroke-width=\"2\"/><circle cx=\"302\" cy=\"27\" r=\"16\" fill=\"#7dd3fc\" stroke=\"#0284c7\" stroke-width=\"2\"/><polygon points=\"344,10 326,44 362,44\" fill=\"#c4b5fd\" stroke=\"#7c3aed\" stroke-width=\"2\"/><rect x=\"374\" y=\"10\" width=\"36\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"392\" y=\"34\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"900\" fill=\"#334155\">?</text></svg></div>",
+          "options": [
+            { "key": "A", "text": "🟨 Hình vuông vàng" },
+            { "key": "B", "text": "▬ Hình chữ nhật hồng" },
+            { "key": "C", "text": "🔵 Hình tròn xanh" },
+            { "key": "D", "text": "🔺 Hình tam giác tím" }
+          ],
+          "answer": "A",
+          "explain": "Nhóm 4 hình lặp lại: Vuông → Chữ nhật → Tròn → Tam giác. Sau hình tam giác lại bắt đầu bằng Hình vuông vàng."
+        },
+        {
+          "id": "m4_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Số liền sau của <strong>7</strong> là số nào?",
+          "options": [
+            { "key": "A", "text": "5" },
+            { "key": "B", "text": "6" },
+            { "key": "C", "text": "7" },
+            { "key": "D", "text": "8" }
+          ],
+          "answer": "D",
+          "explain": "Đếm thêm 1 sau số 7 là số 8."
+        },
+        {
+          "id": "m4_q6",
+          "num": 6,
+          "type": "order",
+          "points": 1,
+          "section": "II. PHẦN BÀI TẬP & TỰ LUẬN (5 điểm)",
+          "text": "Sắp xếp các số <strong>0, 8, 2, 3, 6</strong> theo thứ tự <strong>từ bé đến lớn</strong>:",
+          "items": [
+            { "id": "o8", "text": "Số 8", "answer": "5" },
+            { "id": "o2", "text": "Số 2", "answer": "2" },
+            { "id": "o0", "text": "Số 0", "answer": "1" },
+            { "id": "o6", "text": "Số 6", "answer": "4" },
+            { "id": "o3", "text": "Số 3", "answer": "3" }
+          ],
+          "explain": "Thứ tự từ bé đến lớn là: 0, 2, 3, 6, 8."
+        },
+        {
+          "id": "m4_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền số còn thiếu vào các dãy số sau:",
+          "wordBank": ["0", "2", "4", "6", "7", "9"],
+          "parts": [
+            "a) Dãy số chẵn: 0, 2, ", { "blankIndex": 0, "answer": "4" }, ", 6, 8",
+            "\nb) Dãy số lẻ: 1, 3, 5, ", { "blankIndex": 1, "answer": "7" }, ", ", { "blankIndex": 2, "answer": "9" },
+            "\nc) Đếm lùi: 10, 8, ", { "blankIndex": 3, "answer": "6" }, ", 4, ", { "blankIndex": 4, "answer": "2" }, ", ", { "blankIndex": 5, "answer": "0" }
+          ],
+          "explain": "Dãy chẵn: 0, 2, 4, 6, 8; Dãy lẻ: 1, 3, 5, 7, 9; Đếm lùi cách 2: 10, 8, 6, 4, 2, 0."
+        },
+        {
+          "id": "m4_q8",
+          "num": 8,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Tính kết quả các phép tính có 2 bước sau:",
+          "wordBank": ["2", "3", "4", "6", "8", "10"],
+          "parts": [
+            "a) 9 − 4 + 3 = ", { "blankIndex": 0, "answer": "8" },
+            "\nb) 8 + 2 − 6 = ", { "blankIndex": 1, "answer": "4" },
+            "\nc) 9 − 6 + 0 = ", { "blankIndex": 2, "answer": "3" },
+            "\nd) 7 + 3 − 4 = ", { "blankIndex": 3, "answer": "6" }
+          ],
+          "explain": "9−4+3 = 5+3 = 8; 8+2−6 = 10−6 = 4; 9−6+0 = 3; 7+3−4 = 10−4 = 6."
+        },
+        {
+          "id": "m4_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Trên cành cây có <strong>6 quả cam</strong>, gió thổi làm <strong>rụng xuống 2 quả</strong>. Em hãy viết phép tính tìm số quả cam còn lại trên cành và trả lời:",
+          "sampleAnswer": "Phép tính: 6 − 2 = 4.\nTrả lời: Trên cành còn lại 4 quả cam.",
+          "scoreSteps": [0, 0.5, 1]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ĐỀ SỐ 5 • Tổng hợp ôn thi cuối HK1 (Bài toán thêm/bớt & Hình học)",
+      "subtitle": "Trắc nghiệm (5 điểm) & Bài tập tổng hợp (5 điểm) • Chuẩn HK1 Toán 1 KNTT",
+      "questions": [
+        {
+          "id": "m5_q1",
+          "num": 1,
+          "type": "mcq",
+          "points": 1,
+          "section": "I. PHẦN TRẮC NGHIỆM (5 điểm)",
+          "text": "Trong lọ đã có <strong>3 bông hoa 🌻🌻🌻</strong>. Cần thêm mấy bông hoa nữa để có <strong>8 bông hoa</strong>?",
+          "options": [
+            { "key": "A", "text": "3 bông hoa" },
+            { "key": "B", "text": "4 bông hoa" },
+            { "key": "C", "text": "5 bông hoa" },
+            { "key": "D", "text": "6 bông hoa" }
+          ],
+          "answer": "C",
+          "explain": "Vì 3 + 5 = 8 nên cần thêm 5 bông hoa nữa."
+        },
+        {
+          "id": "m5_q2",
+          "num": 2,
+          "type": "mcq",
+          "points": 1,
+          "text": "Trên đĩa có <strong>4 cái bánh 🧁🧁🧁🧁</strong>. Để có <strong>8 cái bánh</strong>, cần thêm:",
+          "options": [
+            { "key": "A", "text": "3 cái bánh" },
+            { "key": "B", "text": "4 cái bánh" },
+            { "key": "C", "text": "5 cái bánh" },
+            { "key": "D", "text": "6 cái bánh" }
+          ],
+          "answer": "B",
+          "explain": "4 + 4 = 8 nên cần thêm 4 cái bánh."
+        },
+        {
+          "id": "m5_q3",
+          "num": 3,
+          "type": "mcq",
+          "points": 1,
+          "text": "Hộp quà hình chữ nhật dài (hộp bánh quy, hộp bút) có dạng hình khối nào?",
+          "options": [
+            { "key": "A", "text": "Hình vuông" },
+            { "key": "B", "text": "Hình tròn" },
+            { "key": "C", "text": "Khối lập phương" },
+            { "key": "D", "text": "Khối hộp chữ nhật" }
+          ],
+          "answer": "D",
+          "explain": "Hộp quà dài có các mặt là hình chữ nhật là khối hộp chữ nhật."
+        },
+        {
+          "id": "m5_q4",
+          "num": 4,
+          "type": "mcq",
+          "points": 1,
+          "text": "Kết quả của phép tính <strong>4 + 3</strong> lớn hơn số nào sau đây?",
+          "options": [
+            { "key": "A", "text": "5" },
+            { "key": "B", "text": "7" },
+            { "key": "C", "text": "8" },
+            { "key": "D", "text": "9" }
+          ],
+          "answer": "A",
+          "explain": "4 + 3 = 7. Trong các đáp án, 7 chỉ lớn hơn 5."
+        },
+        {
+          "id": "m5_q5",
+          "num": 5,
+          "type": "mcq",
+          "points": 1,
+          "text": "Có <strong>4 con rùa 🐢🐢🐢🐢</strong> và <strong>2 ngôi sao ⭐⭐</strong>. Cần thêm <strong>ít nhất mấy ngôi sao</strong> để số rùa <em>ít hơn</em> số ngôi sao?",
+          "options": [
+            { "key": "A", "text": "1 ngôi sao" },
+            { "key": "B", "text": "2 ngôi sao" },
+            { "key": "C", "text": "3 ngôi sao" },
+            { "key": "D", "text": "0 ngôi sao" }
+          ],
+          "answer": "C",
+          "explain": "Để số ngôi sao nhiều hơn 4 thì cần ít nhất 5 ngôi sao. Đã có 2 nên cần thêm ít nhất 5 − 2 = 3 ngôi sao."
+        },
+        {
+          "id": "m5_q6",
+          "num": 6,
+          "type": "fill",
+          "points": 1.5,
+          "section": "II. PHẦN BÀI TẬP & TỰ LUẬN (5 điểm)",
+          "text": "Quan sát chiếc xe tải ghép từ các hình dưới đây và điền số thích hợp:",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 260 130\" class=\"w-64 h-auto\" role=\"img\" aria-label=\"Xe tải gồm 1 hình chữ nhật đứng đỏ, 1 hình vuông vàng cửa kính, 1 hình chữ nhật ngang xanh lá, 2 hình tam giác xanh đậm trên thùng, 2 bánh xe hình tròn\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"65\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"2\"/><rect x=\"42\" y=\"38\" width=\"24\" height=\"24\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\"/><rect x=\"75\" y=\"52\" width=\"135\" height=\"38\" fill=\"#84cc16\" stroke=\"#4d7c0f\" stroke-width=\"2\"/><polygon points=\"108,22 82,52 134,52\" fill=\"#1e3a8a\"/><polygon points=\"168,22 142,52 194,52\" fill=\"#1e3a8a\"/><circle cx=\"62\" cy=\"100\" r=\"16\" fill=\"#1e293b\"/><circle cx=\"62\" cy=\"100\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"168\" cy=\"100\" r=\"16\" fill=\"#1e293b\"/><circle cx=\"168\" cy=\"100\" r=\"7\" fill=\"#38bdf8\"/></svg></div>",
+          "wordBank": ["1", "2", "3", "4"],
+          "parts": [
+            "a) Số hình tam giác màu xanh đậm: ", { "blankIndex": 0, "answer": "2" }, " hình",
+            "\nb) Số hình vuông cửa kính màu vàng: ", { "blankIndex": 1, "answer": "1" }, " hình",
+            "\nc) Số hình chữ nhật (đầu xe đỏ + thùng xe xanh lá): ", { "blankIndex": 2, "answer": "2" }, " hình"
+          ],
+          "explain": "Trên thùng có 2 hình tam giác, cửa kính là 1 hình vuông, đầu xe đỏ và thùng xe xanh lá là 2 hình chữ nhật."
+        },
+        {
+          "id": "m5_q7",
+          "num": 7,
+          "type": "fill",
+          "points": 1.5,
+          "text": "Điền <strong>nhiều hơn</strong>, <strong>ít hơn</strong> hoặc <strong>bằng</strong> vào chỗ trống cho hình ngôi nhà dưới đây:",
+          "mediaHtml": "<div class=\"flex justify-center p-4 bg-slate-50 rounded-2xl border border-slate-200\"><svg viewBox=\"0 0 240 120\" class=\"w-60 h-auto\" role=\"img\" aria-label=\"Ngôi nhà có 5 hình tam giác mái, 3 hình vuông thân nhà và 2 hình tròn cửa sổ\"><polygon points=\"20,58 45,18 70,58\" fill=\"#f87171\" stroke=\"#475569\" stroke-width=\"1.5\"/><polygon points=\"45,18 70,58 95,18\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.5\"/><polygon points=\"70,58 95,18 120,58\" fill=\"#fb923c\" stroke=\"#475569\" stroke-width=\"1.5\"/><polygon points=\"95,18 120,58 145,18\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.5\"/><polygon points=\"120,58 145,18 170,58\" fill=\"#f87171\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"58\" width=\"42\" height=\"42\" fill=\"#38bdf8\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"87\" y=\"58\" width=\"42\" height=\"42\" fill=\"#86efac\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"129\" y=\"58\" width=\"42\" height=\"42\" fill=\"#38bdf8\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"79\" r=\"10\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"79\" r=\"10\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.5\"/></svg></div>",
+          "wordBank": ["nhiều hơn", "ít hơn", "bằng"],
+          "parts": [
+            "a) Số hình tam giác (5 hình) ", { "blankIndex": 0, "answer": "nhiều hơn" }, " số hình vuông (3 hình).",
+            "\nb) Số hình tròn (2 hình) ", { "blankIndex": 1, "answer": "ít hơn" }, " số hình vuông (3 hình)."
+          ],
+          "explain": "5 > 3 nên số hình tam giác nhiều hơn số hình vuông; 2 < 3 nên số hình tròn ít hơn số hình vuông."
+        },
+        {
+          "id": "m5_q8",
+          "num": 8,
+          "type": "fill",
+          "points": 1,
+          "text": "Điền số thích hợp vào chỗ trống:",
+          "wordBank": ["3", "4", "6", "7", "8", "9"],
+          "parts": [
+            "a) 3 + 6 = ", { "blankIndex": 0, "answer": "9" },
+            "\nb) 10 − 3 = ", { "blankIndex": 1, "answer": "7" },
+            "\nc) ", { "blankIndex": 2, "answer": "3" }, " + 2 = 5",
+            "\nd) 8 − ", { "blankIndex": 3, "answer": "4" }, " = 4"
+          ],
+          "explain": "3+6=9; 10−3=7; 3+2=5; 8−4=4."
+        },
+        {
+          "id": "m5_q9",
+          "num": 9,
+          "type": "essay",
+          "points": 1,
+          "text": "Từ ba số <strong>6, 3, 9</strong> và các dấu <strong>+, −, =</strong>, con hãy viết 4 phép tính thích hợp:",
+          "sampleAnswer": "6 + 3 = 9\n3 + 6 = 9\n9 − 6 = 3\n9 − 3 = 6",
+          "scoreSteps": [0, 0.25, 0.5, 0.75, 1]
+        }
+      ]
+    }
+  ]
+}
