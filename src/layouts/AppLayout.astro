@@ -21,6 +21,11 @@ const {
 } = Astro.props;
 
 const fullTitle = title === 'Học Cùng Con' ? title : `${title} · Học Cùng Con`;
+const initialGrade = Astro.url.pathname.startsWith('/lop-1')
+  ? 'lop-1'
+  : Astro.url.pathname.startsWith('/lop-3')
+    ? 'lop-3'
+    : undefined;
 ---
 
 <!doctype html>
@@ -53,7 +58,7 @@ const fullTitle = title === 'Học Cùng Con' ? title : `${title} · Học Cùng
           </div>
         </a>
 
-        <TopBarControls client:load transition:persist="top-bar-controls" />
+        <TopBarControls client:load initialGrade={initialGrade} transition:persist="top-bar-controls" />
       </div>
 
       {breadcrumbs.length > 0 && (
