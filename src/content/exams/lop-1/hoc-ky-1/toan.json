@@ -248,7 +248,7 @@
             { "id": "tf3", "text": "c) 6 + 3 = 9", "answer": "Đ" },
             { "id": "tf4", "text": "d) 9 − 3 = 5", "answer": "S" }
           ],
-          "explain": "2 + 1 + 2 = 5 (Sai); 5 + 3 = 8 (Đúng); 6 + 3 = 9 (Đúng); 9 − 3 = 6 (Sai)."
+          "explain": "a) 2 + 1 + 2 = 4 là Sai (đúng phải bằng 5); b) 5 + 3 = 8 là Đúng; c) 6 + 3 = 9 là Đúng; d) 9 − 3 = 5 là Sai (đúng phải bằng 6)."
         },
         {
           "id": "m2_q7",

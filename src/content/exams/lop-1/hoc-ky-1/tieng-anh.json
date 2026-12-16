@@ -113,10 +113,10 @@
           "items": [
             { "id": "t1", "text": "🚲 — I have a ball.", "answer": "S" },
             { "id": "t2", "text": "🎒 — This is my bag.", "answer": "Đ" },
-            { "id": "t3", "text": "🪑 — This is a desk.", "answer": "Đ" },
+            { "id": "t3", "text": "🚪 — This is a door.", "answer": "Đ" },
             { "id": "t4", "text": "🐱 — This is a dog.", "answer": "S" }
           ],
-          "explain": "🚲 là bike (không phải ball); 🎒 là bag (Đ); 🪑 là desk (Đ); 🐱 là cat (không phải dog)."
+          "explain": "🚲 là bike (không phải ball → Sai); 🎒 là bag (Đúng); 🚪 là door (Đúng); 🐱 là cat (không phải dog → Sai)."
         },
         {
           "id": "e1_q7",
@@ -512,12 +512,12 @@
           "text": "Chọn từ có <strong>âm đầu khác</strong> với các từ còn lại:",
           "options": [
             { "key": "A", "text": "🐟 fish" },
-            { "key": "B", "text": "🪑 desk" },
+            { "key": "B", "text": "🚪 door" },
             { "key": "C", "text": "🐶 dog" },
             { "key": "D", "text": "🦆 duck" }
           ],
           "answer": "A",
-          "explain": "desk, dog, duck đều bắt đầu bằng chữ d; chỉ có \"fish\" bắt đầu bằng chữ f."
+          "explain": "door, dog, duck đều bắt đầu bằng chữ d; chỉ có \"fish\" bắt đầu bằng chữ f."
         },
         {
           "id": "e4_q5",

@@ -49,12 +49,16 @@ export async function downloadOfflineUrls(
     while (index < total) {
       if (signal?.aborted) return;
       const current = urls[index++];
+      const isImmutable = current.startsWith('/audio/') || current.startsWith('/_astro/');
       try {
-        const existing = await cache.match(current);
+        const existing = isImmutable ? await cache.match(current) : undefined;
         if (existing) {
           ok++;
         } else {
-          const res = await fetch(current, { signal });
+          const res = await fetch(current, {
+            signal,
+            cache: isImmutable ? 'default' : 'no-cache',
+          });
           if (res.ok) {
             await cache.put(current, res);
             ok++;

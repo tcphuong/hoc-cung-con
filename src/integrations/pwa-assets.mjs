@@ -168,8 +168,14 @@ self.addEventListener('fetch', (event) => {
       fetch(req)
         .then((res) => {
           if (res.ok) {
-            const copy = res.clone();
-            caches.open(PAGES_CACHE).then((c) => c.put(req, copy));
+            const copyForPages = res.clone();
+            const copyForPack = res.clone();
+            caches.open(PAGES_CACHE).then((c) => c.put(req, copyForPages));
+            caches.open(OFFLINE_PACKS_CACHE).then((c) =>
+              c.match(req).then((hit) => {
+                if (hit) return c.put(req, copyForPack);
+              })
+            );
           }
           return res;
         })

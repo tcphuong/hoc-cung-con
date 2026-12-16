@@ -246,7 +246,7 @@ export default function OfflineManager() {
                       onClick={() => startDownload(grade)}
                       class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-xs font-bold shadow-xs cursor-pointer"
                     >
-                      ⬇️ Tải học Offline
+                      {stat && stat.cached > 0 ? '🔄 Cập nhật gói Offline' : '⬇️ Tải học Offline'}
                     </button>
                   )}
                   <button
