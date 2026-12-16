@@ -485,7 +485,7 @@
           "num": 3,
           "type": "mcq",
           "points": 1,
-          "text": "Có bao nhiêu số có thể điền vào dấu hỏi chấm: <strong>6 + 4 &gt; ? &gt; 8 − 3</strong>?",
+          "text": "Có bao nhiêu <strong>số tự nhiên</strong> có thể điền vào dấu hỏi chấm: <strong>6 + 4 &gt; ? &gt; 8 − 3</strong>?",
           "options": [
             { "key": "A", "text": "1 số" },
             { "key": "B", "text": "2 số" },
@@ -493,7 +493,7 @@
             { "key": "D", "text": "4 số" }
           ],
           "answer": "D",
-          "explain": "6 + 4 = 10 và 8 − 3 = 5. Các số lớn hơn 5 và bé hơn 10 là: 6, 7, 8, 9 → có 4 số."
+          "explain": "6 + 4 = 10 và 8 − 3 = 5. Các số tự nhiên lớn hơn 5 và bé hơn 10 là: 6, 7, 8, 9 → có 4 số."
         },
         {
           "id": "m4_q4",

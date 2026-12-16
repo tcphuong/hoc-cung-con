@@ -260,11 +260,11 @@
           "text": "Look, read and tick Đúng (Đ) or Sai (S):",
           "items": [
             { "id": "t1", "text": "🍗 — I like chips.", "answer": "S" },
-            { "id": "t2", "text": "🌸 — There's a garden.", "answer": "Đ" },
+            { "id": "t2", "text": "🐐 — There's a goat.", "answer": "Đ" },
             { "id": "t3", "text": "🙂 (chỉ vào đầu) — Touch your hand.", "answer": "S" },
             { "id": "t4", "text": "🔔 — It's a bell.", "answer": "Đ" }
           ],
-          "explain": "🍗 là chicken (không phải chips); 🌸 là garden (Đ); đầu là head (không phải hand); 🔔 là bell (Đ)."
+          "explain": "🍗 là chicken (không phải chips → Sai); 🐐 là goat (Đúng); đầu là head (không phải hand → Sai); 🔔 là bell (Đúng)."
         },
         {
           "id": "e2_q7",
@@ -382,7 +382,7 @@
             "a) 📖 b", { "blankIndex": 0, "answer": "o" }, "ok (quyển sách)",
             "\nb) 🎒 b", { "blankIndex": 1, "answer": "a" }, "g (cặp sách)",
             "\nc) 🥛 m", { "blankIndex": 2, "answer": "i" }, "lk (sữa)",
-            "\nd) ✏️ p", { "blankIndex": 3, "answer": "e" }, "n (bút mực)",
+            "\nd) 🖊️ p", { "blankIndex": 3, "answer": "e" }, "n (bút mực)",
             "\ne) ☕ c", { "blankIndex": 4, "answer": "u" }, "p (cái cốc)",
             "\ng) 🐴 h", { "blankIndex": 5, "answer": "o" }, "rse (con ngựa)"
           ],
@@ -573,7 +573,7 @@
           "points": 1,
           "section": "III. SPEAKING (1 điểm)",
           "text": "Ba/mẹ hỏi bé trả lời bằng tiếng Anh:<br/>1. <em>Do you have a book?</em><br/>2. <em>What food do you like? (chicken / fish / chips / cake / milk)</em>",
-          "sampleAnswer": "1. Yes, I do. (hoặc I have a book.)\n2. I like chicken / milk / cake...",
+          "sampleAnswer": "1. Yes, I do. (hoặc I have a book.) / No, I don't. (chấp nhận cả câu trả lời có hoặc không theo thực tế của bé).\n2. I like chicken / milk / cake...",
           "scoreSteps": [0, 0.5, 1]
         }
       ]

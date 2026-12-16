@@ -23,7 +23,7 @@
           "points": 1,
           "section": "I. ĐỌC HIỂU VĂN BẢN (3 điểm)",
           "text": "Đọc thầm đoạn văn <strong>Cánh diều</strong> và cho biết: Bố làm cho Tuấn cái gì?",
-          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">🪁 Cánh diều</div><p class=\"text-base sm:text-lg font-medium\">Chiều hè, bố làm cho Tuấn một cánh diều. Diều có cái đuôi dài, màu xanh biếc. Gió thổi, cánh diều bay lên cao, cao mãi. Tuấn reo lên vui sướng.</p></div>",
+          "mediaHtml": "<div class=\"p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 text-slate-800 leading-relaxed\"><div class=\"font-display text-lg font-black text-rose-700 text-center mb-2\">🪁 Cánh diều</div><p class=\"text-base sm:text-lg font-medium\">Chiều hè, bố làm cho Tuấn một cánh diều. Đuôi diều dài và có màu xanh biếc. Gió thổi, cánh diều bay lên cao, cao mãi. Tuấn reo lên vui sướng.</p></div>",
           "options": [
             { "key": "A", "text": "Một cánh diều." },
             { "key": "B", "text": "Một quả bóng." },
@@ -37,14 +37,14 @@
           "num": 2,
           "type": "mcq",
           "points": 1,
-          "text": "Cánh diều của Tuấn có màu gì?",
+          "text": "Đuôi cánh diều có màu gì?",
           "options": [
             { "key": "A", "text": "Màu đỏ thắm." },
             { "key": "B", "text": "Màu vàng tươi." },
             { "key": "C", "text": "Màu xanh biếc." }
           ],
           "answer": "C",
-          "explain": "Trong bài viết: \"Diều có cái đuôi dài, màu xanh biếc.\""
+          "explain": "Trong bài viết: \"Đuôi diều dài và có màu xanh biếc.\""
         },
         {
           "id": "tv1_q3",
@@ -137,15 +137,15 @@
           ],
           "rightItems": [
             { "id": "r1", "label": "nằm sưởi nắng." },
-            { "id": "r2", "label": "bay lên cao." },
-            { "id": "r3", "label": "bay lượn trên bầu trời." }
+            { "id": "r2", "label": "được bố làm cho Tuấn." },
+            { "id": "r3", "label": "là một loài chim." }
           ],
           "answer": {
             "l1": "r2",
             "l2": "r1",
             "l3": "r3"
           },
-          "explain": "Cánh diều bay lên cao. Chú mèo nằm sưởi nắng. Chim én bay lượn trên bầu trời."
+          "explain": "Cánh diều được bố làm cho Tuấn. Chú mèo nằm sưởi nắng. Chim én là một loài chim."
         },
         {
           "id": "tv1_q9",
