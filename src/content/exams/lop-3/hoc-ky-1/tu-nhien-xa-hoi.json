@@ -104,32 +104,32 @@
         {
           "id": "tn1_q4",
           "num": 4,
-          "type": "order",
+          "type": "tf",
           "points": 1,
-          "text": "Sắp xếp trình tự các bước xử lí an toàn khi nhà bị cháy có nhiều khói (1 → 4):",
+          "text": "Chọn Đúng (Đ) cho việc NÊN LÀM, Sai (S) cho việc KHÔNG NÊN LÀM khi nhà bị cháy có nhiều khói:",
           "items": [
             {
               "id": "a",
-              "text": "Gọi to báo người lớn xung quanh hoặc gọi 114 khi ra nơi an toàn.",
-              "answer": "4"
+              "text": "Báo ngay cho người lớn hoặc gọi 114 khi đã thoát ra nơi an toàn.",
+              "answer": "Đ"
             },
             {
               "id": "b",
-              "text": "Bình tĩnh, không trốn trong gầm giường hay tủ quần áo.",
-              "answer": "1"
+              "text": "Chui vào gầm giường hoặc tủ quần áo để trốn khói.",
+              "answer": "S"
             },
             {
               "id": "c",
-              "text": "Cúi thấp người hoặc bò sát mặt sàn theo lối thoát hiểm ra ngoài.",
-              "answer": "3"
+              "text": "Cúi thấp người hoặc bò sát mặt sàn, di chuyển nhanh theo lối thoát an toàn (dùng khăn ẩm che mũi, miệng nếu có sẵn ngay gần đó).",
+              "answer": "Đ"
             },
             {
               "id": "d",
-              "text": "Dùng khăn ẩm che mũi, miệng để hạn chế hít phải khói độc.",
-              "answer": "2"
+              "text": "Cố đi tìm khăn ướt bằng được trước khi chạy thoát ra ngoài.",
+              "answer": "S"
             }
           ],
-          "explain": "Bình tĩnh (1) → Che mũi miệng bằng khăn ẩm (2) → Cúi thấp theo lối thoát hiểm (3) → Báo người lớn / gọi 114 (4)."
+          "explain": "Khi nhà bị cháy có nhiều khói: tuyệt đối không trốn trong gầm giường/tủ và không cố đi tìm khăn trước khi thoát; hãy cúi thấp người thoát nhanh theo lối an toàn (dùng khăn ẩm nếu có sẵn ngay gần đó), rồi báo người lớn hoặc gọi 114 khi đã ở nơi an toàn."
         },
         {
           "id": "tn1_q5",
@@ -940,7 +940,7 @@
             },
             {
               "id": "d",
-              "label": "d. Thừa Thiên Huế"
+              "label": "d. Thành phố Huế"
             }
           ],
           "answer": {
@@ -949,7 +949,7 @@
             "3": "d",
             "4": "b"
           },
-          "explain": "1-c (Hà Nội), 2-a (Quảng Ninh), 3-d (Huế), 4-b (TP.HCM)."
+          "explain": "1-c (Thủ đô Hà Nội), 2-a (Quảng Ninh), 3-d (Thành phố Huế — trực thuộc trung ương từ 01/01/2025 theo Nghị quyết 175/2024/QH15), 4-b (Thành phố Hồ Chí Minh)."
         },
         {
           "id": "tn4_q6",
@@ -1060,23 +1060,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Mở hết các cửa sổ, cửa ra vào cho thoáng khí"
+              "text": "Nhanh chóng rời khỏi khu vực có mùi ga đến nơi thoáng khí an toàn"
             },
             {
               "key": "B",
-              "text": "Bật công tắc đèn điện hoặc bật bếp thử xem có cháy không"
+              "text": "Bật/tắt công tắc đèn điện, dùng điện thoại tại chỗ hoặc bật bếp thử xem có cháy không"
             },
             {
               "key": "C",
-              "text": "Khóa van bình ga và chạy ra ngoài gọi người lớn"
+              "text": "Ra khỏi bếp ngay và báo cho người lớn từ nơi an toàn"
             },
             {
               "key": "D",
-              "text": "Báo ngay cho bố mẹ"
+              "text": "Báo ngay cho bố mẹ hoặc người lớn sau khi đã ra nơi an toàn"
             }
           ],
           "answer": "B",
-          "explain": "Bật công tắc điện hay bật lửa khi rò rỉ ga tạo ra tia lửa điện, gây nổ rất nguy hiểm!"
+          "explain": "Tuyệt đối không bật/tắt công tắc điện, không bật bếp thử và không dùng điện thoại tại nơi nghi rò ga vì dễ tạo tia lửa gây cháy nổ. Bé cần rời khỏi khu vực có mùi ga ngay và báo cho người lớn từ nơi an toàn (không tự khóa van bình ga)."
         },
         {
           "id": "tn5_q3",

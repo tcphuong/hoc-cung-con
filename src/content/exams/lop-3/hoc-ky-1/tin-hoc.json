@@ -49,7 +49,7 @@
           "num": 2,
           "type": "mcq",
           "points": 1,
-          "text": "Bộ phận nào của máy tính có chức năng giống như 'bộ não' thực hiện xử lí thông tin?",
+          "text": "Bộ xử lí nằm ở đâu trong máy tính để bàn?",
           "options": [
             {
               "key": "A",
@@ -69,7 +69,7 @@
             }
           ],
           "answer": "C",
-          "explain": "Thân máy chứa bộ xử lí (CPU) thực hiện xử lí thông tin. Màn hình hiển thị kết quả; bàn phím và chuột dùng để đưa thông tin vào."
+          "explain": "Theo SGK Tin học 3 (Bài 3), bộ xử lí nằm bên trong thân máy và được ví như 'bộ não' thực hiện xử lí thông tin của máy tính. Màn hình hiển thị kết quả; bàn phím và chuột dùng để đưa thông tin vào."
         },
         {
           "id": "th1_q3",

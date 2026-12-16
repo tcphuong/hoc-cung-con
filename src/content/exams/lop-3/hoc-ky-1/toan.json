@@ -646,38 +646,27 @@
           "num": 6,
           "type": "fill",
           "points": 1,
-          "text": "Chọn số thích hợp điền vào câu chuyện tính tuổi:",
+          "text": "Cho biết con 8 tuổi, bố 32 tuổi. Chọn đáp án thích hợp điền vào chỗ trống:",
           "wordBank": [
-            "4",
-            "8",
-            "32",
-            "24",
-            "6"
+            "4 lần",
+            "24 tuổi",
+            "6 lần",
+            "40 tuổi"
           ],
           "parts": [
-            "Năm nay con ",
+            "Con 8 tuổi, bố 32 tuổi.\nTuổi bố gấp mấy lần tuổi con? Trả lời: Tuổi bố gấp ",
             {
               "blankIndex": 0,
-              "answer": "8"
+              "answer": "4 lần"
             },
-            " tuổi, tuổi bố là ",
+            " tuổi con.\nBố hơn con ",
             {
               "blankIndex": 1,
-              "answer": "32"
+              "answer": "24 tuổi"
             },
-            " tuổi. Vậy tuổi bố gấp ",
-            {
-              "blankIndex": 2,
-              "answer": "4"
-            },
-            " lần tuổi con. Bố hơn con ",
-            {
-              "blankIndex": 3,
-              "answer": "24"
-            },
-            " tuổi."
+            "."
           ],
-          "explain": "32 : 8 = 4 (lần); 32 - 8 = 24 (tuổi)."
+          "explain": "Theo Toán 3, Tập một, Bài 39 (So sánh số lớn gấp mấy lần số bé): 32 : 8 = 4 (lần) → tuổi bố gấp 4 lần tuổi con; bố hơn con: 32 − 8 = 24 (tuổi)."
         },
         {
           "id": "t3_q7",

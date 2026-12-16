@@ -1211,40 +1211,40 @@
           "num": 6,
           "type": "fill",
           "points": 1,
-          "text": "Hoàn thành 5 điều Bác Hồ dạy thiếu niên, nhi đồng (trích đoạn):",
+          "text": "Điền vào các điều được trích dưới đây trong 5 điều Bác Hồ dạy thiếu niên, nhi đồng:",
           "wordBank": [
-            "yêu Tổ quốc",
-            "học tập tốt",
-            "đoàn kết tốt",
-            "khiêm tốn"
+            "Yêu Tổ quốc",
+            "Học tập tốt",
+            "Đoàn kết tốt",
+            "Khiêm tốn"
           ],
           "parts": [
-            "Điều 1: Yêu Tổ quốc, yêu đồng bào (",
+            "Điều 1: ",
             {
               "blankIndex": 0,
-              "answer": "yêu Tổ quốc"
+              "answer": "Yêu Tổ quốc"
             },
-            ").",
+            ", yêu đồng bào.",
             "\nĐiều 2: ",
             {
               "blankIndex": 1,
-              "answer": "học tập tốt"
+              "answer": "Học tập tốt"
             },
             ", lao động tốt.",
             "\nĐiều 3: ",
             {
               "blankIndex": 2,
-              "answer": "đoàn kết tốt"
+              "answer": "Đoàn kết tốt"
             },
             ", kỉ luật tốt.",
             "\nĐiều 5: ",
             {
               "blankIndex": 3,
-              "answer": "khiêm tốn"
+              "answer": "Khiêm tốn"
             },
             ", thật thà, dũng cảm."
           ],
-          "explain": "5 điều Bác Hồ dạy là kim chỉ nam rèn luyện đạo đức cho thiếu nhi Việt Nam."
+          "explain": "Các điều được trích: Điều 1 (Yêu Tổ quốc, yêu đồng bào); Điều 2 (Học tập tốt, lao động tốt); Điều 3 (Đoàn kết tốt, kỉ luật tốt); Điều 5 (Khiêm tốn, thật thà, dũng cảm)."
         },
         {
           "id": "dd5_q7",

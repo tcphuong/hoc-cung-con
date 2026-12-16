@@ -189,7 +189,7 @@
               "blankIndex": 0,
               "answer": ","
             },
-            " Lan hỏi mẹ",
+            " Lan hỏi mẹ:",
             "\n– Mẹ ơi",
             {
               "blankIndex": 1,
@@ -206,7 +206,7 @@
               "answer": "!"
             }
           ],
-          "explain": "Dùng dấu phẩy tách trạng ngữ và lời gọi đáp; dấu chấm hỏi cuối câu hỏi; dấu chấm than cuối câu khiến/cảm."
+          "explain": "Dấu hai chấm sau 'Lan hỏi mẹ:' báo hiệu lời nói trực tiếp; dùng dấu phẩy tách trạng ngữ và lời gọi đáp; dấu chấm hỏi cuối câu hỏi; dấu chấm than cuối câu khiến/cảm."
         },
         {
           "id": "tv1_q7",

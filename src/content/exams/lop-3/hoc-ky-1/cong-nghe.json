@@ -177,7 +177,7 @@
           "num": 5,
           "type": "mcq",
           "points": 1,
-          "text": "Máy thu hình được dùng để:",
+          "text": "Người xem dùng ti-vi để làm gì?",
           "options": [
             {
               "key": "A",
@@ -189,7 +189,7 @@
             },
             {
               "key": "C",
-              "text": "Thu tín hiệu truyền hình."
+              "text": "Làm mát không khí trong phòng."
             },
             {
               "key": "D",
@@ -197,7 +197,7 @@
             }
           ],
           "answer": "B",
-          "explain": "Máy thu hình (ti-vi) dùng để xem các chương trình truyền hình."
+          "explain": "Người xem dùng ti-vi (máy thu hình) để xem các chương trình truyền hình."
         },
         {
           "id": "e1_q6",
@@ -961,7 +961,7 @@
           "type": "order",
           "points": 1,
           "section": "II. PHẦN TỰ LUẬN (3 điểm)",
-          "text": "Đánh số thứ tự 1, 2, 3, 4 cho các bước sử dụng ti-vi đúng cách:",
+          "text": "Theo Hình 4 trong SGK Công nghệ 3, Bài 5, đánh số thứ tự 1, 2, 3, 4 cho các bước sử dụng ti-vi:",
           "items": [
             {
               "id": "a",
@@ -984,7 +984,7 @@
               "answer": "3"
             }
           ],
-          "explain": "Trình tự đúng: 1. Bật ti-vi → 2. Điều chỉnh âm lượng → 3. Điều chỉnh kênh → 4. Tắt ti-vi khi không sử dụng."
+          "explain": "Theo Hình 4 trong SGK Công nghệ 3 (Bài 5): 1. Bật ti-vi → 2. Điều chỉnh âm lượng → 3. Điều chỉnh kênh → 4. Tắt ti-vi khi không sử dụng. (Trong thực tế có thể chọn kênh trước hoặc chỉnh âm lượng trước tùy nhu cầu, câu này chấm theo trình tự minh họa của Hình 4 trong SGK.)"
         },
         {
           "id": "e4_q9",
@@ -1017,11 +1017,11 @@
             },
             {
               "id": "b",
-              "label": "b. Lấy khăn che miệng mũi, cúi khom người thoát ra ngoài và gọi 114."
+              "label": "b. Cúi thấp thoát lối an toàn (dùng khăn ẩm nếu có sẵn), gọi 114 khi ra ngoài."
             },
             {
               "id": "c",
-              "label": "c. Ngắt các nguồn điện và gọi người lớn / cấp cứu 115."
+              "label": "c. Không chạm nạn nhân, gọi người lớn/115 (người an toàn mới ngắt điện)."
             },
             {
               "id": "d",
@@ -1034,7 +1034,7 @@
             "3": "c",
             "4": "d"
           },
-          "explain": "Đáp án: 1-a (Bỏng → rửa nước nguội sạch), 2-b (Cháy/khói → che mũi thoát hiểm & gọi 114), 3-c (Điện giật → ngắt nguồn điện & gọi 115), 4-d (Cắt/đâm → băng bó vết chảy máu)."
+          "explain": "Đáp án: 1-a (Bỏng → rửa vết bỏng bằng nước nguội sạch), 2-b (Cháy/khói → cúi thấp thoát theo lối an toàn, dùng khăn ẩm nếu có sẵn và gọi 114 khi đã ở nơi an toàn), 3-c (Điện giật → bé tuyệt đối không chạm vào người bị nạn mà báo ngay người lớn / gọi cấp cứu 115; chỉ người lớn hoặc người có thể thao tác an toàn mới ngắt nguồn điện), 4-d (Cắt/đâm → băng bó vết chảy máu)."
         },
         {
           "id": "e4_q10",
